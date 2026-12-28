@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>عرض السيدا التفاعلي</title>
+<title>السيدا — عرض في علوم الحياة والأرض</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -163,7 +163,7 @@ ul.clean.teal-dots li::before{background:var(--teal)}
 .tcard.open .tap-hint{display:none}
 .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
 .chip{background:rgba(23,97,107,.10); border:1px solid rgba(23,97,107,.45); color:#17616b; border-radius:999px; padding:9px 17px; font-weight:800}
-.chip::before{content:"✕ "; color:var(--teal); font-weight:700}
+.chip::before{content:""}
 /* game / quiz */
 .game-box{max-width:780px; margin:0 auto; width:100%}
 .game-head{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; flex-wrap:wrap}
@@ -787,11 +787,172 @@ input[type=range]{accent-color:var(--teal)}
   .sim-scene{min-height:260px}
 }
 
+
+/* ===== تصميم مهني ملون: أخضر مزرق غامق + أحمر الشريط + خلفية رمادية مزرقة ===== */
+body{background:#dbe6ea}
+.app{background:linear-gradient(180deg,#e3edf0 0,#d3e0e5 100%)}
+.topbar{background:#0e4a53;border-bottom:4px solid #b23a48;padding:12px 20px}
+.brand{color:#ffffff;font-size:1.12rem}
+.brand .ribbon{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.counter{color:#cfe0e4}.counter b{color:#ffffff}
+.chip-btn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.45);color:#ffffff}
+.chip-btn:hover{background:rgba(255,255,255,.24)}
+.progress{background:#b9cdd3;height:6px}
+.progress i{background:#b23a48}
+.slide{background:transparent}
+.wrap{background:rgba(255,255,255,.55);border:1px solid #c3d4da;border-radius:18px;padding:30px clamp(20px,3.5vw,44px);box-shadow:0 10px 28px rgba(14,74,83,.10)}
+.kicker{background:#f7e3e5;color:#8e2a38;border:1px solid #e3b7bd;border-radius:99px;padding:5px 16px 5px 14px;font-size:.95rem}
+.kicker::before{background:#b23a48}
+h1,h2{color:#0e4a53}
+h2{padding-bottom:10px;border-bottom:3px solid #d7e4e8;position:relative}
+h2::after{content:"";position:absolute;bottom:-3px;right:0;width:110px;height:3px;background:#b23a48}
+h2.center::after{right:50%;transform:translateX(50%)}
+h1 .grad,h2 .grad{color:#b23a48}
+.card,.q-card,.years,.timebar{background:#ffffff;border:1px solid #c9d8dd;border-top:5px solid #17616b;border-radius:14px;box-shadow:0 6px 18px rgba(14,74,83,.08)}
+.grid3 .card:nth-child(2),.grid4 .tcard:nth-child(2){border-top-color:#b23a48}
+.grid3 .card:nth-child(3),.grid4 .tcard:nth-child(3){border-top-color:#c9a227}
+.grid4 .tcard:nth-child(4){border-top-color:#5d6285}
+.stat{border-radius:14px;box-shadow:0 6px 18px rgba(14,74,83,.08)}
+.hero-stats .stat:nth-child(1){background:#0e4a53;border-color:#0e4a53}
+.hero-stats .stat:nth-child(1) .num{color:#ffffff}
+.hero-stats .stat:nth-child(1) .lbl{color:#cfe0e4}
+.hero-stats .stat:nth-child(2){background:#f7e3e5;border-color:#e3b7bd}
+.hero-stats .stat:nth-child(2) .num{color:#8e2a38}
+.hero-stats .stat:nth-child(3){background:#e8f1f0;border-color:#b9d2cc}
+.hero-stats .stat:nth-child(3) .num{color:#0e4a53}
+.virus-stage{background:#eef4f5;border:1px solid #c9d8dd;border-radius:18px}
+.orbit-tag{background:#0e4a53;border-color:#0e4a53;color:#ffffff}
+.btn{background:#b23a48;border-radius:10px}
+.btn:hover{background:#8e2a38}
+.btn.teal-btn{background:#17616b}.btn.teal-btn:hover{background:#0e4a53}
+.btn.ghost{background:#ffffff;border:2px solid #17616b;color:#0e4a53}
+.sidebar{background:#ffffff;border:1px solid #c3d4da;border-radius:16px;box-shadow:0 8px 22px rgba(14,74,83,.10);padding-top:0;overflow:hidden}
+.sidebar h3{background:#0e4a53;color:#ffffff;margin:0 -12px 10px;padding:14px 20px 4px}
+.sidebar .side-sub{background:#0e4a53;color:#cfe0e4;margin:0 -12px 12px;padding:0 20px 14px}
+.side-item{border-radius:10px}
+.side-item .sn{background:#e8f1f0;color:#0e4a53}
+.side-item.on{background:#17616b;border-color:#17616b;color:#ffffff}
+.side-item.on .sn{background:#ffffff;color:#0e4a53}
+.side-foot{background:#fdf6e3;border-color:#e8d9a8;color:#5c4a12}
+.player{background:#ffffff;border:1px solid #b9d2cc;border-right:6px solid #17616b;border-radius:14px;box-shadow:0 8px 22px rgba(14,74,83,.12)}
+.play-btn{background:#b23a48}.play-btn:hover{background:#8e2a38}
+.player-title{color:#0e4a53}
+.caption{color:#24313a}
+.tog[aria-pressed="true"]{background:#17616b;border-color:#17616b;color:#ffffff}
+.bottombar{background:#0e4a53;border-top:4px solid #b23a48}
+.nav-btn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.45);color:#ffffff}
+.nav-btn:hover:not(:disabled){background:rgba(255,255,255,.24)}
+.nav-btn.next{background:#b23a48;border-color:#b23a48;color:#ffffff}
+.nav-btn.next:hover:not(:disabled){background:#8e2a38}
+.dot{background:transparent;border-color:rgba(255,255,255,.5);color:#cfe0e4}
+.dot:hover{color:#ffffff;border-color:#ffffff}
+.dot.on{background:#ffffff;border-color:#ffffff;color:#0e4a53}
+.show-player{background:#ffffff !important;border-color:#ffffff !important;color:#0e4a53 !important}
+.start{background:#0e4a53}
+.start-card{border-radius:18px;border-top:8px solid #b23a48;box-shadow:0 18px 44px rgba(0,0,0,.30)}
+.start-feats span{background:#e8f1f0;border-color:#b9d2cc;color:#0e4a53}
+.menu{background:#0e4a53}
+.menu h2{color:#ffffff;border-bottom-color:rgba(255,255,255,.25)}
+.menu .chip-btn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.45);color:#ffffff}
+.menu-item{border-radius:12px;border-top:4px solid #17616b}
+.menu-item.on{border-color:#b23a48;background:#f7e3e5}
+.sim-scene{background:#eef4f5;border:1px solid #c9d8dd;border-radius:14px}
+.scene-label{background:#0e4a53;border-color:#0e4a53;color:#ffffff}
+.step-btn.on{background:#b23a48;border-color:#b23a48}
+.stage-pill.on{background:#b23a48;border-color:#b23a48}
+.jstep{border-top:5px solid #c9d8dd}
+.jstep.on{border-top-color:#17616b;background:#eef5f4}
+.j-detail{background:#eef5f4}
+.tcard{background:#ffffff;border:1px solid #c9d8dd;border-top:5px solid #17616b;border-radius:14px;box-shadow:0 6px 18px rgba(14,74,83,.08)}
+.tcard.open{background:#fdf3f3;border-color:#d8a7ae}
+.chip{background:#e8f1f0}
+.note{background:#fdf6e3}
+.score-pill{background:#0e4a53;border-color:#0e4a53;color:#ffffff}
+.q-card{border-top-color:#c9a227}
+.tf-btn{border-radius:12px}
+.opt{border-radius:12px}
+.opt .letter{background:#0e4a53;color:#ffffff}
+.metric{background:#eef4f5;border:1px solid #d7e4e8}
+.years-head h3{color:#0e4a53}
+.sim-btn.primary{background:#b23a48;border-color:#b23a48}
+.sim-btn.primary:hover{background:#8e2a38}
+.switch-btn.on-bad{background:#b23a48;border-color:#b23a48;color:#ffffff}
+.switch-btn.on-good{background:#1e7a4c;border-color:#1e7a4c;color:#ffffff}
+.reading-now{outline:2px solid #c9a227;background:#fdf6e3 !important}
+.follow-toast{background:#ffffff;border:2px solid #c9a227;color:#5c4a12}
+.sources{background:#ffffff;border:1px solid #d7e4e8;border-radius:12px;padding:14px 18px;text-align:right}
+@media (max-width:900px){
+  .wrap{padding:22px 18px;border-radius:14px}
+  .slide{padding:16px 12px 24px}
+}
+@media (max-width:640px){
+  .topbar{padding:10px 12px}
+  .wrap{padding:18px 14px}
+  h2::after{width:70px}
+}
+
+
+/* ===== أيقونات SVG متحركة ===== */
+.ic{width:1.18em;height:1.18em;vertical-align:-.24em;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;flex:none;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.ic .ic-fill{fill:currentColor;stroke:none}
+button .ic{pointer-events:none}
+.nav-btn.next:hover .ic,.btn:hover .ic-play,.tap-hint .ic{transform:translateX(-3px)}
+#prevBtn:hover .ic{transform:translateX(3px)}
+#replayBtn:hover .ic,#tfRestart:hover .ic,#quizRestart:hover .ic,#yearsRestart:hover .ic{transform:rotate(-180deg)}
+#menuBtn .ic-close,#fsBtn .ic-exit{display:none}
+#menuBtn.open .ic-menu,#fsBtn.is-full .ic-full{display:none}
+#menuBtn.open .ic-close,#fsBtn.is-full .ic-exit{display:inline-block;animation:icPop .35s cubic-bezier(.34,1.56,.64,1)}
+#menuBtn:hover .ic-menu{transform:scaleX(1.15)}
+#fsBtn:hover .ic-full{transform:scale(1.18)}
+@keyframes icPop{from{transform:scale(.4) rotate(-60deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.kicker .ic{width:1.1em;height:1.1em;color:#b23a48}
+.slide.active .kicker .ic{animation:icPop .55s cubic-bezier(.34,1.56,.64,1)}
+.side-item .ic{width:1.05em;height:1.05em;opacity:.75}
+.side-item:hover .ic{transform:scale(1.2) rotate(-6deg);opacity:1}
+.side-item.on .ic{opacity:1;transform:scale(1.15)}
+.menu-item .mn .ic{width:1.05em;height:1.05em;color:#17616b}
+.menu-item:hover .mn .ic{transform:scale(1.25) rotate(-8deg)}
+/* زر التشغيل: تبديل سلس بين التشغيل والإيقاف + مؤشر تحميل */
+.play-btn{position:relative}
+.play-btn .ic{position:absolute;inset:0;margin:auto;width:26px;height:26px;color:#ffffff;transition:opacity .28s,transform .38s cubic-bezier(.34,1.56,.64,1)}
+.play-btn .ic-play{opacity:1;transform:scale(1) rotate(0)}
+.play-btn .ic-pause{opacity:0;transform:scale(.5) rotate(90deg)}
+.player.playing .play-btn .ic-play{opacity:0;transform:scale(.5) rotate(-90deg)}
+.player.playing .play-btn .ic-pause{opacity:1;transform:scale(1) rotate(0)}
+.play-btn .spinner{position:absolute;inset:0;margin:auto;width:26px;height:26px;border-radius:50%;border:3px solid rgba(255,255,255,.35);border-top-color:#ffffff;opacity:0;pointer-events:none}
+.player.loading .play-btn .ic{opacity:0 !important}
+.player.loading .play-btn .spinner{opacity:1;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tog .ic{width:1.05em;height:1.05em}
+.tog[aria-pressed="true"] .ic{animation:icPop .4s cubic-bezier(.34,1.56,.64,1)}
+#musicTog[aria-pressed="true"] .ic{animation:noteBounce .7s ease-in-out infinite alternate}
+@keyframes noteBounce{from{transform:translateY(1px) rotate(-5deg)}to{transform:translateY(-2px) rotate(5deg)}}
+#autoTog[aria-pressed="true"] .ic{animation:spin 5s linear infinite}
+.tf-btn .ic{width:1.1em;height:1.1em}
+.tf-btn.right .ic{animation:icPop .45s cubic-bezier(.34,1.56,.64,1)}
+.switch-btn .ic{width:1.05em;height:1.05em}
+.switch-btn.on-bad .ic,.switch-btn.on-good .ic{animation:icPop .4s cubic-bezier(.34,1.56,.64,1)}
+.sim-btn .ic,.step-btn .ic{width:1.05em;height:1.05em}
+.sim-btn.heal.done .ic{animation:icPop .45s cubic-bezier(.34,1.56,.64,1)}
+.tcard .tap-hint .ic{width:1em;height:1em;animation:chevBob 1.4s ease-in-out infinite}
+@keyframes chevBob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+.tcard.open .tap-hint{display:none}
+.chip{position:relative;padding-right:34px}
+.chip::before{content:"";position:absolute;right:13px;top:50%;width:11px;height:11px;transform:translateY(-50%);
+  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317616b' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='m5 5 14 14M19 5 5 19'/%3E%3C/svg%3E")}
+.tv-arrow .ic{width:26px;height:26px;color:#17616b;animation:chevBob 1.6s ease-in-out infinite}
+.follow-toast .ic{width:1.05em;height:1.05em}
+@media (prefers-reduced-motion:reduce){
+  .ic,.play-btn .ic{transition:none !important;animation:none !important}
+  .player.loading .play-btn .spinner{animation-duration:1.6s !important}
+}
+
 </style>
 </head>
 <body>
 
 <!-- shared SVG defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-play" viewBox="0 0 24 24"><path class="ic-fill" d="M8 5.5v13l11-6.5Z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path class="ic-fill" d="M7 5h3.6v14H7Z"/><path class="ic-fill" d="M13.4 5H17v14h-3.6Z"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></symbol><symbol id="i-replay" viewBox="0 0 24 24"><path d="M4.5 9a8 8 0 1 1-.6 5"/><path d="M4 4.5V9h4.5"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path class="m1" d="M4 7h16"/><path class="m2" d="M4 12h16"/><path class="m3" d="M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m5.5 9.5 6.5 6.5 6.5-6.5"/></symbol><symbol id="i-chev-u" viewBox="0 0 24 24"><path d="m5.5 14.5 6.5-6.5 6.5 6.5"/></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V6l10-2v11.5"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></symbol><symbol id="i-loop" viewBox="0 0 24 24"><path d="M17 3.5 20.5 7 17 10.5"/><path d="M20.5 7H8a4.5 4.5 0 0 0-4.5 4.5"/><path d="m7 13.5-3.5 3.5L7 20.5"/><path d="M3.5 17H16a4.5 4.5 0 0 0 4.5-4.5"/></symbol><symbol id="i-scroll" viewBox="0 0 24 24"><path d="M12 4v13"/><path d="m6.5 12 5.5 5.5L17.5 12"/><path d="M5 20.5h14"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.7A1.7 1.7 0 0 0 5 19.7Z"/><path d="M5 18V4.5"/><path d="M9 7.5h6"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12"/><path d="M12 6H5m7 0h7"/><path d="m5 6-2.2 5a3.4 3.4 0 0 0 4.4 0Z"/><path d="m19 6-2.2 5a3.4 3.4 0 0 0 4.4 0Z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.4-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.5 15.6 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2.4"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5 19 6v5.5c0 4.4-2.9 7.7-7 9-4.1-1.3-7-4.6-7-9V6Z"/><path d="m9 11.8 2.2 2.2 4-4.2"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18.5" r="2.5"/><circle cx="18" cy="5.5" r="2.5"/><path d="M8.5 18.5H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h1.5"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.3A2.6 2.6 0 1 1 12 12.2v1.3"/><circle class="ic-fill" cx="12" cy="16.8" r="1.1"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 4 9 4.5-9 4.5-9-4.5Z"/><path d="m3.5 13.5 8.5 4.2 8.5-4.2"/><path d="m3.5 17.5 8.5 4.2 8.5-4.2"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20.5 20.5-4.6-4.6"/></symbol><symbol id="i-pill" viewBox="0 0 24 24"><path d="m10.5 13.5 3-3"/><path d="M8.6 15.4a4.24 4.24 0 0 1 0-6l4.7-4.7a4.24 4.24 0 1 1 6 6l-4.7 4.7a4.24 4.24 0 0 1-6 0Z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle class="ic-fill" cx="4.8" cy="6" r="1.2"/><circle class="ic-fill" cx="4.8" cy="12" r="1.2"/><circle class="ic-fill" cx="4.8" cy="18" r="1.2"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5.5 21V4"/><path d="M5.5 4.5c4-2 7 2 13 0v8c-6 2-9-2-13 0"/></symbol><symbol id="i-virus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle class="ic-fill" cx="12" cy="3" r="1.3"/><circle class="ic-fill" cx="12" cy="21" r="1.3"/><circle class="ic-fill" cx="3" cy="12" r="1.3"/><circle class="ic-fill" cx="21" cy="12" r="1.3"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.3S4.7 15.6 3.4 11A4.9 4.9 0 0 1 12 6.6 4.9 4.9 0 0 1 20.6 11c-1.3 4.6-8.6 9.3-8.6 9.3Z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol></defs></svg>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <radialGradient id="virusGrad" cx="42%" cy="38%" r="75%"><stop offset="0%" stop-color="#c65b6a"/><stop offset="100%" stop-color="#a83242"/></radialGradient>
@@ -827,21 +988,21 @@ input[type=range]{accent-color:var(--teal)}
   <header class="topbar">
     <div class="brand">
       <svg class="ribbon" viewBox="0 0 100 132" aria-hidden="true"><use href="#ribbonShape"/></svg>
-      <span>السيدا… بلا خوف، بلا وصم</span>
+      <span>السيدا — علوم الحياة والأرض</span>
     </div>
     <div class="spacer"></div>
     <div class="counter">الصفحة <b id="curNum">1</b> من 12</div>
-    <button class="chip-btn" id="menuBtn" type="button">☰ صفحات العرض</button>
-    <button class="chip-btn" id="fsBtn" type="button">⛶ ملء الشاشة</button>
+    <button class="chip-btn" id="menuBtn" type="button" aria-expanded="false"><svg class="ic ic-menu" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic ic-close" aria-hidden="true"><use href="#i-close"/></svg> صفحات العرض</button>
+    <button class="chip-btn" id="fsBtn" type="button"><svg class="ic ic-full" aria-hidden="true"><use href="#i-full"/></svg><svg class="ic ic-exit" aria-hidden="true"><use href="#i-close"/></svg> ملء الشاشة</button>
   </header>
   <div class="progress"><i id="progBar"></i></div>
 
   <div class="shell">
     <aside class="sidebar" aria-label="صفحات العرض">
       <h3>صفحات العرض</h3>
-      <p class="side-sub">واجهة واحدة، واثنتا عشرة صفحة بداخلها. اضغط أي صفحة للانتقال إليها مباشرة.</p>
+      <p class="side-sub">اضغط على أي صفحة للانتقال إليها مباشرة.</p>
       <div class="side-list" id="sideList"></div>
-      <div class="side-foot"> الصوت يقرأ وينتقل وحده، والشاشة تقف عند المربع الذي يقرأه ثم تنتقل إلى الموالي.</div>
+      <div class="side-foot">الصوت يقرأ كل صفحة ثم ينتقل إلى التي بعدها. يمكنك إيقافه في أي وقت.</div>
     </aside>
     <main class="stage" id="stage">
 
@@ -850,17 +1011,17 @@ input[type=range]{accent-color:var(--teal)}
       <div class="wrap">
         <div class="hero-grid">
           <div>
-            <div class="kicker rise">عرض تفاعلي في علوم الحياة والأرض</div>
-            <h1 class="rise d1">السيدا<br><span class="grad">الحقيقة أقوى<br>من الخوف</span></h1>
-            <p class="lead rise d2">فيروس صغير غيّر حياة ملايين البشر… لكن العلم غيّر القصة. في هذا العرض سنشاهد، نجرّب، ونجيب بأنفسنا: ما هو <span class="en">HIV</span>؟ كيف يهاجم المناعة؟ وكيف نحمي أنفسنا والآخرين؟</p>
+            <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg> علوم الحياة والأرض</div>
+            <h1 class="rise d1">السيدا<br><span class="grad">الفيروس والمرض<br>والعلاج</span></h1>
+            <p class="lead rise d2">كثير من الناس يخلطون بين فيروس <span class="en">HIV</span> ومرض السيدا، وبعضهم يخاف حتى من مصافحة شخص مصاب. في هذا العرض سنوضح الفرق بينهما، وكيف يهاجم الفيروس المناعة، وكيف ينتقل وكيف لا ينتقل، ثم نتكلم عن الكشف والعلاج والوقاية.</p>
             <div class="rise d3" style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap">
-              <button class="btn" type="button" data-goto="1">▶ ابدأ الرحلة</button>
-              <button class="btn ghost" type="button" data-goto="10">جرّب الاختبار مباشرة</button>
+              <button class="btn" type="button" data-goto="1"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg> ابدأ العرض</button>
+              <button class="btn ghost" type="button" data-goto="10">اذهب إلى الأسئلة</button>
             </div>
             <div class="hero-stats rise d4">
-              <div class="stat"><div class="num"><span data-count="41" data-dec="1">0</span> مليون</div><div class="lbl">شخص يتعايش مع الفيروس في العالم (2025)</div></div>
-              <div class="stat"><div class="num"><span data-count="32.1" data-dec="1">0</span> مليون</div><div class="lbl">يتلقّون العلاج المضاد للفيروسات</div></div>
-              <div class="stat"><div class="num teal">U = U</div><div class="lbl">حمل فيروسي غير قابل للكشف = لا انتقال جنسياً</div></div>
+              <div class="stat"><div class="num"><span data-count="41" data-dec="1">0</span> مليون</div><div class="lbl">شخص يعيش مع الفيروس في العالم (تقدير 2025)</div></div>
+              <div class="stat"><div class="num"><span data-count="32.1" data-dec="1">0</span> مليون</div><div class="lbl">يأخذون العلاج المضاد للفيروسات</div></div>
+              <div class="stat"><div class="num teal">U = U</div><div class="lbl">إذا كان الحمل الفيروسي غير قابل للكشف، لا ينتقل الفيروس جنسياً</div></div>
             </div>
           </div>
           <div class="virus-stage rise d2" aria-hidden="true">
@@ -868,7 +1029,7 @@ input[type=range]{accent-color:var(--teal)}
             <svg class="virus-main" viewBox="0 0 200 200"><use href="#virusShape"/></svg>
             <span class="orbit-tag tag1">فيروس <span class="en">HIV</span></span>
             <span class="orbit-tag tag2">يستهدف خلايا <span class="en">CD4</span></span>
-            <span class="orbit-tag tag3">العلاج يسيطر عليه ✓</span>
+            <span class="orbit-tag tag3">العلاج يسيطر عليه</span>
           </div>
         </div>
       </div>
@@ -877,28 +1038,28 @@ input[type=range]{accent-color:var(--teal)}
     <!-- 2 : HIV vs AIDS -->
     <section class="slide" aria-label="الفرق بين HIV والسيدا">
       <div class="wrap">
-        <div class="kicker rise">أولاً: لا نخلط بين الاسمين</div>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg> أولاً: الفرق بين الكلمتين</div>
         <h2 class="rise d1"><span class="en">HIV</span> ليس هو <span class="grad">السيدا</span></h2>
         <div class="vs rise d2">
           <div class="card">
             <div class="big-word red"><span class="en">HIV</span></div>
             <h3>فيروس نقص المناعة البشري</h3>
-            <p>هو <b>الفيروس نفسه</b>. يدخل الجسم ويهاجم خلايا المناعة <span class="en">CD4</span> ببطء. قد يعيش الشخص به <b>سنوات طويلة دون أي أعراض</b>، خصوصاً مع العلاج.</p>
+            <p>هذا هو <b>اسم الفيروس</b>. يدخل إلى الجسم ويضعف خلايا المناعة <span class="en">CD4</span> شيئاً فشيئاً. وقد تمر <b>سنوات دون أي أعراض</b>، خصوصاً إذا كان الشخص يأخذ العلاج.</p>
           </div>
           <div class="vs-mid"><div class="vs-badge">≠</div></div>
           <div class="card">
             <div class="big-word gold">السيدا</div>
             <h3>متلازمة نقص المناعة المكتسب</h3>
-            <p>هي <b>المرحلة المتقدمة</b> من العدوى عندما تنهار المناعة بشدة، فتظهر أمراض انتهازية خطيرة. السيدا ليست فيروساً، بل نتيجة متأخرة لغياب العلاج.</p>
+            <p>هذه هي <b>المرحلة الأخيرة</b> من العدوى، عندما تضعف المناعة كثيراً وتبدأ أمراض خطيرة في الظهور. السيدا ليست فيروساً، بل نتيجة تظهر بعد سنوات دون علاج.</p>
           </div>
         </div>
         <div class="years rise d3" id="yearsSim">
           <div class="years-head">
-            <h3> محاكاة: ماذا يحدث عبر السنين؟</h3>
+            <h3>ماذا يحدث مع مرور السنين؟</h3>
             <div class="year-big">السنة <span id="yearNum">0.0</span> <small>من 12</small></div>
             <span class="status-pill warn" id="yearStatus">لحظة الإصابة</span>
             <div style="flex:1"></div>
-            <span style="color:var(--muted); font-weight:700; font-size:.9rem">جرّب: اضغط «ابدأ العلاج» في أي سنة وشاهد الفرق</span>
+            <span style="color:var(--muted); font-weight:700; font-size:.9rem">اضغط «ابدأ العلاج» في أي سنة ولاحظ الفرق</span>
           </div>
           <div class="years-grid">
             <div>
@@ -936,18 +1097,18 @@ input[type=range]{accent-color:var(--teal)}
               </div>
               <div class="metric">
                 <div class="m-lbl">حالة الشخص</div>
-                <div style="font-weight:800; line-height:1.75" id="healthTxt">مناعة قوية، والفيروس دخل للتو.</div>
+                <div style="font-weight:800; line-height:1.75" id="healthTxt">المناعة قوية، والفيروس دخل حديثاً.</div>
               </div>
             </div>
           </div>
           <div class="years-controls">
-            <button class="sim-btn primary" id="yearsPlay" type="button">⏸ إيقاف مؤقت</button>
-            <button class="sim-btn" id="yearsRestart" type="button">↻ من البداية</button>
+            <button class="sim-btn primary" id="yearsPlay" type="button"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg> إيقاف مؤقت</button>
+            <button class="sim-btn" id="yearsRestart" type="button"><svg class="ic" aria-hidden="true"><use href="#i-replay"/></svg> من البداية</button>
             <input type="range" id="yearsScrub" min="0" max="12" step="0.01" value="0" aria-label="التنقل عبر سنين المحاكاة">
             <button class="sim-btn" id="yearsSpeed" type="button">السرعة ×1</button>
-            <button class="sim-btn heal" id="yearsHeal" type="button"> ابدأ العلاج الآن</button>
+            <button class="sim-btn heal" id="yearsHeal" type="button"><svg class="ic" aria-hidden="true"><use href="#i-pill"/></svg> ابدأ العلاج الآن</button>
           </div>
-          <div class="years-msg" id="yearsMsg">المحاكاة تتحرك وحدها عاماً بعد عام… راقب منحنى المناعة وهو يتراجع ببطء دون علاج.</div>
+          <div class="years-msg" id="yearsMsg">السنوات تمر واحدة بعد أخرى. لاحظ كيف تنقص خلايا المناعة ببطء دون علاج.</div>
         </div>
       </div>
     </section>
@@ -955,25 +1116,25 @@ input[type=range]{accent-color:var(--teal)}
     <!-- 3 : Morocco -->
     <section class="slide" aria-label="السيدا في المغرب">
       <div class="wrap">
-        <div class="kicker rise">أين نحن في المغرب؟</div>
-        <h2 class="rise d1">أرقام <span class="grad">تتقدّم…</span> وتحدٍّ ما زال قائماً</h2>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> السيدا في المغرب</div>
+        <h2 class="rise d1">بعض <span class="grad">الأرقام</span> عن المغرب</h2>
         <div class="grid2">
           <div>
             <div class="hero-stats rise d2" style="grid-template-columns:1fr 1fr; margin-top:0">
-              <div class="stat"><div class="num"><span data-count="23500">0</span></div><div class="lbl">شخص يتعايش مع الفيروس في المغرب (تقدير 2025)</div></div>
-              <div class="stat"><div class="num"><span data-count="990">0</span></div><div class="lbl">إصابة جديدة مقدّرة كل سنة</div></div>
-              <div class="stat"><div class="num"><span data-count="400">0</span></div><div class="lbl">وفاة مرتبطة بالسيدا سنوياً</div></div>
-              <div class="stat"><div class="num"><span data-count="0.08" data-dec="2">0</span>%</div><div class="lbl">نسبة الانتشار بين عموم السكان — منخفضة، لكنها ليست صفراً</div></div>
+              <div class="stat"><div class="num"><span data-count="23500">0</span></div><div class="lbl">شخص يعيش مع الفيروس في المغرب (تقدير 2025)</div></div>
+              <div class="stat"><div class="num"><span data-count="990">0</span></div><div class="lbl">إصابة جديدة تقريباً كل سنة</div></div>
+              <div class="stat"><div class="num"><span data-count="400">0</span></div><div class="lbl">وفاة مرتبطة بالسيدا كل سنة</div></div>
+              <div class="stat"><div class="num"><span data-count="0.08" data-dec="2">0</span>%</div><div class="lbl">نسبة الانتشار بين عموم السكان. منخفضة، لكنها موجودة</div></div>
             </div>
-            <div class="note rise d3">الخبر الجيد: الإصابات الجديدة تراجعت بـ <b>22%</b> والوفيات بـ <b>55%</b> خلال عشر سنوات. والكشف والعلاج متوفران <b>مجاناً وبسرية</b> في المغرب.</div>
+            <div class="note rise d3">خلال عشر سنوات نقصت الإصابات الجديدة بـ <b>22%</b> ونقصت الوفيات بـ <b>55%</b>. والكشف والعلاج متوفران في المغرب <b>مجاناً وبسرية</b>.</div>
           </div>
           <div class="card rise d3">
-            <h3>أين تتركز الحالات المُبلَّغ عنها؟</h3>
-            <p style="margin-bottom:18px">ثلاث جهات تستحوذ على أغلب التبليغات، ما يعني أن الوقاية والكشف يجب أن يصلا بقوة إلى حيث الحاجة أكبر:</p>
-            <div class="bar-row"><div class="bar-head"><span>الدار البيضاء – سطات، مراكش – آسفي، سوس – ماسة (مجتمعة)</span><span>64%</span></div><div class="bar"><i data-w="64"></i></div></div>
+            <h3>أين توجد أغلب الحالات المسجلة؟</h3>
+            <p style="margin-bottom:18px">أغلب الحالات المسجلة تأتي من ثلاث جهات، ولهذا يجب أن يصل الكشف والوقاية إلى هذه المناطق بشكل أكبر:</p>
+            <div class="bar-row"><div class="bar-head"><span>الدار البيضاء – سطات، مراكش – آسفي، سوس – ماسة معاً</span><span>64%</span></div><div class="bar"><i data-w="64"></i></div></div>
             <div class="bar-row"><div class="bar-head"><span>باقي جهات المملكة</span><span>36%</span></div><div class="bar gold-bar"><i data-w="36"></i></div></div>
             <div class="bar-row"><div class="bar-head"><span>المصابون الذين يعرفون حالتهم (2024)</span><span>80%</span></div><div class="bar teal-bar"><i data-w="80"></i></div></div>
-            <p>يبقى نحو <b>واحد من كل خمسة</b> مصابين لا يعرف حالته بعد — وهنا يأتي دور الكشف المبكر وكسر الوصم.</p>
+            <p>المشكلة أن <b>واحداً من كل خمسة</b> مصابين تقريباً لا يعرف حالته. لهذا يبقى الكشف مهماً، ويجب أيضاً أن يتوقف الخوف والتمييز ضد المصابين.</p>
           </div>
         </div>
       </div>
@@ -982,7 +1143,7 @@ input[type=range]{accent-color:var(--teal)}
     <!-- 4 : immune simulation -->
     <section class="slide" aria-label="محاكاة هجوم الفيروس">
       <div class="wrap">
-        <div class="kicker rise">محاكاة تفاعلية</div>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-virus"/></svg> داخل الجسم</div>
         <h2 class="rise d1">كيف يهاجم الفيروس <span class="grad">خلية CD4</span>؟</h2>
         <div class="sim-grid">
           <div class="sim-scene rise d2" id="simScene" data-step="0">
@@ -1005,24 +1166,24 @@ input[type=range]{accent-color:var(--teal)}
               <svg viewBox="0 0 200 200"><use href="#virusShape"/></svg>
               <svg viewBox="0 0 200 200"><use href="#virusShape"/></svg>
             </div>
-            <div class="scene-label" id="simLabel">خلية CD4 سليمة تقود دفاعات الجسم، والفيروس يقترب منها…</div>
+            <div class="scene-label" id="simLabel">خلية CD4 سليمة، والفيروس يقترب منها.</div>
           </div>
           <div class="card rise d3">
-            <h3>المحاكاة تتحرك خطوة بخطوة</h3>
+            <h3>المراحل الأربع</h3>
             <div class="step-btns" id="simBtns">
               <button class="step-btn on" type="button" data-step="0">0 · الاقتراب</button>
               <button class="step-btn" type="button" data-step="1">1 · الالتصاق</button>
               <button class="step-btn" type="button" data-step="2">2 · الدخول والنسخ</button>
               <button class="step-btn" type="button" data-step="3">3 · التدمير والانتشار</button>
             </div>
-            <button class="btn" type="button" id="simPlay">▶ تشغيل المحاكاة</button>
+            <button class="btn" type="button" id="simPlay"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg> تشغيل المحاكاة</button>
             <div class="sim-progress">
               <span class="phase-lbl" id="phaseLbl">الاقتراب</span>
               <input type="range" id="simScrub" min="0" max="1000" value="0" aria-label="التنقل داخل محاكاة هجوم الفيروس">
             </div>
-            <p id="simText" style="margin-top:16px">خلايا <span class="en">CD4</span> هي «قادة» الجهاز المناعي: تنسّق الدفاع ضد الميكروبات. ولهذا يستهدفها الفيروس تحديداً.</p>
+            <p id="simText" style="margin-top:16px">خلايا <span class="en">CD4</span> مهمة لأنها تنظم عمل جهاز المناعة. ولهذا يستهدفها الفيروس بالضبط.</p>
             <div class="meter">
-              <div class="bar-head"><span>قوة المناعة (عدد CD4)</span><span id="cd4Val" class="teal">عالية</span></div>
+              <div class="bar-head"><span>عدد خلايا CD4 (المناعة)</span><span id="cd4Val" class="teal">عالية</span></div>
               <div class="bar teal-bar"><i id="cd4Bar" style="width:96%"></i></div>
             </div>
             <div class="meter">
@@ -1037,40 +1198,40 @@ input[type=range]{accent-color:var(--teal)}
     <!-- 5 : transmission -->
     <section class="slide" aria-label="طرق الانتقال">
       <div class="wrap">
-        <div class="kicker rise">كيف ينتقل… وكيف لا ينتقل؟</div>
-        <h2 class="rise d1">أربع طرق <span class="grad">فقط</span></h2>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-route"/></svg> طرق الانتقال</div>
+        <h2 class="rise d1">كيف ينتقل الفيروس؟ <span class="grad">أربع طرق</span></h2>
         <div class="grid4 rise d2">
           <button class="tcard" type="button">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 7-2.2 4.4-9.7 9-9.7 9Z" transform="scale(.92) translate(1,0)"/></svg></div>
             <h3>العلاقات الجنسية غير المحمية</h3>
-            <p>الطريق الأكثر شيوعاً عالمياً.</p>
-            <div class="more">ينتقل عبر السوائل الجنسية عند غياب الواقي الذكري أو الأنثوي، ويزداد الخطر مع وجود التهابات جنسية أخرى. الواقي المستعمل بشكل صحيح يقي بفعالية عالية.</div>
-            <div class="tap-hint">اضغط للتفاصيل ←</div>
+            <p>وهي الطريقة الأكثر شيوعاً في العالم.</p>
+            <div class="more">ينتقل عبر السوائل الجنسية إذا لم يستعمل الواقي. ويزداد الخطر إذا كانت هناك التهابات جنسية أخرى. استعمال الواقي بشكل صحيح يحمي بدرجة كبيرة.</div>
+            <div class="tap-hint">اضغط للتفاصيل <svg class="ic" aria-hidden="true"><use href="#i-chev-d"/></svg></div>
           </button>
           <button class="tcard" type="button">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M12 3c3.5 4.2 6 7.6 6 11a6 6 0 1 1-12 0c0-3.4 2.5-6.8 6-11Z"/></svg></div>
             <h3>الدم الملوث</h3>
-            <p>مشاركة الإبر وأدوات الحقن.</p>
-            <div class="more">مشاركة الإبر أو المحاقن أو أدوات الوشم والثقب غير المعقمة تنقل الفيروس مباشرة إلى الدم. الدم المنقول في المستشفيات يُفحص منهجياً.</div>
-            <div class="tap-hint">اضغط للتفاصيل ←</div>
+            <p>مشاركة الإبر وأدوات الحقن مع شخص مصاب.</p>
+            <div class="more">مشاركة الإبر أو أدوات الوشم والثقب غير المعقمة تنقل الفيروس مباشرة إلى الدم. أما الدم المستعمل في المستشفيات فيتم فحصه قبل نقله.</div>
+            <div class="tap-hint">اضغط للتفاصيل <svg class="ic" aria-hidden="true"><use href="#i-chev-d"/></svg></div>
           </button>
           <button class="tcard" type="button">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="7" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17.5" cy="14.5" r="2.4"/><path d="M14.8 20c.3-1.9 1.4-3 2.7-3s2.4 1.1 2.7 3"/></svg></div>
             <h3>من الأم إلى طفلها</h3>
-            <p>أثناء الحمل أو الولادة أو الرضاعة.</p>
-            <div class="more">دون علاج قد ينتقل الفيروس إلى الطفل، لكن علاج الأم أثناء الحمل يخفض هذا الخطر إلى أقل من 1% — لهذا كشف الحوامل أساسي.</div>
-            <div class="tap-hint">اضغط للتفاصيل ←</div>
+            <p>أثناء الحمل أو الولادة أو الرضاعة، إذا لم تأخذ الأم العلاج.</p>
+            <div class="more">دون علاج قد ينتقل الفيروس إلى الطفل. لكن إذا أخذت الأم علاجها أثناء الحمل ينقص هذا الخطر إلى أقل من 1%. لهذا من المهم أن تقوم الحوامل بالكشف.</div>
+            <div class="tap-hint">اضغط للتفاصيل <svg class="ic" aria-hidden="true"><use href="#i-chev-d"/></svg></div>
           </button>
           <button class="tcard" type="button">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M4 20 16.5 7.5"/><path d="m14 5 5 5"/><path d="M17.5 2.5 21.5 6.5l-3 3-4-4Z"/><path d="m6 14-2.5 6.5L10 18"/></svg></div>
             <h3>أدوات حادة ملوثة</h3>
-            <p>شفرات وأدوات غير معقمة.</p>
-            <div class="more">أي أداة حادة ملوثة بدم مصاب وتخترق الجلد قد تنقل العدوى. التعقيم واستعمال أدوات ذات استعمال واحد يقطعان هذا الطريق.</div>
-            <div class="tap-hint">اضغط للتفاصيل ←</div>
+            <p>مثل الشفرات والأدوات غير المعقمة.</p>
+            <div class="more">أي أداة حادة عليها دم مصاب وتجرح الجلد قد تنقل العدوى. تعقيم الأدوات أو استعمال أدوات جديدة كل مرة يمنع هذا.</div>
+            <div class="tap-hint">اضغط للتفاصيل <svg class="ic" aria-hidden="true"><use href="#i-chev-d"/></svg></div>
           </button>
         </div>
         <div class="card rise d3" style="margin-top:18px">
-          <h3 class="teal">✓ وفي المقابل، لا ينتقل أبداً عبر الحياة اليومية:</h3>
+          <h3 class="teal">وفي المقابل، هذه الأشياء لا تنقل الفيروس:</h3>
           <div class="chips">
             <span class="chip">المصافحة</span><span class="chip">العناق</span><span class="chip">مشاركة الطعام</span>
             <span class="chip">القبلات العادية</span><span class="chip">الحمّامات والمسابح</span><span class="chip">لسعات البعوض</span>
@@ -1083,23 +1244,23 @@ input[type=range]{accent-color:var(--teal)}
     <!-- 6 : true / false game -->
     <section class="slide" aria-label="لعبة صح أو خطأ">
       <div class="wrap">
-        <div class="kicker rise">لعبة سريعة مع القسم</div>
-        <h2 class="rise d1 center">صح أم خطأ؟ <span class="grad">فكّر… وستظهر النتيجة فوراً</span></h2>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-help"/></svg> نتوقف قليلاً</div>
+        <h2 class="rise d1 center">صح أم <span class="grad">خطأ؟</span></h2>
         <div class="game-box rise d2">
           <div class="game-head">
             <span class="score-pill"> النقاط: <span dir="ltr"><span id="tfScore">0</span> / 6</span></span>
             <span style="color:var(--muted); font-weight:700" id="tfCount">السؤال 1 من 6</span>
-            <button class="chip-btn" type="button" id="tfRestart">↻ إعادة اللعب</button>
+            <button class="chip-btn" type="button" id="tfRestart"><svg class="ic" aria-hidden="true"><use href="#i-replay"/></svg> إعادة اللعب</button>
           </div>
           <div class="q-card">
             <div class="q-text" id="tfQ"></div>
             <div class="tf-row">
-              <button class="tf-btn" type="button" id="tfTrue">✓ صح</button>
-              <button class="tf-btn" type="button" id="tfFalse">✕ خطأ</button>
+              <button class="tf-btn" type="button" id="tfTrue"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> صح</button>
+              <button class="tf-btn" type="button" id="tfFalse"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg> خطأ</button>
             </div>
             <div class="feedback" id="tfFeed" role="status"></div>
             <div style="text-align:center; margin-top:18px">
-              <button class="btn teal-btn" type="button" id="tfNext" style="display:none">السؤال التالي ←</button>
+              <button class="btn teal-btn" type="button" id="tfNext" style="display:none">السؤال التالي <svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button>
             </div>
           </div>
           <div class="dots-row" id="tfDots"></div>
@@ -1110,8 +1271,8 @@ input[type=range]{accent-color:var(--teal)}
     <!-- 7 : stages timeline -->
     <section class="slide" aria-label="مراحل المرض">
       <div class="wrap">
-        <div class="kicker rise">رحلة المرض دون علاج</div>
-        <h2 class="rise d1">المؤشر يتحرك عبر <span class="grad">المراحل الأربع</span></h2>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg> دون علاج</div>
+        <h2 class="rise d1">المراحل <span class="grad">الأربع</span> للعدوى</h2>
         <div class="stage-pills rise d2" id="stagePills">
           <button class="stage-pill on" type="button" data-stage="0">1 · العدوى الحادة</button>
           <button class="stage-pill" type="button" data-stage="1">2 · الكمون السريري</button>
@@ -1119,7 +1280,7 @@ input[type=range]{accent-color:var(--teal)}
           <button class="stage-pill" type="button" data-stage="3">4 · مرحلة السيدا</button>
         </div>
         <div style="display:flex; align-items:center; gap:12px" class="rise d2">
-          <button class="sim-btn primary" type="button" id="stagePlay" style="flex:none">▶ تشغيل المراحل</button>
+          <button class="sim-btn primary" type="button" id="stagePlay" style="flex:none"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg> تشغيل المراحل</button>
           <input type="range" id="stageRange" min="0" max="3" step="0.01" value="0" aria-label="التنقل المستمر عبر مراحل المرض" style="flex:1">
         </div>
         <div class="grid2 rise d3">
@@ -1137,7 +1298,7 @@ input[type=range]{accent-color:var(--teal)}
               <div class="bar-head"><span>الحمل الفيروسي</span><span id="stageVlVal" class="red"></span></div>
               <div class="bar"><i id="stageVl" style="width:90%"></i></div>
             </div>
-            <p style="margin-top:14px">لاحظ المفارقة: أخطر مرحلة للانتقال هي <b>الأولى</b>، حين يكون الفيروس في ذروته والشخص لا يعرف بعد أنه مصاب.</p>
+            <p style="margin-top:14px">انتبهوا لنقطة مهمة: خطر نقل الفيروس يكون كبيراً في <b>المرحلة الأولى</b>، لأن كمية الفيروس في الدم تكون مرتفعة والشخص لا يعرف بعد أنه مصاب.</p>
           </div>
         </div>
       </div>
@@ -1146,31 +1307,31 @@ input[type=range]{accent-color:var(--teal)}
     <!-- 8 : testing journey -->
     <section class="slide" aria-label="رحلة الكشف">
       <div class="wrap">
-        <div class="kicker rise">سيناريو: شخص يشك أنه تعرّض للفيروس</div>
-        <h2 class="rise d1">رحلة الكشف <span class="grad">خطوة بخطوة</span></h2>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg> إذا شك شخص في أنه تعرض للفيروس</div>
+        <h2 class="rise d1">ماذا يفعل؟ <span class="grad">الكشف خطوة بخطوة</span></h2>
         <div class="journey rise d2" id="journey">
-          <button class="jstep on" type="button" data-j="0"><div class="n">1</div><h3>التعرّض حدث للتو؟</h3><p>الساعات الأولى حاسمة.</p></button>
+          <button class="jstep on" type="button" data-j="0"><div class="n">1</div><h3>التعرض حدث قبل قليل؟</h3><p>الساعات الأولى مهمة جداً.</p></button>
           <button class="jstep" type="button" data-j="1"><div class="n">2</div><h3>إجراء الكشف</h3><p>سريع، مجاني، وسري.</p></button>
-          <button class="jstep" type="button" data-j="2"><div class="n">3</div><h3>قراءة النتيجة</h3><p>ماذا تعني فعلاً؟</p></button>
+          <button class="jstep" type="button" data-j="2"><div class="n">3</div><h3>قراءة النتيجة</h3><p>ماذا تعني النتيجة؟</p></button>
           <button class="jstep" type="button" data-j="3"><div class="n">4</div><h3>الخطوة الموالية</h3><p>علاج أو وقاية.</p></button>
         </div>
         <div class="j-detail rise d3" id="jDetail" role="status"></div>
-        <div class="note rise d4">تذكّر: <b>الكشف هو الطريقة الوحيدة</b> لمعرفة الإصابة، لأن الأعراض قد تغيب لسنوات. وفي المغرب توفر جمعية محاربة السيدا <span class="en">ALCS</span> ومراكز الكشف فحوصات <b>مجانية وسرية</b>، وخط «بلا حرج» للإصغاء والتوجيه: <b class="en">06 14 184 184</b>.</div>
+        <div class="note rise d4"><b>الكشف هو الطريقة الوحيدة</b> لمعرفة الإصابة، لأن الأعراض قد لا تظهر لسنوات. في المغرب، جمعية محاربة السيدا <span class="en">ALCS</span> ومراكز الكشف يقدمون فحوصات <b>مجانية وسرية</b>. وهناك أيضاً خط «بلا حرج» للاستماع والتوجيه: <b class="en">06 14 184 184</b>.</div>
       </div>
     </section>
 
     <!-- 9 : treatment -->
     <section class="slide" aria-label="العلاج">
       <div class="wrap">
-        <div class="kicker rise">نقطة التحول في القصة</div>
-        <h2 class="rise d1 center">العلاج يغيّر <span class="grad">كل شيء</span> — شاهد الفرق</h2>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-pill"/></svg> العلاج</div>
+        <h2 class="rise d1 center">الفرق بين <span class="grad">غياب العلاج ووجوده</span></h2>
         <div class="switch-row rise d2">
-          <button class="switch-btn on-bad" type="button" id="treatOff">✕ دون علاج</button>
-          <button class="switch-btn" type="button" id="treatOn">✓ مع العلاج المنتظم</button>
+          <button class="switch-btn on-bad" type="button" id="treatOff"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg> دون علاج</button>
+          <button class="switch-btn" type="button" id="treatOn"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> مع العلاج المنتظم</button>
         </div>
         <div class="grid2 rise d3">
           <div class="card">
-            <div class="treat-visual" id="treatVisual" aria-hidden="true"><div class="tv-side"><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg></div><div class="tv-arrow">←</div><div class="tv-side"><div class="tv-cell"></div><div class="tv-cell"></div><div class="tv-cell"></div><div class="tv-cell"></div><div class="tv-cell"></div></div></div>
+            <div class="treat-visual" id="treatVisual" aria-hidden="true"><div class="tv-side"><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg><svg class="tv-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg></div><div class="tv-arrow"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></div><div class="tv-side"><div class="tv-cell"></div><div class="tv-cell"></div><div class="tv-cell"></div><div class="tv-cell"></div><div class="tv-cell"></div></div></div>
             <div class="meter" style="margin-top:2px">
               <div class="bar-head"><span>الحمل الفيروسي في الدم</span><span id="treatVlVal" class="red">مرتفع جداً</span></div>
               <div class="bar"><i id="treatVl" style="width:94%"></i></div>
@@ -1186,8 +1347,8 @@ input[type=range]{accent-color:var(--teal)}
           </div>
           <div class="card">
             <h3 id="treatTitle">دون علاج: الفيروس يتكاثر بحرية</h3>
-            <p id="treatText">يدمّر الفيروس خلايا <span class="en">CD4</span> سنة بعد سنة حتى تنهار المناعة وتظهر مرحلة السيدا وأمراضها الانتهازية.</p>
-            <div class="note" id="treatNote">لا يوجد بعد لقاح ولا شفاء نهائي… لكن توجد سيطرة شبه كاملة بالعلاج.</div>
+            <p id="treatText">يدمر الفيروس خلايا <span class="en">CD4</span> سنة بعد سنة، حتى تضعف المناعة كثيراً وتظهر مرحلة السيدا والأمراض المرتبطة بها.</p>
+            <div class="note" id="treatNote">إلى حد الآن لا يوجد لقاح ولا علاج يقضي على الفيروس نهائياً، لكن العلاج الحالي يسيطر عليه بشكل جيد جداً.</div>
           </div>
         </div>
       </div>
@@ -1196,30 +1357,30 @@ input[type=range]{accent-color:var(--teal)}
     <!-- 10 : prevention scenarios -->
     <section class="slide" aria-label="سيناريوهات الوقاية">
       <div class="wrap">
-        <div class="kicker rise">الوقاية في الحياة الواقعية</div>
-        <h2 class="rise d1">ماذا تفعل في هذه <span class="grad">المواقف</span>؟</h2>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> الوقاية</div>
+        <h2 class="rise d1">ثلاثة <span class="grad">مواقف</span> من الحياة اليومية</h2>
         <div class="grid3 rise d2" id="scenarios"></div>
-        <div class="note rise d3">وسائل الوقاية تجتمع ولا تتنافس: <b>الواقي</b>، <b>الكشف المنتظم</b>، عدم مشاركة الأدوات الحادة، <b>العلاج الوقائي قبل التعرّض PrEP</b> للفئات الأكثر عرضة، و<b>العلاج بعد التعرّض PEP</b> في الطوارئ.</div>
+        <div class="note rise d3">وسائل الوقاية معروفة: <b>استعمال الواقي</b>، و<b>الكشف عند الشك</b>، وعدم مشاركة الأدوات الحادة، و<b>العلاج الوقائي قبل التعرض PrEP</b> عند الأشخاص الأكثر عرضة، و<b>العلاج بعد التعرض PEP</b> في الحالات المستعجلة.</div>
       </div>
     </section>
 
     <!-- 11 : quiz -->
     <section class="slide" aria-label="اختبار الفهم">
       <div class="wrap">
-        <div class="kicker rise">الاختبار الختامي مع الجمهور</div>
-        <h2 class="rise d1 center">ماذا تذكّرنا؟ <span class="grad">6 أسئلة… والنتيجة في النهاية</span></h2>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg> في الأخير</div>
+        <h2 class="rise d1 center">ستة أسئلة <span class="grad">للمراجعة</span></h2>
         <div class="game-box rise d2" id="quizBox">
           <div class="game-head">
             <span class="score-pill"> النقاط: <span dir="ltr"><span id="quizScore">0</span> / 6</span></span>
             <span style="color:var(--muted); font-weight:700" id="quizCount">السؤال 1 من 6</span>
-            <button class="chip-btn" type="button" id="quizRestart">↻ إعادة الاختبار</button>
+            <button class="chip-btn" type="button" id="quizRestart"><svg class="ic" aria-hidden="true"><use href="#i-replay"/></svg> إعادة الاختبار</button>
           </div>
           <div class="q-card" id="quizCard">
             <div class="q-text" id="quizQ"></div>
             <div id="quizOpts"></div>
             <div class="feedback" id="quizFeed" role="status"></div>
             <div style="text-align:center; margin-top:18px">
-              <button class="btn teal-btn" type="button" id="quizNext" style="display:none">التالي ←</button>
+              <button class="btn teal-btn" type="button" id="quizNext" style="display:none">التالي <svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button>
             </div>
           </div>
           <div class="dots-row" id="quizDots"></div>
@@ -1231,22 +1392,23 @@ input[type=range]{accent-color:var(--teal)}
     <section class="slide" aria-label="الخاتمة">
       <div class="wrap center">
         <svg class="ribbon-big rise" viewBox="0 0 100 132" aria-hidden="true"><use href="#ribbonShape"/></svg>
-        <h2 class="rise d1" style="font-size:clamp(2.2rem,6vw,3.8rem)">الفيروس ينتقل بالدم والسوائل…<br><span class="grad">أما الوصم فينتقل بالجهل</span></h2>
-        <p class="lead rise d2" style="max-width:820px; margin:0 auto 22px">الشخص المتعايش مع <span class="en">HIV</span> والملتزم بعلاجه يعيش حياة طبيعية، يدرس ويعمل ويحب، ولا ينقل الفيروس. عدونا الحقيقي ليس المصاب… بل الخوف والتمييز ونقص المعلومة.</p>
+        <div class="kicker rise"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg> الخاتمة</div>
+        <h2 class="rise d1" style="font-size:clamp(2.2rem,6vw,3.8rem)">ثلاث نقاط <span class="grad">نختم بها</span></h2>
+        <p class="lead rise d2" style="max-width:820px; margin:0 auto 22px">الشخص الذي يعيش مع <span class="en">HIV</span> ويأخذ علاجه بانتظام يدرس ويعمل ويعيش حياته بشكل عادي، ولا ينقل الفيروس إذا كان حمله الفيروسي غير قابل للكشف. المشكلة الحقيقية ليست في المصاب، بل في الخوف والتمييز وقلة المعلومات الصحيحة.</p>
         <div class="grid3 rise d3" style="text-align:right">
-          <div class="card"><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="#2a7f76" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>اِحمِ نفسك</h3><p>الواقي، أدوات معقمة، وكشف منتظم عند أي شك.</p></div>
-          <div class="card"><div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>اِعرف حالتك</h3><p>الكشف سريع ومجاني وسري — والمعرفة المبكرة تنقذ الحياة.</p></div>
-          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 7-2.2 4.4-9.7 9-9.7 9Z" transform="scale(.92) translate(1,0)"/></svg></div><h3>ادعم، لا تُقصِ</h3><p>المصافحة والصداقة والاحترام لا تنقل شيئاً… إلا الإنسانية.</p></div>
+          <div class="card"><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="#2a7f76" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>احمِ نفسك</h3><p>استعمل الواقي، ولا تشارك الأدوات الحادة، وقم بالكشف عند أي شك.</p></div>
+          <div class="card"><div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>اعرف حالتك</h3><p>الكشف سريع ومجاني وسري. ومعرفة الحالة مبكراً تساعد على بدء العلاج في وقته.</p></div>
+          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 7-2.2 4.4-9.7 9-9.7 9Z" transform="scale(.92) translate(1,0)"/></svg></div><h3>لا تميّز ضد المصاب</h3><p>المصافحة والدراسة والعمل مع شخص مصاب لا تنقل الفيروس. عامله بشكل عادي واحترم خصوصيته.</p></div>
         </div>
         <div class="rise d4" style="margin-top:26px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap">
-          <button class="btn" type="button" data-goto="0">↻ إعادة العرض من البداية</button>
+          <button class="btn" type="button" data-goto="0"><svg class="ic" aria-hidden="true"><use href="#i-replay"/></svg> إعادة العرض من البداية</button>
           <button class="btn ghost" type="button" data-goto="10">إعادة الاختبار</button>
         </div>
         <div class="sources rise d5">
           المصادر: منظمة الصحة العالمية — <a href="https://www.who.int/news-room/fact-sheets/detail/hiv-aids" target="_blank" rel="noopener">صحيفة وقائع HIV والسيدا</a> ·
           برنامج الأمم المتحدة المشترك UNAIDS — <a href="https://www.unaids.org/sites/default/files/2026-07/2026_UNAIDS_Global_HIV_Factsheet_en.pdf" target="_blank" rel="noopener">إحصائيات 2025 العالمية</a> ·
           أرقام المغرب: البرنامج الوطني لمكافحة السيدا (2025) — <a href="https://www.moroccoworldnews.com/2025/12/270334/world-aids-day-morocco-reports-22-drop-in-hiv-aids-cases-over-past-decade/" target="_blank" rel="noopener">تصريح وزارة الصحة</a>
-          <br>الأرقام تقديرات وبائية لسنة 2025، واليوم العالمي لمكافحة السيدا يُحتفى به في 1 دجنبر من كل سنة.
+          <br>الأرقام المستعملة في هذا العرض هي تقديرات لسنة 2025. واليوم العالمي لمكافحة السيدا يكون في فاتح دجنبر من كل سنة.
         </div>
       </div>
     </section>
@@ -1255,11 +1417,11 @@ input[type=range]{accent-color:var(--teal)}
 
   <div class="player" id="player">
     <div class="player-row">
-      <button class="play-btn" id="playBtn" type="button" aria-label="تشغيل أو إيقاف التعليق الصوتي">▶</button>
+      <button class="play-btn" id="playBtn" type="button" aria-label="تشغيل أو إيقاف التعليق الصوتي"><svg class="ic ic-play" aria-hidden="true"><use href="#i-play"/></svg><svg class="ic ic-pause" aria-hidden="true"><use href="#i-pause"/></svg><span class="spinner" aria-hidden="true"></span></button>
       <div class="player-main">
         <div class="player-title">
-          <span id="playerTitle">التعليق الصوتي — الصفحة 1: الافتتاحية</span>
-          <span class="auto-badge" id="autoBadge"><i></i>العرض ينتقل وحده</span>
+          <span id="playerTitle">التعليق الصوتي — الصفحة 1: المقدمة</span>
+          <span class="auto-badge" id="autoBadge"><i></i>ينتقل وحده</span>
           <span class="wave" id="wave" aria-hidden="true"></span>
         </div>
         <div class="caption" id="caption"></div>
@@ -1268,19 +1430,19 @@ input[type=range]{accent-color:var(--teal)}
           <span class="seek-time" id="seekTime">0:00 / 0:00</span>
         </div>
       </div>
-      <button class="tog" id="autoTog" type="button" aria-pressed="true" title="الانتقال التلقائي بين الصفحات مع الصوت"><span class="tog-txt">تلقائي</span></button>
-      <button class="tog" id="followTog" type="button" aria-pressed="true" title="تقف الشاشة عند المربع الذي يقرأه الصوت، ثم تنتقل إلى الموالي"><span class="tog-txt">التمرير</span></button>
-      <button class="tog" id="musicTog" type="button" aria-pressed="false" title="الموسيقى الخلفية الهادئة"> <span class="tog-txt">موسيقى</span></button>
-      <button class="tog" id="replayBtn" type="button" title="إعادة تعليق هذه الصفحة من البداية">↻ <span class="tog-txt">إعادة</span></button>
-      <button class="tog" id="hidePlayerBtn" type="button" aria-expanded="true" aria-controls="player" title="إخفاء هذا الشريط حتى لا يحجب القراءة">⌄ <span class="tog-txt">إخفاء</span></button>
+      <button class="tog" id="autoTog" type="button" aria-pressed="true" title="الانتقال التلقائي بين الصفحات مع الصوت"><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg> <span class="tog-txt">تلقائي</span></button>
+      <button class="tog" id="followTog" type="button" aria-pressed="true" title="تقف الشاشة عند المربع الذي يقرأه الصوت، ثم تنتقل إلى الموالي"><svg class="ic" aria-hidden="true"><use href="#i-scroll"/></svg> <span class="tog-txt">التمرير</span></button>
+      <button class="tog" id="musicTog" type="button" aria-pressed="false" title="الموسيقى الخلفية الهادئة"><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg> <span class="tog-txt">موسيقى</span></button>
+      <button class="tog" id="replayBtn" type="button" title="إعادة تعليق هذه الصفحة من البداية"><svg class="ic" aria-hidden="true"><use href="#i-replay"/></svg> <span class="tog-txt">إعادة</span></button>
+      <button class="tog" id="hidePlayerBtn" type="button" aria-expanded="true" aria-controls="player" title="إخفاء هذا الشريط حتى لا يحجب القراءة"><svg class="ic" aria-hidden="true"><use href="#i-chev-d"/></svg> <span class="tog-txt">إخفاء</span></button>
     </div>
   </div>
 
   <footer class="bottombar">
-    <button class="nav-btn" id="prevBtn" type="button">→ السابق</button>
+    <button class="nav-btn" id="prevBtn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg> السابق</button>
     <nav class="dots" id="dots" aria-label="التنقل بين الصفحات"></nav>
-    <button class="nav-btn show-player" id="showPlayerBtn" type="button" aria-expanded="false" aria-controls="player" title="إظهار شريط الصوت من جديد" hidden> إظهار شريط الصوت ⌃</button>
-    <button class="nav-btn next" id="nextBtn" type="button">التالي ←</button>
+    <button class="nav-btn show-player" id="showPlayerBtn" type="button" aria-expanded="false" aria-controls="player" title="إظهار شريط الصوت من جديد" hidden><svg class="ic" aria-hidden="true"><use href="#i-chev-u"/></svg> إظهار شريط الصوت</button>
+    <button class="nav-btn next" id="nextBtn" type="button">التالي <svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button>
   </footer>
 </div>
 
@@ -1289,7 +1451,7 @@ input[type=range]{accent-color:var(--teal)}
   <div style="display:flex; align-items:center; gap:14px">
     <h2 style="margin:0">صفحات العرض</h2>
     <div style="flex:1"></div>
-    <button class="chip-btn" type="button" id="menuClose">✕ إغلاق</button>
+    <button class="chip-btn" type="button" id="menuClose"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg> إغلاق</button>
   </div>
   <div class="menu-grid" id="menuGrid"></div>
 </div>
@@ -1298,23 +1460,26 @@ input[type=range]{accent-color:var(--teal)}
 <div class="start" id="startOverlay" role="dialog" aria-label="بداية العرض">
   <div class="start-card">
     <svg class="ribbon-big" viewBox="0 0 100 132" aria-hidden="true"><use href="#ribbonShape"/></svg>
-    <h1>السيدا<br><span class="grad">الحقيقة أقوى من الخوف</span></h1>
-    <p>عرض في مادة علوم الحياة والأرض حول فيروس نقص المناعة البشري والسيدا، مع تعليق صوتي ومحاكاة وأسئلة للمناقشة مع القسم.</p>
-    <div class="start-feats"><span>12 صفحة</span><span>تعليق صوتي بالعربية</span><span>محاكاة وألعاب واختبار</span><span>يعمل على الهاتف والحاسوب</span></div>
+    <h1>السيدا<br><span class="grad">الفيروس والمرض والعلاج</span></h1>
+    <p>عرض في مادة علوم الحياة والأرض حول فيروس نقص المناعة البشري والسيدا. فيه شرح صوتي ورسوم متحركة وأسئلة قصيرة.</p>
+    <div class="start-feats"><span>12 صفحة</span><span>تعليق صوتي بالعربية</span><span>رسوم وأسئلة</span><span>يعمل على الهاتف والحاسوب</span></div>
     <div class="start-btns">
-      <button class="btn" id="startSound" type="button" autofocus>▶ ابدأ العرض كاملاً</button>
+      <button class="btn" id="startSound" type="button" autofocus><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg> ابدأ العرض مع الصوت</button>
       <button class="btn ghost" id="startSilent" type="button">ابدأ بدون صوت</button>
     </div>
-    <div class="start-note">اضغط «ابدأ العرض كاملاً» وسيقرأ الصوت كل صفحة وينتقل إلى الموالية وحده. يمكنك إيقاف الصوت واستئنافه، والتنقل بين الصفحات، في أي وقت.</div>
+    <div class="start-note">إذا ضغطت على «ابدأ العرض مع الصوت» سيقرأ الصوت كل صفحة ثم ينتقل إلى التي بعدها. يمكنك إيقاف الصوت أو التنقل بين الصفحات في أي وقت.</div>
   </div>
 </div>
-<button class="follow-toast" id="followToast" type="button">⏸ توقف التمرير التلقائي — اضغط لاستئنافه مع الصوت</button>
+<button class="follow-toast" id="followToast" type="button"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg> توقف التمرير التلقائي. اضغط لاستئنافه مع الصوت</button>
 <audio id="narrAudio" preload="auto"></audio>
 
 <script>
 (function(){
 "use strict";
-var TITLES=["الافتتاحية","HIV أم السيدا؟","المغرب بالأرقام","محاكاة هجوم الفيروس","طرق الانتقال","لعبة صح أو خطأ","مراحل المرض","رحلة الكشف","العلاج يغيّر كل شيء","سيناريوهات الوقاية","اختبار الفهم","الخاتمة"];
+function ic(n){return '<svg class="ic" aria-hidden="true"><use href="#i-'+n+'"/></svg>';}
+function setLbl(el,icon,label){ if(el) el.innerHTML=ic(icon)+" "+label; }
+var PAGE_ICONS=["book","scale","pin","virus","route","help","clock","search","pill","shield","list","flag"];
+var TITLES=["المقدمة","الفرق بين HIV والسيدا","السيدا في المغرب","كيف يهاجم الفيروس المناعة","طرق الانتقال","صح أم خطأ؟","مراحل المرض","الكشف","العلاج","الوقاية","أسئلة للمراجعة","الخاتمة"];
 var slides=[].slice.call(document.querySelectorAll(".slide"));
 var cur=0, total=slides.length;
 var prog=document.getElementById("progBar"), curNum=document.getElementById("curNum");
@@ -1326,7 +1491,7 @@ TITLES.forEach(function(t,i){
   d.setAttribute("aria-label","الانتقال إلى الصفحة "+(i+1)+": "+t);
   d.addEventListener("click",function(){go(i);}); dotsBox.appendChild(d);
   var m=document.createElement("button"); m.type="button"; m.className="menu-item";
-  m.innerHTML='<div class="mn">الصفحة '+(i+1)+'</div><div class="mt">'+t+'</div>';
+  m.innerHTML='<div class="mn">'+ic(PAGE_ICONS[i])+' الصفحة '+(i+1)+'</div><div class="mt">'+t+'</div>';
   m.addEventListener("click",function(){closeMenu(); go(i);}); menuGrid.appendChild(m);
 });
 var dots=[].slice.call(dotsBox.children), menuItems=[].slice.call(menuGrid.children);
@@ -1361,7 +1526,7 @@ function go(i){
   prog.style.width=((i+1)/total*100)+"%";
   curNum.textContent=i+1;
   prevBtn.disabled=i===0;
-  nextBtn.textContent=i===total-1?"النهاية ✓":"التالي ←";
+  nextBtn.innerHTML=i===total-1?("النهاية "+ic("flag")):("التالي "+ic("next"));
   nextBtn.disabled=i===total-1;
   dots.forEach(function(d,j){d.classList.toggle("on",j===i);});
   menuItems.forEach(function(m,j){m.classList.toggle("on",j===i);});
@@ -1392,9 +1557,12 @@ document.getElementById("stage").addEventListener("touchend",function(e){
 
 /* menu + fullscreen */
 var menu=document.getElementById("menu");
-function closeMenu(){menu.classList.remove("open");}
-document.getElementById("menuBtn").addEventListener("click",function(){menu.classList.add("open");});
+function closeMenu(){menu.classList.remove("open"); var mb=document.getElementById("menuBtn"); mb.classList.remove("open"); mb.setAttribute("aria-expanded","false");}
+document.getElementById("menuBtn").addEventListener("click",function(){menu.classList.add("open"); this.classList.add("open"); this.setAttribute("aria-expanded","true");});
 document.getElementById("menuClose").addEventListener("click",closeMenu);
+document.addEventListener("fullscreenchange",function(){
+  document.getElementById("fsBtn").classList.toggle("is-full",!!document.fullscreenElement);
+});
 document.getElementById("fsBtn").addEventListener("click",function(){
   if(document.fullscreenElement){ document.exitFullscreen().catch(function(){}); }
   else if(document.documentElement.requestFullscreen){ document.documentElement.requestFullscreen().catch(function(){}); }
@@ -1404,17 +1572,17 @@ document.getElementById("fsBtn").addEventListener("click",function(){
 
 /* slide 4 : simulation */
 var SIM=[
- {label:"خلية CD4 سليمة تقود دفاعات الجسم، والفيروس يقترب منها…",
-  text:"خلايا CD4 هي «قادة» الجهاز المناعي: تنسّق الدفاع ضد الميكروبات. ولهذا يستهدفها الفيروس تحديداً.",
+ {label:"خلية CD4 سليمة، والفيروس يقترب منها.",
+  text:"خلايا CD4 مهمة لأنها تنظم عمل جهاز المناعة. ولهذا يستهدفها الفيروس بالضبط.",
   cd4:96, cd4v:"عالية", vl:3, vlv:"منعدمة"},
- {label:"الفيروس يلتصق بسطح الخلية عبر مستقبلات CD4…",
-  text:"بروتينات على سطح الفيروس ترتبط بمستقبلات CD4 كما يرتبط مفتاح بقفله، ثم يندمج غشاء الفيروس مع غشاء الخلية.",
+ {label:"الفيروس يلتصق بسطح الخلية.",
+  text:"أجزاء على سطح الفيروس ترتبط بمستقبلات CD4 الموجودة على الخلية، ثم يندمج غشاء الفيروس مع غشاء الخلية.",
   cd4:92, cd4v:"عالية", vl:12, vlv:"تبدأ بالارتفاع"},
- {label:"المادة الوراثية للفيروس تدخل وتندمج في DNA الخلية…",
-  text:"يحوّل الفيروس مادته الوراثية ويدمجها في جينوم الخلية، فتصبح الخلية «مصنعاً» مجبراً على إنتاج نسخ جديدة من الفيروس.",
+ {label:"المادة الوراثية للفيروس تدخل إلى الخلية وتندمج فيها.",
+  text:"يدمج الفيروس مادته الوراثية في مادة الخلية نفسها، فتبدأ الخلية في إنتاج نسخ جديدة من الفيروس بدل أن تقوم بعملها العادي.",
   cd4:70, cd4v:"تتراجع", vl:55, vlv:"تتكاثر"},
- {label:"الخلية تموت وتتحرر آلاف النسخ لمهاجمة خلايا جديدة…",
-  text:"مع تكرار الدورة لسنوات ينهار عدد خلايا CD4، فتضعف المناعة تدريجياً. العلاج المضاد للفيروسات يكسر هذه الدورة.",
+ {label:"الخلية تموت وتخرج نسخ جديدة من الفيروس.",
+  text:"إذا تكرر هذا لسنوات ينقص عدد خلايا CD4 وتضعف المناعة. العلاج المضاد للفيروسات يوقف هذه العملية.",
   cd4:24, cd4v:"منهارة", vl:94, vlv:"مرتفعة جداً"}
 ];
 var simScene=document.getElementById("simScene"), simLabel=document.getElementById("simLabel"),
@@ -1435,11 +1603,11 @@ simBtns.forEach(function(b){
 });
 function stopSim(){
   if(simTimer){clearInterval(simTimer); simTimer=null;}
-  document.getElementById("simPlay").textContent="▶ تشغيل تلقائي";
+  setLbl(document.getElementById("simPlay"),"play","تشغيل تلقائي");
 }
 document.getElementById("simPlay").addEventListener("click",function(){
   if(simTimer){stopSim(); return;}
-  var step=0; setSim(0); this.textContent="⏸ إيقاف";
+  var step=0; setSim(0); setLbl(this,"pause","إيقاف");
   simTimer=setInterval(function(){
     step++;
     if(step>3){stopSim(); return;}
@@ -1463,17 +1631,17 @@ function buildDots(box,n){
 /* slide 6 : true/false */
 var TF=[
  {q:"المصافحة أو عناق شخص مصاب بـ HIV ينقل الفيروس.", a:false,
-  why:"لا ينتقل الفيروس باللمس أو العناق أو الحياة اليومية المشتركة إطلاقاً."},
+  why:"المصافحة والعناق والحياة اليومية المشتركة لا تنقل الفيروس."},
  {q:"قد يعيش المصاب سنوات طويلة بصحة جيدة ودون أي أعراض.", a:true,
-  why:"صحيح، خصوصاً مع العلاج. لهذا لا يمكن معرفة الإصابة من المظهر، بل بالكشف فقط."},
+  why:"نعم، خصوصاً مع العلاج. لهذا لا يمكن معرفة الإصابة من مظهر الشخص، بل بالكشف فقط."},
  {q:"العلاج الحالي يشفي من HIV نهائياً ويقضي على الفيروس تماماً.", a:false,
-  why:"لا يوجد شفاء نهائي بعد، لكن العلاج يسيطر على الفيروس ويجعله غير قابل للكشف في الدم."},
+  why:"إلى حد الآن لا يوجد علاج يقضي على الفيروس نهائياً، لكن العلاج الحالي يسيطر عليه ويجعله غير قابل للكشف في الدم."},
  {q:"مشاركة الإبر والمحاقن من أخطر طرق انتقال الفيروس.", a:true,
-  why:"صحيح، لأنها تنقل الدم الملوث مباشرة إلى مجرى الدم."},
+  why:"نعم، لأنها تنقل الدم الملوث مباشرة إلى دم الشخص الآخر."},
  {q:"لسعة البعوض يمكن أن تنقل فيروس HIV من شخص إلى آخر.", a:false,
-  why:"البعوض لا يحقن دم الشخص السابق، والفيروس لا يعيش ويتكاثر داخل جسمه."},
+  why:"البعوض لا ينقل دم الشخص السابق إلى الشخص الموالي، والفيروس لا يتكاثر داخل جسم البعوض."},
  {q:"الأم المصابة يمكن أن تنجب طفلاً سليماً إذا التزمت بالعلاج.", a:true,
-  why:"صحيح، العلاج أثناء الحمل يخفض خطر انتقال الفيروس إلى الطفل إلى أقل من 1%."}
+  why:"نعم. العلاج أثناء الحمل ينقص خطر انتقال الفيروس إلى الطفل إلى أقل من 1%."}
 ];
 var tfIdx=0, tfScore=0, tfAnswered=false;
 var tfQ=document.getElementById("tfQ"), tfFeed=document.getElementById("tfFeed"),
@@ -1497,10 +1665,10 @@ function answerTF(choice,btn){
   (item.a?tfTrue:tfFalse).classList.add("right");
   tfTrue.disabled=tfFalse.disabled=true;
   tfFeed.className="feedback show "+(ok?"good":"bad");
-  tfFeed.innerHTML="<b>"+(ok?"✓ أحسنت! إجابة صحيحة.":"✕ ليست الإجابة الصحيحة.")+"</b> "+item.why;
+  tfFeed.innerHTML="<b>"+(ok?"إجابة صحيحة.":"إجابة خاطئة.")+"</b> "+item.why;
   tfDots[tfIdx].className=ok?"done-good":"done-bad";
   document.getElementById("tfScore").textContent=tfScore;
-  tfNext.textContent=tfIdx===TF.length-1?"عرض النتيجة النهائية ":"السؤال التالي ←";
+  tfNext.innerHTML=tfIdx===TF.length-1?("عرض النتيجة النهائية "+ic("flag")):("السؤال التالي "+ic("next"));
   tfNext.style.display="inline-block";
 }
 tfTrue.addEventListener("click",function(){answerTF(true,tfTrue);});
@@ -1510,7 +1678,7 @@ tfNext.addEventListener("click",function(){
   else{
     tfQ.innerHTML="انتهت اللعبة! نتيجتك: <span class='grad'>"+tfScore+" من "+TF.length+"</span>";
     tfFeed.className="feedback show good";
-    tfFeed.innerHTML="<b>"+(tfScore>=5?"ممتاز! أنت جاهز لتوعية غيرك.":tfScore>=3?"جيد! راجع الصفحة الخامسة لترسيخ المعلومات.":"لا بأس، الخرافات منتشرة. أعد اللعب بعد مراجعة طرق الانتقال.")+"</b>";
+    tfFeed.innerHTML="<b>"+(tfScore>=5?"نتيجة جيدة جداً.":tfScore>=3?"نتيجة مقبولة. راجع صفحة طرق الانتقال مرة أخرى.":"راجع صفحة طرق الانتقال ثم حاول مرة أخرى.")+"</b>";
     tfNext.style.display="none";
     tfTrue.disabled=tfFalse.disabled=true;
   }
@@ -1523,20 +1691,20 @@ showTF();
 /* slide 7 : stages */
 var STAGES=[
  {t:"1 · العدوى الحادة (الأسابيع الأولى)",
-  x:"يتكاثر الفيروس بسرعة هائلة ويصل الحمل الفيروسي إلى ذروته. قد تظهر أعراض تشبه الإنفلونزا: حمى، تعب، طفح جلدي… وقد لا يظهر شيء.",
-  n:"في هذه المرحلة يكون خطر النقل في أعلى مستوياته، بينما الكشف المبكر جداً قد لا يلتقط العدوى بعد (فترة النافذة).",
+  x:"يتكاثر الفيروس بسرعة كبيرة وتصل كميته في الدم إلى أعلى مستوى. قد تظهر أعراض تشبه الزكام، مثل الحمى والتعب والطفح الجلدي، وقد لا يظهر أي شيء.",
+  n:"في هذه المرحلة يكون خطر نقل الفيروس كبيراً. والكشف إذا أجري مبكراً جداً قد لا يظهر العدوى بعد، وهذا ما يسمى فترة النافذة.",
   cd4:78, cd4v:"تنخفض مؤقتاً", vl:96, vlv:"في الذروة"},
  {t:"2 · الكمون السريري (قد يدوم سنوات)",
-  x:"يستعيد الجسم توازنه جزئياً ويختفي أي عرض. لكن الفيروس يواصل تدمير خلايا CD4 ببطء وصمت، والشخص يبدو بصحة تامة.",
-  n:"هذه أطول مرحلة، وهي سبب أهمية الكشف: دون فحص، لا أحد يعرف أنه مصاب.",
+  x:"تختفي الأعراض ويبدو الشخص بصحة جيدة. لكن الفيروس يواصل إضعاف خلايا CD4 ببطء.",
+  n:"هذه أطول مرحلة. وبسببها يبقى الكشف مهماً، لأن الشخص قد يكون مصاباً دون أن يعرف.",
   cd4:62, cd4v:"تتراجع ببطء", vl:45, vlv:"متوسطة"},
  {t:"3 · تراجع المناعة",
-  x:"ينخفض عدد CD4 أكثر، فتبدأ أعراض مثل فقدان الوزن، إسهال مزمن، تعب دائم، والتهابات متكررة لا تشفى بسهولة.",
-  n:"العلاج في هذه المرحلة ما زال قادراً على استعادة المناعة وإنقاذ الحياة.",
+  x:"ينقص عدد خلايا CD4 أكثر، وتبدأ أعراض مثل نقص الوزن والتعب المستمر والالتهابات المتكررة.",
+  n:"حتى في هذه المرحلة، العلاج ما زال قادراً على تقوية المناعة من جديد.",
   cd4:34, cd4v:"منخفضة", vl:72, vlv:"ترتفع مجدداً"},
  {t:"4 · مرحلة السيدا",
-  x:"عندما يقل عدد CD4 عن 200 خلية/مم³ أو تظهر أمراض انتهازية (سل، التهابات رئوية، بعض السرطانات)، نتحدث عن السيدا.",
-  n:"حتى هنا، العلاج المضاد للفيروسات يمكن أن يعيد بناء المناعة ويطيل الحياة بشكل كبير.",
+  x:"عندما يقل عدد خلايا CD4 عن 200 في كل مليمتر مكعب من الدم، أو تظهر أمراض خطيرة مثل السل والالتهابات الرئوية، نتكلم عن مرحلة السيدا.",
+  n:"حتى في هذه المرحلة، العلاج يمكن أن يقوي المناعة من جديد ويطيل حياة الشخص.",
   cd4:12, cd4v:"أقل من 200", vl:94, vlv:"مرتفعة جداً"}
 ];
 var stageRange=document.getElementById("stageRange");
@@ -1559,10 +1727,10 @@ setStage(0);
 
 /* slide 8 : journey */
 var JOURNEY=[
- "<b>حدث تعرّض عالي الخطورة قبل أقل من 72 ساعة؟</b> لا تنتظر نتيجة أي كشف: توجّه فوراً إلى المستشفى أو مركز متخصص لطلب <b>العلاج الوقائي بعد التعرّض (PEP)</b>، وهو علاج لمدة 28 يوماً يمنع تثبّت العدوى إذا بدأ مبكراً. كلما بدأ أسرع، كان أنجع.",
- "<b>الكشف سريع وبسيط:</b> اختبار دم سريع يعطي نتيجة أولية في دقائق، وهو مجاني وسري في مراكز الكشف وجمعيات مثل ALCS. انتبه لفترة النافذة: قد يحتاج الجسم أسابيع لإنتاج أجسام مضادة قابلة للكشف، فيُعاد الفحص بعد المدة التي ينصح بها الطبيب.",
- "<b>نتيجة سلبية</b> بعد انقضاء فترة النافذة تعني عدم وجود عدوى. أما <b>النتيجة الإيجابية الأولية</b> فلا تكفي وحدها: يجب تأكيدها بفحوصات مخبرية إضافية قبل أي استنتاج، ويرافقك الطاقم الصحي في كل خطوة بسرية تامة.",
- "<b>إذا تأكدت الإصابة:</b> يبدأ العلاج المضاد للفيروسات في أقرب وقت، فيسيطر على الفيروس ويحمي المناعة ويمنع النقل. <b>إذا كانت سلبية:</b> فرصة لوضع خطة وقاية: واقٍ، كشف دوري، وربما PrEP إذا كان الخطر مستمراً."
+ "<b>إذا حدث تعرض خطير قبل أقل من 72 ساعة</b>، لا تنتظر نتيجة الكشف. توجه بسرعة إلى المستشفى لطلب <b>العلاج الوقائي بعد التعرض (PEP)</b>. هذا العلاج يدوم 28 يوماً، وكلما بدأ مبكراً كانت نتيجته أفضل.",
+ "<b>الكشف سريع وبسيط.</b> اختبار الدم يعطي نتيجة أولية في دقائق، وهو مجاني وسري في مراكز الكشف وجمعيات مثل ALCS. انتبه لفترة النافذة: قد يحتاج الجسم إلى أسابيع قبل أن تظهر الأجسام المضادة في التحليل، وقد يطلب الطبيب إعادة الفحص بعد مدة.",
+ "<b>النتيجة السلبية</b> بعد انتهاء فترة النافذة تعني أنه لا توجد عدوى. أما <b>النتيجة الإيجابية الأولية</b> فلا تكفي وحدها، ويجب تأكيدها بفحوصات أخرى في المختبر. الطاقم الصحي يرافق الشخص في كل خطوة وبسرية.",
+ "<b>إذا تأكدت الإصابة</b> يبدأ العلاج في أقرب وقت، فيسيطر على الفيروس ويحمي المناعة. <b>وإذا كانت النتيجة سلبية</b>، يتفق الشخص مع الطبيب على طريقة الوقاية: استعمال الواقي، والكشف عند الشك، وربما العلاج الوقائي PrEP إذا بقي الخطر قائماً."
 ];
 var jDetail=document.getElementById("jDetail");
 var jSteps=[].slice.call(document.querySelectorAll("#journey .jstep"));
@@ -1577,12 +1745,12 @@ setJourney(0);
 var TREAT={
  off:{vl:94,vlv:"مرتفع جداً",cd4:22,cd4v:"تنهار تدريجياً",risk:85,riskv:"قائم",
    t:"دون علاج: الفيروس يتكاثر بحرية",
-   x:"يدمّر الفيروس خلايا CD4 سنة بعد سنة حتى تنهار المناعة وتظهر مرحلة السيدا وأمراضها الانتهازية.",
-   n:"لا يوجد بعد لقاح ولا شفاء نهائي… لكن توجد سيطرة شبه كاملة بالعلاج."},
+   x:"يدمر الفيروس خلايا CD4 سنة بعد سنة، حتى تضعف المناعة كثيراً وتظهر مرحلة السيدا والأمراض المرتبطة بها.",
+   n:"إلى حد الآن لا يوجد لقاح ولا علاج يقضي على الفيروس نهائياً، لكن العلاج الحالي يسيطر عليه بشكل جيد جداً."},
  on:{vl:2,vlv:"غير قابل للكشف",cd4:92,cd4v:"تستعيد قوتها",risk:1,riskv:"منعدم جنسياً (U=U)",
-   t:"مع العلاج: حياة طبيعية وطويلة",
-   x:"الأدوية المضادة للفيروسات (غالباً قرص واحد يومياً) توقف تكاثر الفيروس، فتتعافى المناعة ويعيش الشخص عمراً طبيعياً تقريباً.",
-   n:"U = U : حمل فيروسي غير قابل للكشف = لا انتقال للفيروس عبر العلاقات الجنسية. العلاج وقاية أيضاً!"}
+   t:"مع العلاج: حياة عادية",
+   x:"الأدوية المضادة للفيروسات، وغالباً هي قرص واحد في اليوم، تمنع الفيروس من التكاثر. هكذا ترجع المناعة إلى قوتها ويعيش الشخص حياة عادية تقريباً.",
+   n:"قاعدة U = U تعني أن الحمل الفيروسي غير القابل للكشف يعني عدم نقل الفيروس عن طريق العلاقات الجنسية."}
 };
 var tOff=document.getElementById("treatOff"), tOn=document.getElementById("treatOn");
 function setTreat(mode){
@@ -1610,13 +1778,13 @@ setTreat("off");
 var SCEN=[
  {t:"الموقف 1", q:"صديق يقترح عليك استعمال إبرة سبق أن استعملها غيرك «لمرة واحدة فقط».",
   opts:["لا بأس، مرة واحدة لا تضر","أرفض: أدوات الحقن لا تُشارك أبداً","أغسلها بالماء وأستعملها"], a:1,
-  why:"الغسل لا يعقّم. مشاركة الإبر ولو مرة واحدة قد تنقل HIV والتهاب الكبد. الرفض هو الحماية."},
+  why:"الغسل بالماء لا يعقم الإبرة. مشاركة الإبر ولو مرة واحدة قد تنقل فيروس HIV والتهاب الكبد أيضاً."},
  {t:"الموقف 2", q:"حدثت علاقة جنسية غير محمية مع شريك لا تعرف حالته، قبل يوم واحد.",
   opts:["أنتظر ظهور الأعراض","أتوجه فوراً لطلب PEP قبل مرور 72 ساعة","أتجاهل الأمر فالخطر ضعيف"], a:1,
-  why:"العلاج بعد التعرّض PEP فعّال إذا بدأ خلال 72 ساعة. الانتظار يضيّع فرصة الوقاية."},
+  why:"العلاج بعد التعرض PEP يكون فعالاً إذا بدأ قبل مرور 72 ساعة. الانتظار يضيع فرصة الوقاية."},
  {t:"الموقف 3", q:"اكتشفت أن زميلك في القسم متعايش مع HIV ويتابع علاجه.",
   opts:["أتجنب الجلوس بجانبه","أعامله بشكل طبيعي وأدعمه دون إفشاء سره","أخبر باقي الزملاء لتحذيرهم"], a:1,
-  why:"الدراسة والصداقة والمصافحة لا تنقل الفيروس. السرية والدعم حق له، والوصم هو الخطر الحقيقي."}
+  why:"الدراسة والمصافحة والجلوس بجانبه لا تنقل الفيروس. حالته الصحية أمر يخصه، ولا يجب إخبار الآخرين دون إذنه."}
 ];
 var scenBox=document.getElementById("scenarios");
 SCEN.forEach(function(sc){
@@ -1635,7 +1803,7 @@ SCEN.forEach(function(sc){
         else if(k===j&&!ok)o.classList.add("wrong");
       });
       feed.className="feedback show "+(ok?"good":"bad");
-      feed.innerHTML="<b>"+(ok?"✓ تصرف صحيح!":"✕ انتبه!")+"</b> "+sc.why;
+      feed.innerHTML="<b>"+(ok?"هذا هو التصرف الصحيح.":"هذا تصرف خاطئ.")+"</b> "+sc.why;
     });
     card.appendChild(b);
   });
@@ -1647,22 +1815,22 @@ SCEN.forEach(function(sc){
 var QUIZ=[
  {q:"ما الفرق الصحيح بين HIV والسيدا؟",
   opts:["هما اسمان للشيء نفسه","HIV هو الفيروس، والسيدا هي المرحلة المتقدمة من العدوى","السيدا فيروس وHIV مرض"], a:1,
-  why:"HIV فيروس يهاجم المناعة، والسيدا مرحلة متأخرة تظهر عند انهيارها دون علاج."},
+  why:"HIV هو الفيروس الذي يهاجم المناعة، والسيدا هي المرحلة الأخيرة التي تظهر عندما تضعف المناعة كثيراً دون علاج."},
  {q:"أي مما يلي لا ينقل فيروس HIV؟",
   opts:["مشاركة الإبر","مشاركة الطعام والمصافحة","العلاقة الجنسية غير المحمية"], a:1,
-  why:"الحياة اليومية المشتركة آمنة تماماً: لا مصافحة ولا طعام ولا عناق ينقل الفيروس."},
+  why:"الحياة اليومية المشتركة لا تنقل الفيروس: لا المصافحة ولا الطعام ولا العناق."},
  {q:"ما الخلايا التي يستهدفها الفيروس أساساً؟",
   opts:["خلايا CD4 المناعية","خلايا الدم الحمراء","الخلايا العصبية"], a:0,
-  why:"يستهدف خلايا CD4 قائدة الدفاع المناعي، فيضعف الجسم أمام الأمراض الانتهازية."},
+  why:"يستهدف خلايا CD4 التي تنظم عمل جهاز المناعة، فيضعف الجسم أمام الأمراض الأخرى."},
  {q:"ما الطريقة الوحيدة لمعرفة الإصابة بـ HIV؟",
   opts:["ملاحظة الأعراض","المظهر الخارجي للشخص","إجراء الكشف المخبري"], a:2,
-  why:"قد تغيب الأعراض لسنوات، فالكشف وحده يعطي الجواب اليقيني."},
+  why:"الأعراض قد لا تظهر لسنوات، والكشف وحده يعطي الجواب الصحيح."},
  {q:"ماذا يعني مبدأ U = U؟",
   opts:["العلاج يشفي نهائياً من الفيروس","الحمل الفيروسي غير القابل للكشف يعني عدم نقل الفيروس جنسياً","الكشف غير ضروري مع العلاج"], a:1,
-  why:"من يلتزم بالعلاج ويصبح حمله الفيروسي غير قابل للكشف لا ينقل HIV جنسياً."},
+  why:"من يأخذ علاجه بانتظام ويصبح حمله الفيروسي غير قابل للكشف لا ينقل الفيروس عن طريق العلاقات الجنسية."},
  {q:"بعد تعرّض عالي الخطورة، ما المهلة القصوى لبدء العلاج الوقائي PEP؟",
   opts:["72 ساعة","شهر كامل","سنة واحدة"], a:0,
-  why:"يجب بدء PEP في أقرب وقت وقبل مرور 72 ساعة على التعرّض ليكون فعّالاً."}
+  why:"يجب بدء هذا العلاج في أقرب وقت، وقبل مرور 72 ساعة على التعرض."}
 ];
 var qIdx=0, qScore=0, qAnswered=false;
 var quizQ=document.getElementById("quizQ"), quizOpts=document.getElementById("quizOpts"),
@@ -1691,10 +1859,10 @@ function showQuiz(){
         else if(k===j&&!ok)o.classList.add("wrong");
       });
       quizFeed.className="feedback show "+(ok?"good":"bad");
-      quizFeed.innerHTML="<b>"+(ok?"✓ إجابة صحيحة!":"✕ إجابة غير صحيحة.")+"</b> "+item.why;
+      quizFeed.innerHTML="<b>"+(ok?"إجابة صحيحة.":"إجابة خاطئة.")+"</b> "+item.why;
       quizDots[qIdx].className=ok?"done-good":"done-bad";
       document.getElementById("quizScore").textContent=qScore;
-      quizNext.textContent=qIdx===QUIZ.length-1?"عرض النتيجة النهائية ":"السؤال التالي ←";
+      quizNext.innerHTML=qIdx===QUIZ.length-1?("عرض النتيجة النهائية "+ic("flag")):("السؤال التالي "+ic("next"));
       quizNext.style.display="inline-block";
     });
     quizOpts.appendChild(b);
@@ -1703,20 +1871,20 @@ function showQuiz(){
 }
 function showQuizResult(){
   var pct=Math.round(qScore/QUIZ.length*100);
-  var msg=qScore===6?"علامة كاملة! أنت سفير توعية حقيقي. ":
-          qScore>=4?"أحسنت! فهمك قوي، واصل نشر المعلومة الصحيحة.":
-          qScore>=2?"بداية طيبة، أعد تصفح الصفحات ثم حاول مجدداً.":
-          "لا بأس، المهم أننا تعلمنا. أعد العرض وحاول مرة أخرى.";
+  var msg=qScore===6?"أجبت عن الأسئلة الستة كلها بشكل صحيح.":
+          qScore>=4?"نتيجة جيدة.":
+          qScore>=2?"راجع الصفحات السابقة ثم حاول مرة أخرى.":
+          "راجع العرض من البداية ثم حاول مرة أخرى.";
   quizCard.innerHTML=
     "<div class='center'>"+
     "<div class='result-ring'><svg width='190' height='190' viewBox='0 0 190 190'>"+
     "<circle class='ring-bg' cx='95' cy='95' r='85'/><circle class='ring-val' id='ringVal' cx='95' cy='95' r='85'/></svg>"+
     "<div class='result-num'><b dir='ltr'>"+qScore+" / "+QUIZ.length+"</b><span>"+pct+"%</span></div></div>"+
     "<div class='q-text' style='margin-bottom:10px'>"+msg+"</div>"+
-    "<p>نتيجتك ظهرت فوراً كما وعدناك: كل اختيار في هذا العرض له نتيجة وتفسير.</p>"+
+    "<p>هذه هي نتيجتك في الأسئلة الستة.</p>"+
     "<div style='display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:16px'>"+
-    "<button class='btn' type='button' id='quizAgain'>↻ إعادة الاختبار</button>"+
-    "<button class='btn teal-btn' type='button' id='quizToEnd'>إلى الخاتمة ←</button></div></div>";
+    "<button class='btn' type='button' id='quizAgain'>"+ic("replay")+" إعادة الاختبار</button>"+
+    "<button class='btn teal-btn' type='button' id='quizToEnd'>إلى الخاتمة "+ic("next")+"</button></div></div>";
   requestAnimationFrame(function(){
     setTimeout(function(){
       document.getElementById("ringVal").style.strokeDashoffset=534-(534*pct/100);
@@ -1733,7 +1901,7 @@ function restartQuiz(){
   qIdx=0; qScore=0;
   quizCard.innerHTML="<div class='q-text' id='quizQ'></div><div id='quizOpts'></div>"+
     "<div class='feedback' id='quizFeed' role='status'></div>"+
-    "<div style='text-align:center; margin-top:18px'><button class='btn teal-btn' type='button' id='quizNext' style='display:none'>التالي ←</button></div>";
+    "<div style='text-align:center; margin-top:18px'><button class='btn teal-btn' type='button' id='quizNext' style='display:none'>التالي "+ic("next")+"</button></div>";
   quizQ=document.getElementById("quizQ"); quizOpts=document.getElementById("quizOpts");
   quizFeed=document.getElementById("quizFeed"); quizNext=document.getElementById("quizNext");
   quizNext.addEventListener("click",function(){
@@ -1747,42 +1915,42 @@ document.getElementById("quizRestart").addEventListener("click",restartQuiz);
 showQuiz();
 
 /* ===== single interface: sidebar pages + voice narration + music + sfx ===== */
-var NARR=["أهلاً بكم في هذا العرض التفاعلي حول السيدا. فيروس صغير غيّر حياة ملايين البشر، لكن العلم غيّر القصة. سنتعرف معاً على فيروس نقص المناعة البشري، وكيف يهاجم جهاز المناعة، وكيف نحمي أنفسنا والآخرين. اليوم يتعايش مع الفيروس نحو واحد وأربعين مليون شخص في العالم، ويتلقى أكثر من اثنين وثلاثين مليوناً منهم العلاج. والرسالة الأهم منذ البداية: من يلتزم بعلاجه ويصبح حمله الفيروسي غير قابل للكشف، لا ينقل الفيروس جنسياً. الحقيقة أقوى من الخوف، فلنبدأ الرحلة.", "أولاً، لا نخلط بين الاسمين. إتش آي في هو الفيروس نفسه، يدخل الجسم ويهاجم خلايا المناعة ببطء، وقد يعيش الشخص به سنوات طويلة دون أعراض، خصوصاً مع العلاج. أما السيدا فهي المرحلة المتقدمة، عندما تنهار المناعة وتظهر أمراض خطيرة. انظروا إلى المحاكاة أسفل الشاشة: السنوات تمر، وخلايا المناعة تتراجع تدريجياً دون علاج. وبعد قليل سيبدأ العلاج تلقائياً داخل المحاكاة، لتشاهدوا كيف يتوقف التراجع ويستعيد الجسم قوته. الكشف والعلاج المبكران يغيّران كل شيء.", "أين نحن في المغرب؟ يتعايش مع الفيروس نحو ثلاثة وعشرين ألفاً وخمسمئة شخص، مع نحو تسعمئة وتسعين إصابة جديدة مقدّرة كل سنة. نسبة الانتشار بين عموم السكان منخفضة، لكنها ليست صفراً. الخبر الجيد أن الإصابات الجديدة تراجعت باثنين وعشرين في المئة، والوفيات بخمسة وخمسين في المئة خلال عشر سنوات. وثلاث جهات تستحوذ على أغلب الحالات المبلّغ عنها. ويبقى نحو واحد من كل خمسة مصابين لا يعرف حالته بعد. لهذا يبقى الكشف المبكر وكسر الوصم أولوية، والكشف والعلاج متوفران مجاناً وبسرية.", "الآن نشاهد الهجوم عن قرب. خلايا سي دي أربعة هي قادة الجهاز المناعي، تنسّق الدفاع ضد الميكروبات، ولهذا يستهدفها الفيروس تحديداً. يقترب الفيروس من الخلية، ويلتصق بسطحها كما يرتبط مفتاح بقفله، ثم يدخل ويحوّل مادته الوراثية ويدمجها في جينوم الخلية. عندها تصبح الخلية مصنعاً مجبراً على إنتاج نسخ جديدة، حتى تموت وتتحرر آلاف الفيروسات لمهاجمة خلايا أخرى. ومع تكرار هذه الدورة لسنوات تضعف المناعة. العلاج المضاد للفيروسات يكسر هذه الدورة.", "كيف ينتقل الفيروس؟ عبر أربع طرق فقط: العلاقات الجنسية غير المحمية، والدم الملوث ومشاركة الإبر، ومن الأم إلى طفلها دون علاج، والأدوات الحادة الملوثة غير المعقمة. وستنفتح البطاقات الأربع واحدة تلو الأخرى أمامكم لقراءة التفاصيل. وفي المقابل، لا ينتقل أبداً عبر الحياة اليومية: لا بالمصافحة، ولا بالعناق، ولا بمشاركة الطعام، ولا في الحمّامات والمسابح، ولا بلسعات البعوض، ولا بالدراسة والعمل معاً. معرفة طرق الانتقال الحقيقية تحمينا من العدوى ومن الخوف معاً.", "حان وقت لعبة سريعة مع القسم: صح أم خطأ؟ ستظهر أمامكم ست عبارات عن الحياة اليومية مع الفيروس. فكّروا في كل عبارة، وستظهر الإجابة الصحيحة مع التفسير والنقاط تباعاً أمامكم. تذكّروا ما تعلمناه: الفيروس لا ينتقل بالمصافحة أو العناق، والعلاج يسيطر عليه لكنه لا يشفي منه نهائياً بعد، ومشاركة الإبر خطيرة جداً، والأم الملتزمة بالعلاج يمكن أن تنجب طفلاً سليماً. وفي النهاية تظهر النتيجة الكاملة، ثم ننتقل معاً إلى الصفحة الموالية دون أن تلمسوا أي زر.", "دون علاج، تمر العدوى بأربع مراحل. الأولى هي العدوى الحادة في الأسابيع الأولى، حيث يتكاثر الفيروس بسرعة ويصل إلى ذروته، وقد تظهر أعراض تشبه الإنفلونزا. الثانية هي الكمون السريري، وقد يدوم سنوات دون أي عرض، بينما يدمّر الفيروس المناعة بصمت. الثالثة هي تراجع المناعة، مع فقدان الوزن والالتهابات المتكررة. والرابعة هي مرحلة السيدا، عندما تنهار المناعة وتظهر الأمراض الانتهازية. لاحظوا أن أخطر مرحلة لنقل الفيروس هي الأولى، حين لا يعرف الشخص بعد أنه مصاب.", "تخيّلوا شخصاً يشك أنه تعرّض للفيروس، فماذا يفعل؟ إذا حدث تعرّض عالي الخطورة قبل أقل من اثنتين وسبعين ساعة، عليه التوجه فوراً لطلب العلاج الوقائي بعد التعرّض. ثم يأتي الكشف: اختبار سريع ومجاني وسري، مع الانتباه لفترة النافذة التي قد يحتاج فيها الجسم أسابيع لإنتاج أجسام مضادة قابلة للكشف. النتيجة الإيجابية الأولية يجب تأكيدها مخبرياً. وإذا تأكدت الإصابة يبدأ العلاج فوراً، وإذا كانت سلبية توضع خطة وقاية. الكشف هو الطريقة الوحيدة لمعرفة الإصابة.", "هنا نقطة التحول في القصة كلها: العلاج. شاهدوا أولاً حال الجسم دون علاج، ثم سيتبدّل المشهد تلقائياً إلى حاله مع العلاج المنتظم لتلاحظوا الفرق. الأدوية المضادة للفيروسات، وغالباً قرص واحد يومياً، توقف تكاثر الفيروس، فينخفض الحمل الفيروسي حتى يصبح غير قابل للكشف، وتستعيد خلايا المناعة قوتها، ويعيش الشخص عمراً طبيعياً تقريباً. وهذا هو مبدأ يو يساوي يو: حمل فيروسي غير قابل للكشف يعني عدم نقل الفيروس عبر العلاقات الجنسية. لا يوجد بعد لقاح ولا شفاء نهائي، لكن توجد سيطرة شبه كاملة بالعلاج.", "الوقاية تُبنى في مواقف الحياة الواقعية. أمامكم ثلاثة مواقف: صديق يقترح مشاركة إبرة مستعملة، وعلاقة غير محمية حدثت قبل يوم واحد، وزميل في القسم متعايش مع الفيروس ويتابع علاجه. فكّروا في كل موقف، وسيظهر التصرف الصحيح مع التفسير تباعاً. وتذكّروا أن وسائل الوقاية تجتمع ولا تتنافس: الواقي، والكشف المنتظم، وعدم مشاركة الأدوات الحادة، والعلاج الوقائي قبل التعرّض للفئات الأكثر عرضة، والعلاج بعد التعرّض في الطوارئ. ثم ننتقل تلقائياً إلى الاختبار الختامي.", "وصلنا إلى الاختبار الختامي مع الجمهور. ستة أسئلة تلخص أهم ما تعلمناه: الفرق بين الفيروس والسيدا، وطرق الانتقال، والخلايا المستهدفة، وأهمية الكشف، ومبدأ يو يساوي يو، ومهلة العلاج الوقائي بعد التعرّض. فكّروا في كل سؤال، وستظهر الإجابة الصحيحة مع التفسير تباعاً، وفي النهاية تظهر النتيجة الكاملة. وبالتوفيق للجميع.", "في الختام، تذكّروا هذه الرسالة: الفيروس ينتقل بالدم والسوائل، أما الوصم فينتقل بالجهل. الشخص المتعايش مع الفيروس والملتزم بعلاجه يعيش حياة طبيعية، يدرس ويعمل ويحب، ولا ينقل الفيروس. عدونا الحقيقي ليس المصاب، بل الخوف والتمييز ونقص المعلومة. احموا أنفسكم، واعرفوا حالتكم بالكشف، وادعموا الآخرين بدل إقصائهم. المصافحة والصداقة والاحترام لا تنقل شيئاً، إلا الإنسانية. شكراً لحسن انتباهكم."];
-var DUR=[43.08,43.36,49.32,43.04,43.20,40.04,43.68,42.76,46.64,43.96,30.32,39.40]; /* narration seconds per page */
+var NARR=["موضوعنا اليوم هو السيدا. كثير من الناس يخلطون بين الفيروس والمرض، وبعضهم يخاف حتى من مصافحة شخص مصاب. في هذا العرض سنوضح الفرق أولاً، ثم نرى كيف يهاجم الفيروس المناعة، وكيف ينتقل وكيف لا ينتقل، وفي الأخير نتكلم عن الكشف والعلاج والوقاية. في العالم اليوم نحو واحد وأربعين مليون شخص يعيشون مع الفيروس، وأكثر من اثنين وثلاثين مليوناً منهم يأخذون العلاج. والنقطة المهمة التي سنعود إليها أكثر من مرة: إذا كان الحمل الفيروسي غير قابل للكشف بفضل العلاج، فالشخص لا ينقل الفيروس عن طريق العلاقات الجنسية.", "نبدأ بالفرق بين الكلمتين. إتش آي في هو اسم الفيروس. يدخل إلى الجسم ويضعف خلايا المناعة شيئاً فشيئاً، وقد تمر سنوات دون أن تظهر أي أعراض. أما السيدا فليست فيروساً، بل هي المرحلة الأخيرة عندما تضعف المناعة كثيراً وتبدأ أمراض خطيرة في الظهور. انظروا إلى الرسم أسفل الصفحة. السنوات تمر وخلايا المناعة تنقص ببطء. بعد قليل سيبدأ العلاج في المحاكاة، وستلاحظون أن المنحنى يتغير وأن خلايا المناعة ترجع إلى الارتفاع.", "ماذا عن المغرب؟ التقديرات تقول إن نحو ثلاثة وعشرين ألفاً وخمسمئة شخص يعيشون مع الفيروس، وإن الإصابات الجديدة تقارب تسعمئة وتسعين حالة في السنة. النسبة العامة منخفضة، حوالي صفر فاصلة صفر ثمانية في المئة، لكنها موجودة ولا يجب تجاهلها. خلال عشر سنوات نقصت الإصابات الجديدة باثنين وعشرين في المئة، ونقصت الوفيات بخمسة وخمسين في المئة. أغلب الحالات المسجلة تأتي من ثلاث جهات: الدار البيضاء سطات، ومراكش آسفي، وسوس ماسة. والمشكلة أن واحداً من كل خمسة مصابين تقريباً لا يعرف حالته، وهذا ما يجعل الكشف مهماً.", "الآن نتابع ما يحدث داخل الجسم. الفيروس يستهدف خلايا تسمى سي دي أربعة، وهي خلايا مهمة لأنها تنظم عمل جهاز المناعة. في البداية يقترب الفيروس من الخلية ويلتصق بها. بعد ذلك يدخل مادته الوراثية ويدمجها في مادة الخلية نفسها. من هنا تبدأ الخلية في إنتاج نسخ جديدة من الفيروس بدل أن تقوم بعملها العادي. وفي النهاية تموت الخلية وتخرج النسخ الجديدة لمهاجمة خلايا أخرى. إذا تكرر هذا لسنوات، ينقص عدد خلايا المناعة ويضعف الجسم. العلاج يوقف هذه العملية.", "كيف ينتقل الفيروس من شخص إلى آخر؟ هناك أربع طرق معروفة: العلاقات الجنسية دون واق، والدم الملوث ومشاركة الإبر، ومن الأم إلى طفلها إذا لم تأخذ العلاج، والأدوات الحادة الملوثة غير المعقمة. البطاقات الأربع أمامكم ستفتح واحدة بعد أخرى، وفيها شرح قصير لكل طريقة. في المقابل، أشياء كثيرة لا تنقل الفيروس أبداً: المصافحة، والعناق، والأكل معاً، والحمامات والمسابح، ولسعات البعوض، والدراسة أو العمل مع شخص مصاب. الخلط بين الطرق الحقيقية وهذه الأشياء هو سبب كثير من الخوف غير المبرر.", "نتوقف قليلاً مع ست عبارات، ونحكم على كل واحدة: صح أم خطأ؟ ستظهر الإجابة مع شرح قصير بعد كل عبارة، وفي النهاية تظهر النتيجة. تذكروا ما قلناه قبل قليل. المصافحة والعناق لا ينقلان الفيروس. العلاج يسيطر على الفيروس لكنه لا يقضي عليه نهائياً إلى حد الآن. مشاركة الإبر خطيرة فعلاً. والأم التي تأخذ علاجها بانتظام تستطيع أن تلد طفلاً سليماً. بعد النتيجة ننتقل مباشرة إلى الصفحة التالية.", "إذا لم يأخذ الشخص العلاج، تمر العدوى عادة بأربع مراحل. الأولى في الأسابيع الأولى بعد الإصابة، يتكاثر فيها الفيروس بسرعة وقد تظهر أعراض تشبه الزكام. الثانية طويلة، قد تدوم سنوات، لا يشعر فيها الشخص بشيء رغم أن الفيروس يواصل إضعاف المناعة. في الثالثة تبدأ الأعراض في الظهور بوضوح، مثل نقص الوزن والالتهابات المتكررة. أما الرابعة فهي مرحلة السيدا، حيث تكون المناعة ضعيفة جداً. انتبهوا لنقطة مهمة: خطر نقل الفيروس يكون كبيراً في المرحلة الأولى، لأن كمية الفيروس في الدم تكون مرتفعة والشخص لا يعرف بعد أنه مصاب.", "لنفترض أن شخصاً شك في أنه تعرض للفيروس. ماذا يفعل؟ إذا كان التعرض خطيراً ومرت أقل من اثنتين وسبعين ساعة، يجب أن يتوجه بسرعة إلى المستشفى لطلب العلاج الوقائي بعد التعرض. بعد ذلك يأتي الكشف، وهو اختبار سريع ومجاني وسري. لكن يجب الانتباه إلى فترة النافذة، فقد يحتاج الجسم إلى أسابيع قبل أن تظهر الأجسام المضادة في التحليل. إذا كانت النتيجة الأولى إيجابية، لا تكفي وحدها ويجب تأكيدها في المختبر. وإذا تأكدت الإصابة يبدأ العلاج، أما إذا كانت النتيجة سلبية فيتفق الشخص مع الطبيب على طريقة الوقاية.", "نصل الآن إلى العلاج. في البداية سترون حال الجسم دون علاج، ثم سيتغير المشهد إلى حاله مع العلاج المنتظم. الأدوية المضادة للفيروسات، وغالباً هي قرص واحد في اليوم، تمنع الفيروس من التكاثر. هكذا تنقص كميته في الدم حتى تصبح غير قابلة للكشف، وترجع خلايا المناعة إلى قوتها، ويعيش الشخص حياة عادية تقريباً. ومن هنا جاءت قاعدة يو يساوي يو، أي أن الحمل الفيروسي غير القابل للكشف يعني عدم نقل الفيروس عن طريق العلاقات الجنسية. إلى حد الآن لا يوجد لقاح ولا علاج يقضي على الفيروس نهائياً، لكن العلاج الحالي يسيطر عليه بشكل جيد جداً.", "الوقاية تظهر في مواقف عادية من الحياة. أمامكم ثلاثة مواقف: صديق يقترح استعمال إبرة مستعملة، وعلاقة غير محمية حدثت قبل يوم واحد، وزميل في القسم يعيش مع الفيروس ويتابع علاجه. فكروا في كل موقف، وسيظهر التصرف الصحيح مع الشرح. وسائل الوقاية معروفة: استعمال الواقي، والكشف عند الشك، وعدم مشاركة الأدوات الحادة، والعلاج الوقائي قبل التعرض عند الأشخاص الأكثر عرضة، والعلاج بعد التعرض في الحالات المستعجلة. بعد هذه المواقف نمر إلى أسئلة أخيرة.", "في الأخير، ستة أسئلة قصيرة لمراجعة أهم ما جاء في العرض: الفرق بين الفيروس والسيدا، وطرق الانتقال، والخلايا التي يستهدفها الفيروس، وأهمية الكشف، وقاعدة يو يساوي يو، ومهلة العلاج الوقائي بعد التعرض. ستظهر الإجابة الصحيحة مع شرح بسيط بعد كل سؤال، وفي النهاية تظهر النتيجة كاملة.", "نختم بثلاث نقاط. الأولى: احموا أنفسكم باستعمال الواقي وعدم مشاركة الأدوات الحادة. الثانية: عند أي شك، الكشف سريع ومجاني وسري، ومعرفة الحالة مبكراً تساعد على بدء العلاج في وقته. الثالثة: الشخص الذي يعيش مع الفيروس ويأخذ علاجه بانتظام يدرس ويعمل ويعيش حياته بشكل عادي، ولا ينقل الفيروس إذا كان حمله الفيروسي غير قابل للكشف. المشكلة الحقيقية ليست في المصاب، بل في الخوف والتمييز وقلة المعلومات الصحيحة. شكراً على انتباهكم."];
+var DUR=[45.32,36.92,44.96,42.96,46.84,36.40,43.28,44.64,45.04,40.44,25.12,36.96]; /* narration seconds per page */
 var handsFree=true; /* one click, then voice + scroll + simulations + answers run alone */
 /* Real sentence start times (seconds) measured from the narration files
    themselves (the pauses between sentences), so captions, highlights and
    scrolling land on the sentence actually being spoken. */
 var SENT_STARTS=[
- [0,3.52,9.89,18.86,29.07,39.64],
- [0,2.69,14.69,21.86,30.03,39.54],
- [0,1.90,13.20,19.12,29.58,34.42,40.35],
- [0,2.63,11.90,24.39,35.22,39.57],
- [0,1.98,16.42,22.77,37.71],
- [0,4.28,8.74,15.23,32.19],
- [0,3.77,14.10,23.07,29.39,36.18],
- [0,4.88,15.34,27.92,32.61,39.17],
- [0,3.87,13.46,30.70,39.84],
- [0,3.92,17.74,23.33,40.41],
- [0,3.53,20.21,28.77],
- [0,8.74,18.77,25.24,31.56,37.59]
+ [0, 2.1, 9.19, 22.25, 31.83],
+ [0, 2.41, 4.93, 12.83, 22.19, 24.63, 28.35],
+ [0, 1.32, 12.67, 20.7, 29.06, 37.33],
+ [0, 2.92, 10.83, 14.98, 21.06, 28.07, 34.61, 40.27],
+ [0, 3.42, 18.34, 25.45, 40.19],
+ [0, 6.19, 12.67, 14.82, 18.77, 24.81, 27.3, 32.74],
+ [0, 4.83, 12.59, 20.39, 26.6, 31.99],
+ [0, 3.79, 4.99, 15.44, 20.61, 29.48, 35.7],
+ [0, 1.71, 8.6, 16.99, 25.06, 35.71],
+ [0, 3.55, 16.89, 21.9, 37.48],
+ [0, 18.8],
+ [0, 1.76, 7.01, 16.13, 29.17, 35.69]
 ];
 /* Reading anchors: [sentence index, fraction inside that sentence, element selector].
    The screen dwells on the exact box being read, moves only when the voice moves
    to the next box, and pans slowly through a box taller than the screen. */
 var READ_STOPS=[
- /* 1 opening */ [[0,0,"h1"],[1,0,".lead"],[3,0,".hero-stats .stat:nth-child(1)"],[3,0.56,".hero-stats .stat:nth-child(2)"],[4,0,".hero-stats .stat:nth-child(3)"],[5,0,"h1"]],
- /* 2 HIV vs AIDS */ [[0,0,"h2"],[1,0,".vs .card:nth-child(1)"],[2,0,".vs .card:nth-child(3)"],[3,0,"#yearsSim"]],
- /* 3 Morocco */ [[0,0,"h2"],[1,0,".hero-stats .stat:nth-child(1)"],[1,0.51,".hero-stats .stat:nth-child(2)"],[2,0,".hero-stats .stat:nth-child(4)"],[3,0,".note"],[4,0,".grid2>.card"],[5,0,".grid2>.card p:last-child"],[6,0,".note"]],
- /* 4 CD4 attack */ [[0,0,"#simScene"],[1,0,"#simText"],[2,0,"#simScene"],[4,0,".sim-grid .meter"],[5,0,".sim-grid .card .meter:last-child"]],
+ /* 1 opening */ [[0,0,"h1"],[1,0,".lead"],[3,0,".hero-stats .stat:nth-child(1)"],[3,0.56,".hero-stats .stat:nth-child(2)"],[4,0,".hero-stats .stat:nth-child(3)"]],
+ /* 2 HIV vs AIDS */ [[0,0,"h2"],[1,0,".vs .card:nth-child(1)"],[3,0,".vs .card:nth-child(3)"],[4,0,"#yearsSim"]],
+ /* 3 Morocco */ [[0,0,"h2"],[1,0,".hero-stats .stat:nth-child(1)"],[1,0.51,".hero-stats .stat:nth-child(2)"],[2,0,".hero-stats .stat:nth-child(4)"],[3,0,".note"],[4,0,".grid2>.card"],[5,0,".grid2>.card p:last-child"]],
+ /* 4 CD4 attack */ [[0,0,"#simScene"],[1,0,"#simText"],[2,0,"#simScene"],[6,0,".sim-grid .meter"],[7,0,".sim-grid .card .meter:last-child"]],
  /* 5 transmission */ [[0,0,"h2"],[1,0.14,".tcard:nth-child(1)"],[1,0.33,".tcard:nth-child(2)"],[1,0.52,".tcard:nth-child(3)"],[1,0.75,".tcard:nth-child(4)"],[2,0,".grid4"],[3,0,".wrap>.card"]],
  /* 6 true/false */ [[0,0,"h2"],[1,0,".q-card"]],
  /* 7 stages */ [[0,0,".stage-pills"],[1,0,".grid2 .card:first-child"],[5,0,".grid2 .card:last-child p"]],
- /* 8 testing */ [[0,0,"h2"],[1,0,"#jDetail"],[5,0,".note"]],
- /* 9 treatment */ [[0,0,"h2"],[1,0,".switch-row"],[1,0.32,".grid2>.card:first-child"],[2,0.66,".grid2>.card:last-child"],[3,0,"#treatNote"]],
+ /* 8 testing */ [[0,0,"h2"],[2,0,"#jDetail"],[6,0,".note"]],
+ /* 9 treatment */ [[0,0,"h2"],[1,0,".switch-row"],[1,0.32,".grid2>.card:first-child"],[2,0.66,".grid2>.card:last-child"],[4,0,"#treatNote"]],
  /* 10 scenarios */ [[0,0,"h2"],[1,0.15,".scenario:nth-child(1)"],[1,0.40,".scenario:nth-child(2)"],[1,0.67,".scenario:nth-child(3)"],[2,0,"#scenarios"],[3,0,".note"]],
  /* 11 quiz */ [[0,0,"h2"],[1,0,".q-card"]],
- /* 12 conclusion */ [[0,0,"h2"],[1,0,".lead"],[3,0,".grid3 .card:nth-child(1)"],[3,0.23,".grid3 .card:nth-child(2)"],[3,0.55,".grid3 .card:nth-child(3)"],[5,0,".sources"]]
+ /* 12 conclusion */ [[0,0,"h2"],[1,0,".grid3 .card:nth-child(1)"],[2,0,".grid3 .card:nth-child(2)"],[3,0,".grid3 .card:nth-child(3)"],[5,0,".sources"]]
 ];
 var readingStops=[], readingStopIdx=-1, readingEl=null, readingStopEnd=1, scrollAnim=null;
 var soundOn=false, autoAdvance=true, musicOn=false, overlayGone=false, userPaused=false, voiceStalled=false;
@@ -1800,7 +1968,7 @@ for(var wi=0;wi<22;wi++){ var wb=document.createElement("i");
 var sideList=document.getElementById("sideList"), sideItems=[];
 TITLES.forEach(function(t,i){
   var b=document.createElement("button"); b.type="button"; b.className="side-item";
-  b.innerHTML='<span class="sn">'+(i+1)+'</span><span>'+t+'</span>';
+  b.innerHTML='<span class="sn">'+(i+1)+'</span>'+ic(PAGE_ICONS[i])+'<span>'+t+'</span>';
   b.setAttribute("aria-label","الصفحة "+(i+1)+": "+t);
   b.addEventListener("click",function(){go(i);});
   sideList.appendChild(b); sideItems.push(b);
@@ -1937,13 +2105,13 @@ function resumeSimsWithVoice(){
   }
 }
 function updateSimPlayLabels(frozen){
-  var lbl=frozen?"⏸ متوقفة مع الصوت":"⏸ إيقاف مؤقت";
+  var lbl=frozen?"متوقفة مع الصوت":"إيقاف مؤقت";
   if(typeof yearsState!=="undefined"&&yearsState&&yearsState.playing&&typeof yEls!=="undefined"&&yEls&&yEls.yearsPlay)
-    yEls.yearsPlay.textContent=lbl;
+    setLbl(yEls.yearsPlay,"pause",lbl);
   if(typeof simState!=="undefined"&&simState&&simState.playing&&typeof simPlayBtn!=="undefined"&&simPlayBtn)
-    simPlayBtn.textContent=lbl;
+    setLbl(simPlayBtn,"pause",lbl);
   if(typeof stageState!=="undefined"&&stageState&&stageState.playing&&typeof stagePlayBtn!=="undefined"&&stagePlayBtn)
-    stagePlayBtn.textContent=lbl;
+    setLbl(stagePlayBtn,"pause",lbl);
 }
 function syncVoiceFreeze(){
   var f=voiceFrozen();
@@ -1968,16 +2136,16 @@ function syncSimsToVoice(){
     var durS=(yearsState.durationMs||16000)/1000;
     yearsState.year=Math.max(0,Math.min(1,(t-0.45)/durS))*12;
     if(handsFree){
-      var healT=DUR[1]*0.70;
+      var healT=DUR[1]*0.77;
       var healYear=Math.max(0.05,Math.min(11.9,((healT-0.45)/durS)*12));
       if(t>=healT&&yearsState.treatAt===null){
         yearsState.treatAt=healYear;
         yEls.yearsHeal.classList.add("done");
-        yEls.yearsHeal.textContent="✓ بدأ العلاج في السنة "+healYear.toFixed(1);
+        setLbl(yEls.yearsHeal,"check","بدأ العلاج في السنة "+healYear.toFixed(1));
       }else if(t<healT&&yearsState.treatAt!==null){
         yearsState.treatAt=null;
         yEls.yearsHeal.classList.remove("done");
-        yEls.yearsHeal.textContent=" ابدأ العلاج الآن";
+        setLbl(yEls.yearsHeal,"pill","ابدأ العلاج الآن");
       }
     }
     updateYears();
@@ -2056,21 +2224,21 @@ function playNarration(i){
   return pr;
 }
 function stopNarration(){
-  audio.pause(); player.classList.remove("playing"); playBtn.textContent="▶"; duckMusic();
+  audio.pause(); player.classList.remove("playing"); duckMusic();
 }
 audio.addEventListener("play",function(){
-  player.classList.add("playing"); playBtn.textContent="⏸"; userPaused=false;
+  player.classList.add("playing"); userPaused=false;
   playerTitle.textContent="التعليق الصوتي — الصفحة "+(cur+1)+" من 12: "+TITLES[cur];
   syncVoiceFreeze(); duckMusic();
 });
 audio.addEventListener("pause",function(){
-  player.classList.remove("playing"); playBtn.textContent="▶"; voiceStalled=false;
+  player.classList.remove("playing"); voiceStalled=false;
   if(overlayGone&&soundOn&&userPaused&&!audio.ended)
-    playerTitle.textContent="⏸ الصوت متوقف — الحركات متوقفة معه";
+    playerTitle.textContent="الصوت متوقف، والحركات متوقفة معه.";
   syncVoiceFreeze(); duckMusic();
 });
-audio.addEventListener("waiting",function(){ voiceStalled=true; syncVoiceFreeze(); });
-audio.addEventListener("playing",function(){ voiceStalled=false; syncVoiceFreeze(); });
+audio.addEventListener("waiting",function(){ voiceStalled=true; player.classList.add("loading"); syncVoiceFreeze(); });
+audio.addEventListener("playing",function(){ voiceStalled=false; player.classList.remove("loading"); syncVoiceFreeze(); });
 audio.addEventListener("timeupdate",function(){
   if(voiceStalled){ voiceStalled=false; syncVoiceFreeze(); }
   if(audio.duration){ seek.value=Math.round(audio.currentTime/audio.duration*1000); }
@@ -2085,17 +2253,17 @@ function scheduleAdvance(ms){
   autoTimer=schedulePausable(function(){ autoTimer=null; if(cur<total-1) go(cur+1); },ms,null);
 }
 audio.addEventListener("ended",function(){
-  player.classList.remove("playing"); playBtn.textContent="▶";
+  player.classList.remove("playing"); player.classList.remove("loading");
   voiceStalled=false; narrationEnded=true; syncVoiceFreeze(); duckMusic();
   showCaptionSent(captionSents.length-1);
   if(!soundOn||!autoAdvance) return;
   if(demoPending){
-    playerTitle.textContent="⏳ نكمل الأسئلة ثم ننتقل تلقائياً إلى الصفحة الموالية…";
+    playerTitle.textContent="نكمل الأسئلة ثم ننتقل إلى الصفحة التالية.";
     return;
   }
   if(cur<total-1){ scheduleAdvance(800); }
   else {
-    playerTitle.textContent=" انتهى العرض — شكراً لحسن انتباهكم";
+    playerTitle.textContent="انتهى العرض. شكراً على انتباهكم.";
     sfx("win"); confettiBurst();
   }
 });
@@ -2395,7 +2563,7 @@ function onPage(i){
     later(function(){ if(cur===1) startYearsSim(); },450);
     if(auto) later(function(){
       if(cur===1&&yearsState.treatAt===null) autoClick(yEls.yearsHeal);
-    },DUR[1]*700); /* treatment starts as the voice announces it */
+    },DUR[1]*770); /* treatment starts as the voice announces it */
   }
   if(i===3){
     simState.durationMs=paceMs(3,14000)*0.9;
@@ -2411,7 +2579,7 @@ function onPage(i){
     var cards=[].slice.call(document.querySelectorAll(".tcard"));
     if(auto) cards.forEach(function(c){ c.classList.remove("open"); });
     cards.forEach(function(c,idx){
-      var at=auto? DUR[4]*1000*[0.094,0.156,0.221,0.295][idx] : 900+idx*3400; /* each card opens as the voice names it */
+      var at=auto? DUR[4]*1000*[0.09,0.16,0.23,0.30][idx] : 900+idx*3400; /* each card opens as the voice names it */
       later(function(){
         if(cur!==4||cardsUserTouched) return;
         if(auto) c.classList.add("open");
@@ -2423,7 +2591,7 @@ function onPage(i){
     if(auto) setJourney(0);
     var steps=auto? [1,2,3] : [1,2,3,0,1,2,3];
     steps.forEach(function(step,k){
-      var at=auto? DUR[7]*1000*[0.36,0.65,0.75][k] : (k+1)*3800; /* step changes with its sentence */
+      var at=auto? DUR[7]*1000*[0.35,0.46,0.80][k] : (k+1)*3800; /* step changes with its sentence */
       later(function(){ if(cur===7&&!journeyUserTouched) setJourney(step); },at);
     });
   }
@@ -2431,7 +2599,7 @@ function onPage(i){
     if(auto){ setTreat("off"); syncTreatVisual("off"); }
     later(function(){
       if(cur===8&&!treatUserTouched){ setTreat("on"); syncTreatVisual("on"); }
-    },auto? DUR[8]*160 : 4600); /* switches when the voice says it switches */
+    },auto? DUR[8]*190 : 4600); /* switches when the voice says it switches */
   }
   if(auto&&(i===5||i===9||i===10)) startDemo(i);
   if(soundOn&&overlayGone&&!userPaused){ playNarration(i); }
@@ -2533,7 +2701,7 @@ function drawYearsPaths(){
   yEls.vlPath.setAttribute("d",pathFrom(vlLogAt,chYvl));
 }
 function fmtCopies(log){
-  if(log<1.7) return "غير قابل للكشف ✓";
+  if(log<1.7) return "غير قابل للكشف";
   var v=Math.pow(10,log);
   if(v>=1000000) return (v/1000000).toFixed(1).replace(".",",")+" مليون نسخة/مل";
   if(v>=1000) return Math.round(v/1000)+" ألف نسخة/مل";
@@ -2558,24 +2726,24 @@ function updateYears(){
   yEls.vlDot.setAttribute("cx",cx); yEls.vlDot.setAttribute("cy",chYvl(vl));
   var status,cls,health;
   if(T!==null&&y>T+0.25){
-    status=" العلاج يسيطر على الفيروس"; cls="good";
-    health=vl<1.7?"الحمل الفيروسي غير قابل للكشف: لا ينقل الفيروس جنسياً، والمناعة تتعافى."
-                  :"الفيروس يتراجع بسرعة والمناعة تستعيد قوتها تدريجياً.";
+    status="العلاج يسيطر على الفيروس"; cls="good";
+    health=vl<1.7?"الحمل الفيروسي غير قابل للكشف، والمناعة ترجع إلى قوتها."
+                  :"كمية الفيروس تنقص بسرعة وخلايا المناعة ترجع إلى الارتفاع.";
   }else if(y<0.4){ status="العدوى الحادة"; cls="warn";
-    health="الفيروس يتكاثر بسرعة هائلة، وقد تظهر أعراض تشبه الإنفلونزا."; }
+    health="الفيروس يتكاثر بسرعة كبيرة، وقد تظهر أعراض تشبه الزكام."; }
   else if(y<7){ status="الكمون السريري"; cls="warn";
-    health="يبدو الشخص بصحة تامة، لكن الفيروس يدمّر المناعة بصمت."; }
+    health="يبدو الشخص بصحة جيدة، لكن الفيروس يواصل إضعاف المناعة."; }
   else if(y<10.4){ status="تراجع المناعة"; cls="bad";
-    health="التهابات متكررة وتعب وفقدان وزن… المناعة تضعف بوضوح."; }
+    health="التهابات متكررة وتعب ونقص في الوزن. المناعة تضعف بوضوح."; }
   else { status="مرحلة السيدا"; cls="bad";
-    health="المناعة منهارة والأمراض الانتهازية تهدد الحياة دون علاج."; }
+    health="المناعة ضعيفة جداً، والأمراض الخطيرة تهدد حياة الشخص دون علاج."; }
   yEls.yearStatus.textContent=status;
   yEls.yearStatus.className="status-pill "+cls;
   yEls.healthTxt.textContent=health;
   if(y>=11.99){
     yEls.yearsMsg.textContent=(T!==null)
-      ? "✓ انتهت المحاكاة: بفضل العلاج الذي بدأ في السنة "+T.toFixed(1)+"، بقيت المناعة قوية والفيروس تحت السيطرة. قارن مع الخط المتقطع دون علاج."
-      : "وصلنا إلى مرحلة السيدا بعد 12 سنة دون علاج. أعد المحاكاة واضغط «ابدأ العلاج» في سنة مبكرة لترى كيف تتغير القصة.";
+      ? "انتهت المحاكاة. العلاج الذي بدأ في السنة "+T.toFixed(1)+" حافظ على قوة المناعة وسيطر على الفيروس. قارن هذا مع الخط المتقطع الذي يبين ما يحدث دون علاج."
+      : "وصلنا إلى مرحلة السيدا بعد 12 سنة دون علاج. أعد المحاكاة واضغط «ابدأ العلاج» في سنة مبكرة ولاحظ الفرق.";
   }
 }
 function yearsFrame(ts){
@@ -2596,19 +2764,19 @@ function yearsFrame(ts){
 function startYearsSim(){
   if(yearsState.year>=12) resetYears(false);
   yearsState.playing=true; yearsState.lastTs=null;
-  yEls.yearsPlay.textContent="⏸ إيقاف مؤقت";
+  setLbl(yEls.yearsPlay,"pause","إيقاف مؤقت");
   cancelAnimationFrame(yearsState.raf);
   yearsState.raf=requestAnimationFrame(yearsFrame);
 }
 function pauseYearsSim(){
   yearsState.playing=false; cancelAnimationFrame(yearsState.raf);
-  if(yEls.yearsPlay) yEls.yearsPlay.textContent=yearsState.year>=12?"↻ إعادة المحاكاة":"▶ تشغيل";
+  if(yEls.yearsPlay) setLbl(yEls.yearsPlay,yearsState.year>=12?"replay":"play",yearsState.year>=12?"إعادة المحاكاة":"تشغيل");
 }
 function resetYears(play){
   yearsState.year=0; yearsState.treatAt=null;
   yEls.yearsHeal.classList.remove("done");
-  yEls.yearsHeal.textContent=" ابدأ العلاج الآن";
-  yEls.yearsMsg.textContent="المحاكاة تتحرك وحدها عاماً بعد عام… راقب منحنى المناعة وهو يتراجع ببطء دون علاج.";
+  setLbl(yEls.yearsHeal,"pill","ابدأ العلاج الآن");
+  yEls.yearsMsg.textContent="السنوات تمر واحدة بعد أخرى. لاحظ كيف تنقص خلايا المناعة ببطء دون علاج.";
   updateYears();
   if(play) startYearsSim();
 }
@@ -2635,8 +2803,8 @@ yEls.yearsHeal.addEventListener("click",function(){
   if(yearsState.year>=11.8){ yearsState.treatAt=1; yearsState.year=1; }
   else yearsState.treatAt=Math.max(yearsState.year,0.05);
   this.classList.add("done");
-  this.textContent="✓ بدأ العلاج في السنة "+yearsState.treatAt.toFixed(1);
-  yEls.yearsMsg.textContent=" بدأ العلاج! لاحظ كيف ينحني المنحنى: الحمل الفيروسي ينهار وخلايا CD4 تتعافى، بينما الخط المتقطع يريك ما كان سيحدث دون علاج.";
+  setLbl(this,"check","بدأ العلاج في السنة "+yearsState.treatAt.toFixed(1));
+  yEls.yearsMsg.textContent="بدأ العلاج. لاحظ كيف تنقص كمية الفيروس وترجع خلايا CD4 إلى الارتفاع، بينما يبين الخط المتقطع ما كان سيحدث دون علاج.";
   sfx("heal"); confettiBurst();
   updateYears();
   if(!autoClicking&&voiceFrozen()){ yearsState.manual=true; yearsState.resumeWithVoice=false; }
@@ -2732,13 +2900,13 @@ function cd4Frame(ts){
 function startCd4Sim(){
   if(simState.t>=1) simState.t=0;
   simState.playing=true; simState.lastTs=null;
-  simPlayBtn.textContent="⏸ إيقاف مؤقت";
+  setLbl(simPlayBtn,"pause","إيقاف مؤقت");
   cancelAnimationFrame(simState.raf);
   simState.raf=requestAnimationFrame(cd4Frame);
 }
 function pauseCd4Sim(){
   simState.playing=false; cancelAnimationFrame(simState.raf);
-  if(simPlayBtn) simPlayBtn.textContent=simState.t>=1?"↻ إعادة المحاكاة":"▶ تشغيل المحاكاة";
+  if(simPlayBtn) setLbl(simPlayBtn,simState.t>=1?"replay":"play",simState.t>=1?"إعادة المحاكاة":"تشغيل المحاكاة");
 }
 simPlayBtn.addEventListener("click",function(){
   if(simState.playing){ simState.manual=false; simState.resumeWithVoice=false; pauseCd4Sim(); }
@@ -2796,13 +2964,13 @@ function stageFrame(ts){
 function startStageSim(){
   if(stageState.t>=3) stageState.t=0;
   stageState.playing=true; stageState.lastTs=null;
-  stagePlayBtn.textContent="⏸ إيقاف مؤقت";
+  setLbl(stagePlayBtn,"pause","إيقاف مؤقت");
   cancelAnimationFrame(stageState.raf);
   stageState.raf=requestAnimationFrame(stageFrame);
 }
 function pauseStageSim(){
   stageState.playing=false; cancelAnimationFrame(stageState.raf);
-  if(stagePlayBtn) stagePlayBtn.textContent=stageState.t>=3?"↻ إعادة المراحل":"▶ تشغيل المراحل";
+  if(stagePlayBtn) setLbl(stagePlayBtn,stageState.t>=3?"replay":"play",stageState.t>=3?"إعادة المراحل":"تشغيل المراحل");
 }
 stagePlayBtn.addEventListener("click",function(){
   if(stageState.playing){ stageState.manual=false; stageState.resumeWithVoice=false; pauseStageSim(); }
