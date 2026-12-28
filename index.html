@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>عرض السيدا التفاعلي</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#070b16; --bg2:#0b1224; --panel:rgba(255,255,255,.055); --panel2:rgba(255,255,255,.09);
-  --line:rgba(255,255,255,.14); --ink:#f4f7ff; --muted:#aebbd6; --red:#ff3355; --red2:#ff7a59;
-  --teal:#2ee6c8; --gold:#ffc94d; --violet:#9b8cff; --good:#35e0a1; --bad:#ff5c73;
+  --line:rgba(255,255,255,.14); --ink:#f4f7ff; --muted:#5d6d78; --red:#b23a48; --red2:#b85c4c;
+  --teal:#2a7f76; --gold:#c9a227; --violet:#6b6fa3; --good:#1e7a4c; --bad:#b23a48;
   --radius:22px; --bottom:0px;
 }
 *{box-sizing:border-box}
@@ -21,19 +21,18 @@ html,body{height:100%}
 body{
   margin:0; font-family:"IBM Plex Sans Arabic",system-ui,sans-serif; color:var(--ink);
   background:
-    radial-gradient(900px 600px at 85% -10%, rgba(255,51,85,.20), transparent 60%),
-    radial-gradient(900px 700px at 8% 110%, rgba(46,230,200,.14), transparent 60%),
+    radial-gradient(900px 600px at 85% -10%, rgba(178,58,72,.20), transparent 60%),
+    radial-gradient(900px 700px at 8% 110%, rgba(23,97,107,.14), transparent 60%),
     radial-gradient(700px 500px at 50% 45%, rgba(80,90,255,.12), transparent 65%),
     linear-gradient(160deg,var(--bg2),var(--bg) 60%);
   overflow:hidden;
 }
-#bgCanvas{position:fixed; inset:0; width:100%; height:100%; opacity:.55; pointer-events:none}
 button{font-family:inherit; cursor:pointer; min-height:44px}
 button:focus-visible, a:focus-visible, input:focus-visible{outline:3px solid var(--teal); outline-offset:2px}
 .app{position:relative; z-index:1; height:100dvh; display:flex; flex-direction:column}
 /* ---------- top bar ---------- */
 .topbar{display:flex; align-items:center; gap:10px; padding:12px 16px 8px}
-.brand{display:flex; align-items:center; gap:10px; font-family:Cairo,sans-serif; font-weight:900; font-size:1.05rem}
+.brand{display:flex; align-items:center; gap:10px; font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; font-size:1.05rem}
 .brand .ribbon{width:26px; height:34px; flex:none}
 .topbar .spacer{flex:1}
 .chip-btn{background:var(--panel); border:1px solid var(--line); color:var(--ink); border-radius:999px; padding:8px 16px; font-weight:700; font-size:.92rem; transition:.2s; white-space:nowrap}
@@ -57,15 +56,15 @@ button:focus-visible, a:focus-visible, input:focus-visible{outline:3px solid var
 .wrap{max-width:1120px; margin:0 auto; min-height:100%; display:flex; flex-direction:column; justify-content:center}
 .kicker{display:inline-flex; align-items:center; gap:8px; color:var(--red2); font-weight:800; font-size:.95rem; margin-bottom:10px}
 .kicker::before{content:""; width:34px; height:3px; border-radius:99px; background:linear-gradient(90deg,var(--red),var(--gold))}
-h1,h2{font-family:Cairo,sans-serif; line-height:1.25; margin:0 0 14px}
-h1{font-size:clamp(2.6rem,8vw,5.2rem); font-weight:900}
-h2{font-size:clamp(1.9rem,5vw,3.1rem); font-weight:900}
-h3{font-family:Cairo,sans-serif; margin:0 0 8px; font-size:1.25rem}
+h1,h2{font-family:"IBM Plex Sans Arabic",sans-serif; line-height:1.25; margin:0 0 14px}
+h1{font-size:clamp(2.6rem,8vw,5.2rem); font-weight:700}
+h2{font-size:clamp(1.9rem,5vw,3.1rem); font-weight:700}
+h3{font-family:"IBM Plex Sans Arabic",sans-serif; margin:0 0 8px; font-size:1.25rem}
 p{line-height:1.9; color:var(--muted); font-size:clamp(1rem,2vw,1.15rem); margin:0 0 14px}
 p b, li b{color:var(--ink)}
-.lead{font-size:clamp(1.1rem,2.6vw,1.45rem); color:#dbe4f7}
-.grad{background:linear-gradient(90deg,#ff5c73,#ff9a5c,#ffc94d); -webkit-background-clip:text; background-clip:text; color:transparent}
-.teal{color:var(--teal)} .red{color:#ff8095} .gold{color:var(--gold)}
+.lead{font-size:clamp(1.1rem,2.6vw,1.45rem); color:#3c4c58}
+.grad{background:linear-gradient(90deg,#b23a48,#c98a3d,#c9a227); -webkit-background-clip:text; background-clip:text; color:transparent}
+.teal{color:var(--teal)} .red{color:#a83242} .gold{color:var(--gold)}
 .en{direction:ltr; unicode-bidi:embed; font-weight:800; letter-spacing:.02em}
 .rise{opacity:0; transform:translateY(26px)}
 .slide.active .rise{animation:rise .7s cubic-bezier(.22,1,.36,1) forwards}
@@ -73,22 +72,22 @@ p b, li b{color:var(--ink)}
 @keyframes rise{to{opacity:1; transform:none}}
 /* ---------- buttons ---------- */
 .btn{border:none; border-radius:999px; padding:13px 30px; font-size:1.08rem; font-weight:800; color:#fff;
-  background:linear-gradient(120deg,var(--red),#ff6a3d); box-shadow:0 10px 30px rgba(255,51,85,.35); transition:.2s}
-.btn:hover{transform:translateY(-2px) scale(1.02); box-shadow:0 16px 38px rgba(255,51,85,.45)}
+  background:linear-gradient(120deg,var(--red),#b23a48); box-shadow:0 10px 30px rgba(178,58,72,.35); transition:.2s}
+.btn:hover{transform:translateY(-2px) scale(1.02); box-shadow:0 16px 38px rgba(178,58,72,.45)}
 .btn:active{transform:scale(.98)}
 .btn.ghost{background:var(--panel); border:1px solid var(--line); box-shadow:none; color:var(--ink)}
-.btn.teal-btn{background:linear-gradient(120deg,#0bbf9f,#2ee6c8); color:#04332a; box-shadow:0 10px 30px rgba(46,230,200,.30)}
+.btn.teal-btn{background:linear-gradient(120deg,#17616b,#2a7f76); color:#04332a; box-shadow:0 10px 30px rgba(23,97,107,.30)}
 /* ---------- hero ---------- */
 .hero-grid{display:grid; grid-template-columns:1.25fr .9fr; gap:34px; align-items:center}
 .hero-stats{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:26px}
 .stat{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:18px 16px; backdrop-filter:blur(8px)}
-.stat .num{font-family:Cairo,sans-serif; font-weight:900; font-size:clamp(1.5rem,3.4vw,2.2rem); line-height:1.15}
+.stat .num{font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; font-size:clamp(1.5rem,3.4vw,2.2rem); line-height:1.15}
 .stat .lbl{color:var(--muted); font-size:.92rem; line-height:1.6; margin-top:4px}
 .virus-stage{position:relative; display:grid; place-items:center; min-height:340px}
 .virus-halo{position:absolute; width:min(420px,80vw); aspect-ratio:1; border-radius:50%;
-  background:radial-gradient(circle, rgba(255,51,85,.28), rgba(255,51,85,.06) 55%, transparent 70%); animation:pulse 3.2s ease-in-out infinite}
+  background:radial-gradient(circle, rgba(178,58,72,.28), rgba(178,58,72,.06) 55%, transparent 70%); animation:pulse 3.2s ease-in-out infinite}
 @keyframes pulse{0%,100%{transform:scale(1); opacity:.8}50%{transform:scale(1.12); opacity:1}}
-.virus-main{width:min(340px,72vw); animation:floaty 6s ease-in-out infinite; filter:drop-shadow(0 24px 50px rgba(255,51,85,.35))}
+.virus-main{width:min(340px,72vw); animation:floaty 6s ease-in-out infinite; filter:drop-shadow(0 24px 50px rgba(178,58,72,.35))}
 @keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-18px) rotate(3deg)}}
 .orbit-tag{position:absolute; background:rgba(10,16,34,.85); border:1px solid var(--line); border-radius:999px; padding:7px 15px; font-weight:800; font-size:.9rem; backdrop-filter:blur(6px); animation:floaty 5s ease-in-out infinite}
 .tag1{top:6%; right:2%} .tag2{bottom:10%; right:0; animation-delay:1.2s} .tag3{bottom:2%; left:4%; animation-delay:.6s}
@@ -98,23 +97,23 @@ p b, li b{color:var(--ink)}
 .grid4{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
 .card{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:22px; backdrop-filter:blur(8px)}
 .card p{font-size:1rem; margin:0}
-.icon{width:56px; height:56px; border-radius:17px; display:grid; place-items:center; margin-bottom:14px; background:rgba(255,51,85,.14); border:1px solid rgba(255,51,85,.35)}
+.icon{width:56px; height:56px; border-radius:17px; display:grid; place-items:center; margin-bottom:14px; background:rgba(178,58,72,.14); border:1px solid rgba(178,58,72,.35)}
 .icon svg{width:30px; height:30px}
-.icon.t{background:rgba(46,230,200,.12); border-color:rgba(46,230,200,.4)}
-.icon.g{background:rgba(255,201,77,.12); border-color:rgba(255,201,77,.4)}
-.icon.v{background:rgba(155,140,255,.14); border-color:rgba(155,140,255,.45)}
+.icon.t{background:rgba(23,97,107,.12); border-color:rgba(23,97,107,.4)}
+.icon.g{background:rgba(201,162,39,.12); border-color:rgba(201,162,39,.4)}
+.icon.v{background:rgba(107,111,163,.14); border-color:rgba(107,111,163,.45)}
 ul.clean{list-style:none; margin:0; padding:0; display:grid; gap:10px}
 ul.clean li{line-height:1.8; color:var(--muted); padding-right:26px; position:relative}
 ul.clean li::before{content:""; position:absolute; right:2px; top:.62em; width:9px; height:9px; border-radius:50%; background:var(--red2)}
 ul.clean.teal-dots li::before{background:var(--teal)}
-.note{border:1px dashed rgba(255,201,77,.55); background:rgba(255,201,77,.08); border-radius:16px; padding:14px 18px; color:#ffe3a1; line-height:1.85; margin-top:16px}
+.note{border:1px dashed rgba(201,162,39,.55); background:rgba(201,162,39,.08); border-radius:16px; padding:14px 18px; color:#7a5c14; line-height:1.85; margin-top:16px}
 .note b{color:#fff}
 /* comparison */
 .vs{display:grid; grid-template-columns:1fr auto 1fr; gap:16px; align-items:stretch}
 .vs-mid{display:grid; place-items:center}
-.vs-badge{width:64px; height:64px; border-radius:50%; display:grid; place-items:center; font-family:Cairo,sans-serif; font-weight:900; font-size:1.2rem;
-  background:linear-gradient(140deg,var(--red),#ff6a3d); box-shadow:0 12px 32px rgba(255,51,85,.45); animation:pulse 2.6s infinite}
-.big-word{font-family:Cairo,sans-serif; font-weight:900; font-size:clamp(2rem,5vw,3rem); line-height:1.2}
+.vs-badge{width:64px; height:64px; border-radius:50%; display:grid; place-items:center; font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; font-size:1.2rem;
+  background:linear-gradient(140deg,var(--red),#b23a48); box-shadow:0 12px 32px rgba(178,58,72,.45); animation:pulse 2.6s infinite}
+.big-word{font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; font-size:clamp(2rem,5vw,3rem); line-height:1.2}
 .timebar{margin-top:20px; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:18px 22px}
 .timebar .track{position:relative; height:14px; border-radius:99px; background:linear-gradient(90deg,var(--teal),var(--gold) 55%,var(--red)); margin:14px 0 8px}
 .timebar .marker{position:absolute; top:50%; right:2%; transform:translate(50%,-50%); width:30px; height:30px; border-radius:50%; background:#fff; border:6px solid var(--red); transition:right 2.4s cubic-bezier(.22,1,.36,1); box-shadow:0 6px 18px rgba(0,0,0,.5)}
@@ -123,17 +122,17 @@ ul.clean.teal-dots li::before{background:var(--teal)}
 /* bars */
 .bar-row{margin-bottom:16px}
 .bar-row .bar-head{display:flex; justify-content:space-between; gap:10px; font-weight:700; margin-bottom:7px}
-.bar-row .bar-head span:last-child{font-family:Cairo,sans-serif; font-weight:900}
+.bar-row .bar-head span:last-child{font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700}
 .bar{height:16px; border-radius:99px; background:rgba(255,255,255,.09); overflow:hidden}
 .bar i{display:block; height:100%; width:0; border-radius:99px; background:linear-gradient(90deg,var(--red),var(--red2)); transition:width 1.4s cubic-bezier(.22,1,.36,1)}
-.bar.teal-bar i{background:linear-gradient(90deg,#0bbf9f,var(--teal))}
+.bar.teal-bar i{background:linear-gradient(90deg,#17616b,var(--teal))}
 .bar.gold-bar i{background:linear-gradient(90deg,#f59e0b,var(--gold))}
 /* simulation */
 .sim-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:20px; align-items:stretch}
 .sim-scene{position:relative; min-height:380px; border-radius:26px; overflow:hidden; border:1px solid var(--line);
-  background:radial-gradient(420px 320px at 62% 45%, rgba(46,230,200,.16), transparent 65%), radial-gradient(300px 260px at 18% 20%, rgba(255,51,85,.20), transparent 65%), rgba(255,255,255,.035)}
+  background:radial-gradient(420px 320px at 62% 45%, rgba(23,97,107,.16), transparent 65%), radial-gradient(300px 260px at 18% 20%, rgba(178,58,72,.20), transparent 65%), rgba(255,255,255,.035)}
 .cd4{position:absolute; width:230px; height:230px; right:12%; top:50%; transform:translateY(-50%); transition:.9s cubic-bezier(.22,1,.36,1)}
-.cd4 .cell-body{fill:url(#cellGrad); stroke:rgba(46,230,200,.8); stroke-width:2.5}
+.cd4 .cell-body{fill:url(#cellGrad); stroke:rgba(23,97,107,.8); stroke-width:2.5}
 .sim-scene[data-step="3"] .cd4{transform:translateY(-50%) scale(.82); opacity:.45; filter:grayscale(.6)}
 .sim-virus{position:absolute; width:104px; right:72%; top:16%; transition:all 1.1s cubic-bezier(.22,1,.36,1); z-index:2}
 .sim-scene[data-step="1"] .sim-virus{right:44%; top:34%}
@@ -151,45 +150,45 @@ ul.clean.teal-dots li::before{background:var(--teal)}
 .scene-label{position:absolute; bottom:14px; right:16px; left:16px; text-align:center; font-weight:800; background:rgba(7,11,22,.72); border:1px solid var(--line); border-radius:14px; padding:10px 14px; backdrop-filter:blur(6px)}
 .step-btns{display:flex; flex-wrap:wrap; gap:9px; margin:14px 0}
 .step-btn{background:var(--panel); border:1px solid var(--line); color:var(--ink); border-radius:999px; padding:9px 17px; font-weight:800; transition:.2s}
-.step-btn.on{background:linear-gradient(120deg,var(--red),#ff6a3d); border-color:transparent; box-shadow:0 8px 22px rgba(255,51,85,.4)}
+.step-btn.on{background:linear-gradient(120deg,var(--red),#b23a48); border-color:transparent; box-shadow:0 8px 22px rgba(178,58,72,.4)}
 .meter{margin:16px 0 6px}
 .meter .bar-head{display:flex; justify-content:space-between; font-weight:800; margin-bottom:7px}
 /* transmission cards */
 .tcard{text-align:right; width:100%; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:22px; transition:.25s; min-height:44px}
-.tcard:hover{transform:translateY(-4px); border-color:rgba(255,122,89,.6)}
-.tcard.open{border-color:var(--red); background:rgba(255,51,85,.09)}
+.tcard:hover{transform:translateY(-4px); border-color:rgba(184,92,76,.6)}
+.tcard.open{border-color:var(--red); background:rgba(178,58,72,.09)}
 .tcard .more{max-height:0; overflow:hidden; transition:max-height .5s ease; color:var(--muted); line-height:1.85}
 .tcard.open .more{max-height:220px; margin-top:10px}
 .tcard .tap-hint{color:var(--red2); font-weight:800; font-size:.88rem; margin-top:10px}
 .tcard.open .tap-hint{display:none}
 .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
-.chip{background:rgba(46,230,200,.10); border:1px solid rgba(46,230,200,.45); color:#b9fff2; border-radius:999px; padding:9px 17px; font-weight:800}
-.chip::before{content:"✕ "; color:var(--teal); font-weight:900}
+.chip{background:rgba(23,97,107,.10); border:1px solid rgba(23,97,107,.45); color:#17616b; border-radius:999px; padding:9px 17px; font-weight:800}
+.chip::before{content:"✕ "; color:var(--teal); font-weight:700}
 /* game / quiz */
 .game-box{max-width:780px; margin:0 auto; width:100%}
 .game-head{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; flex-wrap:wrap}
-.score-pill{background:rgba(255,201,77,.14); border:1px solid rgba(255,201,77,.5); color:#ffe3a1; border-radius:999px; padding:8px 18px; font-weight:900}
+.score-pill{background:rgba(201,162,39,.14); border:1px solid rgba(201,162,39,.5); color:#7a5c14; border-radius:999px; padding:8px 18px; font-weight:700}
 .q-card{background:var(--panel); border:1px solid var(--line); border-radius:26px; padding:28px; backdrop-filter:blur(8px)}
-.q-text{font-family:Cairo,sans-serif; font-weight:800; font-size:clamp(1.3rem,3.4vw,1.8rem); line-height:1.6; margin-bottom:22px}
+.q-text{font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:800; font-size:clamp(1.3rem,3.4vw,1.8rem); line-height:1.6; margin-bottom:22px}
 .tf-row{display:grid; grid-template-columns:1fr 1fr; gap:14px}
-.tf-btn{border-radius:20px; padding:20px; font-size:1.35rem; font-weight:900; font-family:Cairo,sans-serif; border:2px solid var(--line); background:rgba(255,255,255,.05); color:var(--ink); transition:.2s}
+.tf-btn{border-radius:20px; padding:20px; font-size:1.35rem; font-weight:700; font-family:"IBM Plex Sans Arabic",sans-serif; border:2px solid var(--line); background:rgba(255,255,255,.05); color:var(--ink); transition:.2s}
 .tf-btn:hover{transform:translateY(-3px)}
-.tf-btn.right{background:rgba(53,224,161,.18); border-color:var(--good); color:#b9ffe2}
-.tf-btn.wrong{background:rgba(255,92,115,.18); border-color:var(--bad); color:#ffd3da; animation:shake .45s}
+.tf-btn.right{background:rgba(30,122,76,.18); border-color:var(--good); color:#1e7a4c}
+.tf-btn.wrong{background:rgba(178,58,72,.18); border-color:var(--bad); color:#7c2b36; animation:shake .45s}
 .tf-btn:disabled{opacity:.85; cursor:default; transform:none}
 @keyframes shake{0%,100%{transform:none}25%{transform:translateX(7px)}75%{transform:translateX(-7px)}}
 .feedback{margin-top:18px; border-radius:16px; padding:16px 19px; line-height:1.9; font-size:1.05rem; display:none}
 .feedback.show{display:block; animation:rise .45s forwards}
-.feedback.good{background:rgba(53,224,161,.13); border:1px solid rgba(53,224,161,.55)}
-.feedback.bad{background:rgba(255,92,115,.13); border:1px solid rgba(255,92,115,.55)}
-.feedback b{font-family:Cairo,sans-serif}
+.feedback.good{background:rgba(30,122,76,.13); border:1px solid rgba(30,122,76,.55)}
+.feedback.bad{background:rgba(178,58,72,.13); border:1px solid rgba(178,58,72,.55)}
+.feedback b{font-family:"IBM Plex Sans Arabic",sans-serif}
 .opt{display:flex; align-items:center; gap:13px; width:100%; text-align:right; background:rgba(255,255,255,.05); border:2px solid var(--line);
   color:var(--ink); border-radius:17px; padding:15px 18px; font-size:1.08rem; font-weight:700; line-height:1.65; margin-bottom:11px; transition:.2s}
-.opt:hover{border-color:rgba(255,201,77,.7); transform:translateX(-4px)}
-.opt .letter{flex:none; width:36px; height:36px; border-radius:50%; display:grid; place-items:center; background:rgba(255,255,255,.1); font-family:Cairo,sans-serif; font-weight:900}
-.opt.right{background:rgba(53,224,161,.16); border-color:var(--good)}
+.opt:hover{border-color:rgba(201,162,39,.7); transform:translateX(-4px)}
+.opt .letter{flex:none; width:36px; height:36px; border-radius:50%; display:grid; place-items:center; background:rgba(255,255,255,.1); font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700}
+.opt.right{background:rgba(30,122,76,.16); border-color:var(--good)}
 .opt.right .letter{background:var(--good); color:#04332a}
-.opt.wrong{background:rgba(255,92,115,.16); border-color:var(--bad); animation:shake .45s}
+.opt.wrong{background:rgba(178,58,72,.16); border-color:var(--bad); animation:shake .45s}
 .opt.wrong .letter{background:var(--bad); color:#fff}
 .opt:disabled{cursor:default; transform:none}
 .dots-row{display:flex; gap:7px; justify-content:center; margin-top:16px}
@@ -200,55 +199,55 @@ ul.clean.teal-dots li::before{background:var(--teal)}
 .result-ring .ring-bg{fill:none; stroke:rgba(255,255,255,.12); stroke-width:13}
 .result-ring .ring-val{fill:none; stroke:url(#ringGrad); stroke-width:13; stroke-linecap:round; stroke-dasharray:534; stroke-dashoffset:534; transition:stroke-dashoffset 1.6s cubic-bezier(.22,1,.36,1)}
 .result-num{position:absolute; inset:0; display:grid; place-content:center; text-align:center}
-.result-num b{font-family:Cairo,sans-serif; font-size:2.6rem; font-weight:900; line-height:1.1}
+.result-num b{font-family:"IBM Plex Sans Arabic",sans-serif; font-size:2.6rem; font-weight:700; line-height:1.1}
 .result-num span{color:var(--muted); font-weight:700}
 .center{text-align:center}
 /* timeline */
 input[type=range]{width:100%; height:44px; accent-color:var(--red); cursor:pointer}
 .stage-pills{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:8px}
 .stage-pill{text-align:center; padding:12px 6px; border-radius:15px; border:1px solid var(--line); background:var(--panel); font-weight:800; color:var(--muted); transition:.25s; font-size:.98rem}
-.stage-pill.on{color:#fff; background:linear-gradient(130deg,var(--red),#ff6a3d); border-color:transparent; transform:translateY(-3px); box-shadow:0 10px 24px rgba(255,51,85,.4)}
+.stage-pill.on{color:#fff; background:linear-gradient(130deg,var(--red),#b23a48); border-color:transparent; transform:translateY(-3px); box-shadow:0 10px 24px rgba(178,58,72,.4)}
 /* journey */
 .journey{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:16px}
 .jstep{text-align:right; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:19px; transition:.25s; position:relative}
-.jstep .n{width:38px; height:38px; border-radius:50%; display:grid; place-items:center; font-family:Cairo,sans-serif; font-weight:900; background:rgba(255,255,255,.1); margin-bottom:11px}
-.jstep.on{border-color:var(--teal); background:rgba(46,230,200,.09); transform:translateY(-4px)}
+.jstep .n{width:38px; height:38px; border-radius:50%; display:grid; place-items:center; font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; background:rgba(255,255,255,.1); margin-bottom:11px}
+.jstep.on{border-color:var(--teal); background:rgba(23,97,107,.09); transform:translateY(-4px)}
 .jstep.on .n{background:var(--teal); color:#04332a}
 .jstep h3{font-size:1.08rem}
 .jstep p{font-size:.93rem}
-.j-detail{background:rgba(46,230,200,.08); border:1px solid rgba(46,230,200,.4); border-radius:18px; padding:18px 22px; line-height:1.95; font-size:1.06rem; min-height:86px}
+.j-detail{background:rgba(23,97,107,.08); border:1px solid rgba(23,97,107,.4); border-radius:18px; padding:18px 22px; line-height:1.95; font-size:1.06rem; min-height:86px}
 /* toggle before/after */
 .switch-row{display:flex; gap:10px; justify-content:center; margin-bottom:20px; flex-wrap:wrap}
-.switch-btn{border-radius:999px; padding:12px 30px; font-size:1.1rem; font-weight:900; font-family:Cairo,sans-serif; border:2px solid var(--line); background:var(--panel); color:var(--muted); transition:.25s}
-.switch-btn.on-bad{background:rgba(255,92,115,.18); border-color:var(--bad); color:#ffd3da}
-.switch-btn.on-good{background:rgba(53,224,161,.18); border-color:var(--good); color:#b9ffe2}
+.switch-btn{border-radius:999px; padding:12px 30px; font-size:1.1rem; font-weight:700; font-family:"IBM Plex Sans Arabic",sans-serif; border:2px solid var(--line); background:var(--panel); color:var(--muted); transition:.25s}
+.switch-btn.on-bad{background:rgba(178,58,72,.18); border-color:var(--bad); color:#7c2b36}
+.switch-btn.on-good{background:rgba(30,122,76,.18); border-color:var(--good); color:#1e7a4c}
 /* scenarios */
 .scenario .opt{font-size:1rem}
 /* conclusion */
-.ribbon-big{width:120px; margin:0 auto 8px; display:block; animation:floaty 5s ease-in-out infinite; filter:drop-shadow(0 18px 40px rgba(255,51,85,.45))}
+.ribbon-big{width:120px; margin:0 auto 8px; display:block; animation:floaty 5s ease-in-out infinite; filter:drop-shadow(0 18px 40px rgba(178,58,72,.45))}
 .sources{margin-top:22px; color:var(--muted); font-size:.92rem; line-height:2}
 .sources a{color:var(--teal); font-weight:700; text-decoration:none; padding:4px 2px}
 .sources a:hover{text-decoration:underline}
 /* ---------- bottom nav ---------- */
 .bottombar{display:flex; align-items:center; gap:12px; padding:10px 16px calc(12px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
-.nav-btn{border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:999px; padding:12px 26px; font-weight:900; font-size:1.05rem; font-family:Cairo,sans-serif; transition:.2s; white-space:nowrap}
+.nav-btn{border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:999px; padding:12px 26px; font-weight:700; font-size:1.05rem; font-family:"IBM Plex Sans Arabic",sans-serif; transition:.2s; white-space:nowrap}
 .nav-btn:hover:not(:disabled){background:var(--panel2); transform:translateY(-2px)}
 .nav-btn:disabled{opacity:.35; cursor:default}
-.nav-btn.next{background:linear-gradient(120deg,var(--red),#ff6a3d); border-color:transparent; box-shadow:0 10px 26px rgba(255,51,85,.4)}
+.nav-btn.next{background:linear-gradient(120deg,var(--red),#b23a48); border-color:transparent; box-shadow:0 10px 26px rgba(178,58,72,.4)}
 .dots{flex:1; display:flex; gap:7px; justify-content:center; flex-wrap:wrap}
 .dot{width:34px; height:34px; min-height:34px; border-radius:50%; border:1px solid var(--line); background:transparent; color:var(--muted); font-weight:800; font-size:.85rem; transition:.25s; padding:0}
 .dot:hover{color:#fff; border-color:#fff}
-.dot.on{background:linear-gradient(130deg,var(--red),#ff6a3d); color:#fff; border-color:transparent; transform:scale(1.18)}
+.dot.on{background:linear-gradient(130deg,var(--red),#b23a48); color:#fff; border-color:transparent; transform:scale(1.18)}
 /* menu overlay */
 .menu{position:fixed; inset:0; z-index:50; background:rgba(5,8,18,.92); backdrop-filter:blur(10px); padding:26px clamp(16px,5vw,60px); overflow-y:auto; display:none}
 .menu.open{display:block; animation:slideIn .35s cubic-bezier(.22,1,.36,1)}
 .menu h2{font-size:1.9rem}
 .menu-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:13px; margin-top:18px}
 .menu-item{text-align:right; background:var(--panel); border:1px solid var(--line); color:var(--ink); border-radius:18px; padding:17px 19px; transition:.2s}
-.menu-item:hover{transform:translateY(-3px); border-color:rgba(255,122,89,.65)}
-.menu-item .mn{color:var(--red2); font-family:Cairo,sans-serif; font-weight:900; font-size:.9rem}
-.menu-item .mt{font-family:Cairo,sans-serif; font-weight:800; font-size:1.12rem; margin-top:3px}
-.menu-item.on{border-color:var(--red); background:rgba(255,51,85,.12)}
+.menu-item:hover{transform:translateY(-3px); border-color:rgba(184,92,76,.65)}
+.menu-item .mn{color:var(--red2); font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; font-size:.9rem}
+.menu-item .mt{font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:800; font-size:1.12rem; margin-top:3px}
+.menu-item.on{border-color:var(--red); background:rgba(178,58,72,.12)}
 @media (max-width:900px){
   .hero-grid,.sim-grid,.grid2{grid-template-columns:1fr}
   .grid4,.journey{grid-template-columns:1fr 1fr}
@@ -292,41 +291,41 @@ input[type=range]{width:100%; height:44px; accent-color:var(--red); cursor:point
 .side-list{flex:1; overflow-y:auto; scrollbar-width:thin; display:flex; flex-direction:column; gap:5px; padding-left:2px}
 .side-item{display:flex; align-items:center; gap:10px; width:100%; text-align:right; background:transparent; border:1px solid transparent;
   color:var(--muted); border-radius:14px; padding:8px 10px; font-weight:700; font-size:.92rem; line-height:1.45; transition:.25s; min-height:44px}
-.side-item .sn{flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center; font-family:Cairo,sans-serif; font-weight:900;
+.side-item .sn{flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center; font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700;
   background:rgba(255,255,255,.08); color:var(--ink); font-size:.85rem; transition:.25s}
 .side-item:hover{background:rgba(255,255,255,.07); color:#fff; transform:translateX(-3px)}
-.side-item.on{background:linear-gradient(120deg,rgba(255,51,85,.28),rgba(255,106,61,.16)); border-color:rgba(255,122,89,.55); color:#fff;
-  box-shadow:0 8px 22px rgba(255,51,85,.22)}
-.side-item.on .sn{background:linear-gradient(130deg,var(--red),#ff6a3d); color:#fff; transform:scale(1.12)}
-.side-foot{margin-top:12px; padding:11px 12px; border-radius:15px; background:rgba(46,230,200,.08); border:1px solid rgba(46,230,200,.32);
-  color:#b9fff2; font-size:.85rem; line-height:1.7; font-weight:700}
+.side-item.on{background:linear-gradient(120deg,rgba(178,58,72,.28),rgba(255,106,61,.16)); border-color:rgba(184,92,76,.55); color:#fff;
+  box-shadow:0 8px 22px rgba(178,58,72,.22)}
+.side-item.on .sn{background:linear-gradient(130deg,var(--red),#b23a48); color:#fff; transform:scale(1.12)}
+.side-foot{margin-top:12px; padding:11px 12px; border-radius:15px; background:rgba(23,97,107,.08); border:1px solid rgba(23,97,107,.32);
+  color:#17616b; font-size:.85rem; line-height:1.7; font-weight:700}
 .stage{min-width:0}
 .slide{transition:filter .45s}
 .slide.active{animation:slideIn .65s cubic-bezier(.22,1,.36,1)}
 /* audio player deck */
 .player{margin:8px 16px 0; border:1px solid var(--line); border-radius:22px; padding:10px 14px;
-  background:linear-gradient(120deg,rgba(255,51,85,.13),rgba(255,255,255,.05) 45%,rgba(46,230,200,.10)); backdrop-filter:blur(12px)}
+  background:linear-gradient(120deg,rgba(178,58,72,.13),rgba(255,255,255,.05) 45%,rgba(23,97,107,.10)); backdrop-filter:blur(12px)}
 .player-row{display:flex; align-items:center; gap:12px}
 .play-btn{flex:none; width:54px; height:54px; min-height:54px; border-radius:50%; border:none; color:#fff; font-size:1.35rem;
-  background:linear-gradient(140deg,var(--red),#ff6a3d); box-shadow:0 10px 28px rgba(255,51,85,.5); transition:.2s; display:grid; place-items:center}
+  background:linear-gradient(140deg,var(--red),#b23a48); box-shadow:0 10px 28px rgba(178,58,72,.5); transition:.2s; display:grid; place-items:center}
 .play-btn:hover{transform:scale(1.07)} .play-btn:active{transform:scale(.96)}
 .player-main{flex:1; min-width:0}
-.player-title{display:flex; align-items:center; gap:10px; font-family:Cairo,sans-serif; font-weight:900; font-size:.98rem; flex-wrap:wrap}
+.player-title{display:flex; align-items:center; gap:10px; font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; font-size:.98rem; flex-wrap:wrap}
 .wave{display:inline-flex; align-items:flex-end; gap:2.5px; height:18px}
 .wave i{width:3.5px; border-radius:99px; background:linear-gradient(180deg,var(--gold),var(--red)); height:30%}
 .player.playing .wave i{animation:waveDance .9s ease-in-out infinite alternate}
 @keyframes waveDance{from{height:18%}to{height:100%}}
-.caption{color:#dbe4f7; font-size:.92rem; line-height:1.75; margin-top:2px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.caption{color:#3c4c58; font-size:.92rem; line-height:1.75; margin-top:2px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
 .seek-row{display:flex; align-items:center; gap:10px; margin-top:4px}
 .seek-row input[type=range]{flex:1; height:30px; accent-color:var(--red2)}
 .seek-time{font-size:.82rem; color:var(--muted); font-weight:800; white-space:nowrap; direction:ltr}
 .tog{flex:none; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--muted); border-radius:999px;
-  padding:9px 15px; font-weight:900; font-size:.88rem; transition:.2s; white-space:nowrap}
-.tog[aria-pressed="true"]{background:rgba(46,230,200,.16); border-color:rgba(46,230,200,.65); color:#b9fff2}
+  padding:9px 15px; font-weight:700; font-size:.88rem; transition:.2s; white-space:nowrap}
+.tog[aria-pressed="true"]{background:rgba(23,97,107,.16); border-color:rgba(23,97,107,.65); color:#17616b}
 .tog:hover{color:#fff; transform:translateY(-1px)}
 /* start overlay */
 .start{position:fixed; inset:0; z-index:80; display:grid; place-items:center; padding:20px;
-  background:radial-gradient(800px 520px at 50% 18%,rgba(255,51,85,.30),transparent 65%),rgba(4,7,16,.78); backdrop-filter:blur(14px);
+  background:radial-gradient(800px 520px at 50% 18%,rgba(178,58,72,.30),transparent 65%),rgba(4,7,16,.78); backdrop-filter:blur(14px);
   transition:opacity .6s, visibility .6s}
 .start.gone{opacity:0; visibility:hidden; pointer-events:none}
 .start-card{max-width:680px; width:100%; text-align:center; border:1px solid rgba(255,255,255,.18); border-radius:32px; padding:38px 34px 32px;
@@ -345,50 +344,50 @@ input[type=range]{width:100%; height:44px; accent-color:var(--red); cursor:point
   border-radius:26px; padding:18px 20px 14px; backdrop-filter:blur(10px)}
 .years-head{display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:6px}
 .years-head h3{margin:0; font-size:1.15rem}
-.year-big{font-family:Cairo,sans-serif; font-weight:900; font-size:1.7rem; line-height:1; color:#fff}
+.year-big{font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; font-size:1.7rem; line-height:1; color:#fff}
 .year-big small{font-size:.95rem; color:var(--muted); font-weight:800}
-.status-pill{border-radius:999px; padding:7px 16px; font-weight:900; font-size:.9rem; border:1px solid; transition:.4s}
-.status-pill.warn{background:rgba(255,201,77,.14); border-color:rgba(255,201,77,.6); color:#ffe3a1}
-.status-pill.bad{background:rgba(255,92,115,.16); border-color:rgba(255,92,115,.65); color:#ffd3da}
-.status-pill.good{background:rgba(53,224,161,.15); border-color:rgba(53,224,161,.65); color:#b9ffe2}
+.status-pill{border-radius:999px; padding:7px 16px; font-weight:700; font-size:.9rem; border:1px solid; transition:.4s}
+.status-pill.warn{background:rgba(201,162,39,.14); border-color:rgba(201,162,39,.6); color:#7a5c14}
+.status-pill.bad{background:rgba(178,58,72,.16); border-color:rgba(178,58,72,.65); color:#7c2b36}
+.status-pill.good{background:rgba(30,122,76,.15); border-color:rgba(30,122,76,.65); color:#1e7a4c}
 .years-grid{display:grid; grid-template-columns:1.65fr .85fr; gap:18px; align-items:center}
 .years-chart{width:100%; height:auto; display:block}
 .years-metrics{display:grid; gap:11px}
 .metric{background:rgba(7,11,22,.45); border:1px solid var(--line); border-radius:17px; padding:12px 15px}
 .metric .m-lbl{color:var(--muted); font-size:.85rem; font-weight:800}
-.metric .m-val{font-family:Cairo,sans-serif; font-weight:900; font-size:1.45rem; line-height:1.3}
+.metric .m-val{font-family:"IBM Plex Sans Arabic",sans-serif; font-weight:700; font-size:1.45rem; line-height:1.3}
 .immune-dots{display:flex; gap:5px; margin-top:7px; flex-wrap:wrap}
-.immune-dots i{width:15px; height:15px; border-radius:50%; background:radial-gradient(circle at 35% 32%,#b9fff2,#2ee6c8 60%,#0b8c78);
-  box-shadow:0 0 10px rgba(46,230,200,.55); transition:.5s}
+.immune-dots i{width:15px; height:15px; border-radius:50%; background:radial-gradient(circle at 35% 32%,#17616b,#2a7f76 60%,#0b8c78);
+  box-shadow:0 0 10px rgba(23,97,107,.55); transition:.5s}
 .immune-dots i.off{background:rgba(255,255,255,.14); box-shadow:none; transform:scale(.72)}
 .years-controls{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:10px}
 .years-controls input[type=range]{flex:1; min-width:150px; height:38px; accent-color:var(--red2)}
 .sim-btn{border:1px solid var(--line); background:rgba(255,255,255,.07); color:var(--ink); border-radius:999px; padding:10px 20px;
-  font-weight:900; font-family:Cairo,sans-serif; font-size:.98rem; transition:.2s; white-space:nowrap}
+  font-weight:700; font-family:"IBM Plex Sans Arabic",sans-serif; font-size:.98rem; transition:.2s; white-space:nowrap}
 .sim-btn:hover{transform:translateY(-2px); background:rgba(255,255,255,.12)}
-.sim-btn.primary{background:linear-gradient(120deg,var(--red),#ff6a3d); border-color:transparent; box-shadow:0 9px 24px rgba(255,51,85,.42)}
-.sim-btn.heal{background:linear-gradient(120deg,#0bbf9f,#2ee6c8); border-color:transparent; color:#04332a; box-shadow:0 9px 24px rgba(46,230,200,.35)}
+.sim-btn.primary{background:linear-gradient(120deg,var(--red),#b23a48); border-color:transparent; box-shadow:0 9px 24px rgba(178,58,72,.42)}
+.sim-btn.heal{background:linear-gradient(120deg,#17616b,#2a7f76); border-color:transparent; color:#04332a; box-shadow:0 9px 24px rgba(23,97,107,.35)}
 .sim-btn.heal.done{opacity:.55; box-shadow:none}
 .legend{display:flex; gap:16px; flex-wrap:wrap; color:var(--muted); font-size:.85rem; font-weight:700; margin-top:2px}
 .legend i{display:inline-block; width:22px; height:4px; border-radius:99px; vertical-align:middle; margin-left:6px}
-.years-msg{color:#ffe3a1; font-weight:800; line-height:1.8; min-height:1.8em; margin-top:6px; font-size:.97rem}
+.years-msg{color:#7a5c14; font-weight:800; line-height:1.8; min-height:1.8em; margin-top:6px; font-size:.97rem}
 /* continuous CD4 simulation */
 .sim-virus{transition:none; will-change:left,top,transform,opacity}
 .copies svg{transition:none; will-change:left,top,transform,opacity}
 .cd4{transition:none; will-change:transform,opacity,filter}
 .sim-progress{display:flex; align-items:center; gap:10px; margin-top:12px}
 .sim-progress input[type=range]{flex:1; height:36px; accent-color:var(--red2)}
-.phase-lbl{font-weight:900; color:var(--gold); white-space:nowrap; font-size:.92rem}
+.phase-lbl{font-weight:700; color:var(--gold); white-space:nowrap; font-size:.92rem}
 /* treatment visual */
 .treat-visual{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:4px 0 16px; padding:14px 16px;
   border-radius:18px; background:rgba(7,11,22,.45); border:1px solid var(--line)}
 .treat-visual .tv-side{display:flex; gap:6px; align-items:center}
 .treat-visual .tv-virus{width:34px; transition:all 1.1s cubic-bezier(.22,1,.36,1)}
-.treat-visual .tv-cell{width:26px; height:26px; border-radius:50%; background:radial-gradient(circle at 35% 32%,#b9fff2,#2ee6c8 60%,#0b8c78);
-  box-shadow:0 0 12px rgba(46,230,200,.5); transition:all 1.1s cubic-bezier(.22,1,.36,1)}
+.treat-visual .tv-cell{width:26px; height:26px; border-radius:50%; background:radial-gradient(circle at 35% 32%,#17616b,#2a7f76 60%,#0b8c78);
+  box-shadow:0 0 12px rgba(23,97,107,.5); transition:all 1.1s cubic-bezier(.22,1,.36,1)}
 .treat-visual.healed .tv-virus{opacity:.08; transform:scale(.45) rotate(40deg); filter:grayscale(1)}
 .treat-visual:not(.healed) .tv-cell{opacity:.25; transform:scale(.62); filter:grayscale(.8)}
-.treat-visual .tv-arrow{font-size:1.5rem; color:var(--muted); font-weight:900}
+.treat-visual .tv-arrow{font-size:1.5rem; color:var(--muted); font-weight:700}
 .confetti{position:fixed; inset:0; pointer-events:none; z-index:90; overflow:hidden}
 .confetti i{position:absolute; width:9px; height:14px; border-radius:3px; animation:confFall 1.5s cubic-bezier(.22,1,.36,1) forwards}
 @keyframes confFall{to{transform:translate(var(--dx),340px) rotate(680deg); opacity:0}}
@@ -467,12 +466,12 @@ input[type=range]{width:100%; height:44px; accent-color:var(--red); cursor:point
 .caption{-webkit-line-clamp:unset; min-height:2.7em; font-size:1.02rem; font-weight:700; color:#fff}
 .caption.sent-in{animation:sentIn .5s cubic-bezier(.22,1,.36,1)}
 @keyframes sentIn{from{opacity:0; transform:translateY(9px)}to{opacity:1; transform:none}}
-.auto-badge{display:inline-flex; align-items:center; gap:7px; background:rgba(53,224,161,.14); border:1px solid rgba(53,224,161,.55);
-  color:#b9ffe2; border-radius:999px; padding:4px 13px; font-size:.82rem; font-weight:900}
+.auto-badge{display:inline-flex; align-items:center; gap:7px; background:rgba(30,122,76,.14); border:1px solid rgba(30,122,76,.55);
+  color:#1e7a4c; border-radius:999px; padding:4px 13px; font-size:.82rem; font-weight:700}
 .auto-badge i{width:9px; height:9px; border-radius:50%; background:var(--good); animation:pulse 1.6s infinite}
 .follow-toast{position:fixed; z-index:60; inset-inline-start:16px; bottom:196px; display:none;
-  background:rgba(7,11,22,.9); border:1px solid rgba(255,201,77,.65); color:#ffe3a1; border-radius:999px;
-  padding:10px 18px; font-weight:900; font-size:.9rem; backdrop-filter:blur(8px); box-shadow:0 14px 34px rgba(0,0,0,.45)}
+  background:rgba(7,11,22,.9); border:1px solid rgba(201,162,39,.65); color:#7a5c14; border-radius:999px;
+  padding:10px 18px; font-weight:700; font-size:.9rem; backdrop-filter:blur(8px); box-shadow:0 14px 34px rgba(0,0,0,.45)}
 .follow-toast.show{display:block; animation:sentIn .4s}
 @media (max-width:620px){
   .caption{font-size:.92rem; min-height:3.2em}
@@ -512,12 +511,12 @@ input[type=range]{width:100%; height:44px; accent-color:var(--red); cursor:point
 /* hideable audio bar + the exact box the voice is reading */
 .player.bar-hidden{display:none}
 .show-player[hidden]{display:none !important}
-.show-player{margin-inline:auto; border-color:rgba(46,230,200,.65) !important; color:#b9fff2 !important;
-  background:rgba(46,230,200,.13) !important; animation:sentIn .4s cubic-bezier(.22,1,.36,1)}
-.show-player:hover{background:rgba(46,230,200,.22) !important}
+.show-player{margin-inline:auto; border-color:rgba(23,97,107,.65) !important; color:#17616b !important;
+  background:rgba(23,97,107,.13) !important; animation:sentIn .4s cubic-bezier(.22,1,.36,1)}
+.show-player:hover{background:rgba(23,97,107,.22) !important}
 body.player-hidden .follow-toast{bottom:calc(92px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
-.reading-now{outline:2px solid rgba(46,230,200,.85); outline-offset:5px;
-  box-shadow:0 0 0 5px rgba(46,230,200,.10), 0 14px 36px rgba(46,230,200,.16) !important;
+.reading-now{outline:2px solid rgba(23,97,107,.85); outline-offset:5px;
+  box-shadow:0 0 0 5px rgba(23,97,107,.10), 0 14px 36px rgba(23,97,107,.16) !important;
   transition:outline-color .35s, box-shadow .35s}
 h1.reading-now,h2.reading-now,p.reading-now{border-radius:16px}
 /* voice paused = every automatic movement on screen freezes with it,
@@ -525,7 +524,7 @@ h1.reading-now,h2.reading-now,p.reading-now{border-radius:16px}
 body.voice-frozen .virus-main,body.voice-frozen .virus-halo,body.voice-frozen .orbit-tag,
 body.voice-frozen .vs-badge,body.voice-frozen .ribbon-big,body.voice-frozen .auto-badge i,
 body.voice-frozen .wave i{animation-play-state:paused !important}
-body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba(255,201,77,.6); color:#ffe3a1}
+body.voice-frozen .auto-badge{background:rgba(201,162,39,.14); border-color:rgba(201,162,39,.6); color:#7a5c14}
 @media (max-width:620px){
   .show-player{padding:11px 12px; font-size:.88rem; white-space:nowrap}
   body.player-hidden .bottombar{gap:8px; padding-inline:10px}
@@ -537,68 +536,289 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
 }
 
 
-/* ===== PC only: phones, tablets and narrow windows get the gate ===== */
-.pc-gate{display:none}
-@media (max-width:1023px), (pointer:coarse) and (hover:none){
-  .app,.start,.menu,.follow-toast{display:none !important}
-  .pc-gate{position:fixed; inset:0; z-index:200; display:grid; place-items:center; overflow-y:auto;
-    padding:28px 20px calc(28px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
-    background:
-      radial-gradient(760px 480px at 50% 8%, rgba(255,51,85,.30), transparent 65%),
-      radial-gradient(620px 460px at 12% 108%, rgba(46,230,200,.16), transparent 65%),
-      linear-gradient(165deg,#0b1224,#070b16 62%)}
-  .pc-gate-card{max-width:560px; width:100%; text-align:center; border:1px solid rgba(255,255,255,.18);
-    border-radius:32px; padding:34px 28px 30px;
-    background:linear-gradient(165deg,rgba(255,255,255,.10),rgba(255,255,255,.04));
-    box-shadow:0 34px 90px rgba(0,0,0,.55)}
-  .pc-gate-card svg{width:min(250px,72vw); height:auto; margin:0 auto 6px; display:block;
-    filter:drop-shadow(0 22px 44px rgba(255,51,85,.30))}
-  .pc-gate-card h1{font-size:clamp(1.9rem,8vw,2.7rem); margin-bottom:10px}
-  .pc-gate-card p{max-width:460px; margin:0 auto}
-  .pc-gate-pill{display:inline-flex; align-items:center; gap:8px; margin-top:20px;
-    background:rgba(46,230,200,.13); border:1px solid rgba(46,230,200,.55); color:#b9fff2;
-    border-radius:999px; padding:9px 20px; font-weight:900; font-size:.95rem}
-  .pc-gate-note{margin-top:16px; color:var(--muted); font-size:.9rem; line-height:1.85}
+
+/* ===== تصميم بسيط ومهني: ألوان هادئة، بلا تدرجات ولا توهج ===== */
+:root{
+  --bg:#eef1f3; --bg2:#eef1f3; --panel:#ffffff; --panel2:#f4f7f8;
+  --line:#d9e1e6; --ink:#24313a; --muted:#5d6d78; --red:#b23a48; --red2:#a83242;
+  --teal:#17616b; --gold:#8a6d1f; --violet:#5d6285; --good:#1e7a4c; --bad:#b23a48;
+  --radius:12px;
 }
+body{background:#eef1f3; font-size:17px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid rgba(23,97,107,.45); outline-offset:2px}
+.topbar{background:#ffffff; border-bottom:1px solid var(--line); padding:10px 18px}
+.brand{font-weight:700; color:#114c54}
+.chip-btn{background:#ffffff; border:1px solid var(--line); color:#114c54; border-radius:8px; font-weight:600}
+.chip-btn:hover{background:#f4f7f8; transform:none}
+.counter{color:var(--muted)} .counter b{color:var(--ink)}
+.progress{background:#dde4e9; margin:0; height:4px; border-radius:0}
+.progress i{background:var(--teal); border-radius:0}
+.slide{background:#f7f9fa; padding:26px clamp(18px,4vw,52px) 34px}
+.slide.active,.slide.active.from-prev{animation:fadeIn .35s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.wrap{max-width:1080px}
+.kicker{color:var(--red); font-weight:700; font-size:.98rem}
+.kicker::before{background:var(--red); width:26px; height:3px}
+h1,h2{color:#114c54; font-weight:700; line-height:1.4}
+h1{font-size:clamp(2.3rem,5.5vw,3.9rem)}
+h2{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+h3{color:#114c54; font-weight:700}
+p{color:#3c4c58; line-height:1.9}
+.lead{color:#3c4c58; font-size:clamp(1.08rem,2vw,1.28rem)}
+.grad{background:none; -webkit-background-clip:initial; background-clip:initial; color:var(--red)}
+.teal{color:var(--teal)} .red{color:var(--red)} .gold{color:var(--gold)}
+.rise{opacity:1; transform:none}
+.slide.active .rise{animation:fadeIn .35s ease}
+.btn{background:var(--teal); border-radius:9px; padding:12px 28px; font-weight:700; box-shadow:none}
+.btn:hover{background:#114c54; transform:none; box-shadow:none}
+.btn.ghost{background:#ffffff; border:1px solid var(--line); color:#114c54}
+.btn.ghost:hover{background:#f4f7f8}
+.btn.teal-btn{background:var(--teal); color:#ffffff; box-shadow:none}
+.btn.teal-btn:hover{background:#114c54}
+.stat,.card,.q-card,.years,.metric,.treat-visual,.timebar{
+  background:#ffffff; border:1px solid var(--line); border-radius:12px;
+  backdrop-filter:none; box-shadow:none}
+.stat .num{color:#114c54; font-weight:700}
+.icon{border-radius:10px; background:#f9ecec; border:1px solid #ecd2d5}
+.icon.t{background:#e8f1f0; border-color:#c8dcd9}
+.icon.g{background:#f7f1dd; border-color:#e6d9ae}
+.icon.v{background:#ececf3; border-color:#d3d5e4}
+.note{background:#fdf6e3; border:1px solid #e8d9a8; border-radius:10px; color:#5c4a12}
+.note b{color:#5c4a12}
+.vs-badge{background:var(--red); box-shadow:none; animation:none; width:52px; height:52px; font-size:1.05rem}
+.big-word{font-weight:700}
+.bar{background:#e3eaee; height:14px}
+.bar i{background:var(--red)}
+.bar.teal-bar i{background:var(--teal)}
+.bar.gold-bar i{background:#c9a227}
+.virus-stage{min-height:300px}
+.virus-halo{display:none}
+.virus-main{width:min(270px,62vw); animation:none; filter:none}
+.orbit-tag{background:#ffffff; border:1px solid var(--line); color:#114c54; border-radius:99px;
+  backdrop-filter:none; animation:none; font-weight:600; box-shadow:none}
+.sim-scene{background:#ffffff; border:1px solid var(--line); border-radius:12px}
+.cd4 .cell-body{stroke:#2a7f76}
+.scene-label{background:#f4f7f8; border:1px solid var(--line); color:#24313a; backdrop-filter:none; font-weight:600; border-radius:9px}
+.step-btn{background:#ffffff; border:1px solid var(--line); color:#114c54; border-radius:99px; font-weight:600}
+.step-btn.on{background:var(--teal); border-color:var(--teal); color:#ffffff; box-shadow:none}
+.tcard{background:#ffffff; border:1px solid var(--line); border-radius:12px; color:var(--ink)}
+.tcard:hover{transform:none; border-color:#b9c8cf}
+.tcard.open{border-color:#d8a7ae; background:#fdf5f5}
+.tcard .tap-hint{color:var(--red); font-weight:600}
+.chip{background:#e8f1f0; border:1px solid #c8dcd9; color:#114c54; font-weight:600}
+.chip::before{color:var(--teal)}
+.score-pill{background:#f7f1dd; border:1px solid #e6d9ae; color:#7a5c14; font-weight:700}
+.tf-btn{background:#ffffff; border:2px solid var(--line); border-radius:12px; font-weight:700; color:var(--ink)}
+.tf-btn:hover{transform:none; border-color:#b9c8cf}
+.tf-btn.right{background:#e6f3ec; border-color:var(--good); color:#14532d}
+.tf-btn.wrong{background:#f9ecec; border-color:var(--bad); color:#7c2b36}
+.feedback{border-radius:10px}
+.feedback.good{background:#e6f3ec; border:1px solid #a9d4bb; color:#14532d}
+.feedback.bad{background:#f9ecec; border:1px solid #e3b7bd; color:#7c2b36}
+.opt{background:#ffffff; border:2px solid var(--line); border-radius:10px; color:var(--ink)}
+.opt:hover{border-color:#b9c8cf; transform:none}
+.opt .letter{background:#eef3f4; color:#114c54}
+.opt.right{background:#e6f3ec; border-color:var(--good)}
+.opt.right .letter{background:var(--good); color:#ffffff}
+.opt.wrong{background:#f9ecec; border-color:var(--bad)}
+.dots-row i{background:#c9d4db}
+.dots-row i.now{background:#c9a227; transform:none}
+.result-ring .ring-bg{stroke:#e3eaee}
+.stage-pill{background:#ffffff; border:1px solid var(--line); color:var(--muted); border-radius:9px; font-weight:600}
+.stage-pill.on{background:var(--teal); border-color:var(--teal); color:#ffffff; transform:none; box-shadow:none}
+.jstep{background:#ffffff; border:1px solid var(--line); border-radius:12px; color:var(--ink)}
+.jstep .n{background:#eef3f4; color:#114c54}
+.jstep.on{border-color:var(--teal); background:#eef5f4; transform:none}
+.jstep.on .n{background:var(--teal); color:#ffffff}
+.j-detail{background:#eef5f4; border:1px solid #c8dcd9; border-radius:10px; color:#24313a}
+.switch-btn{background:#ffffff; border:2px solid var(--line); color:var(--muted); font-weight:700}
+.switch-btn.on-bad{background:#f9ecec; border-color:var(--bad); color:#7c2b36}
+.switch-btn.on-good{background:#e6f3ec; border-color:var(--good); color:#14532d}
+.ribbon-big{animation:none; filter:none; width:84px}
+.sources a{color:var(--teal)}
+.bottombar{background:#ffffff; border-top:1px solid var(--line)}
+.nav-btn{background:#ffffff; border:1px solid var(--line); color:#114c54; border-radius:9px; font-weight:700; padding:11px 24px}
+.nav-btn:hover:not(:disabled){background:#f4f7f8; transform:none}
+.nav-btn.next{background:var(--teal); border-color:var(--teal); color:#ffffff; box-shadow:none}
+.nav-btn.next:hover:not(:disabled){background:#114c54}
+.dot{background:#ffffff; border:1px solid var(--line); color:var(--muted)}
+.dot:hover{color:#114c54; border-color:#b9c8cf}
+.dot.on{background:var(--teal); border-color:var(--teal); color:#ffffff; transform:none}
+.menu{background:rgba(247,249,250,.98); backdrop-filter:none}
+.menu.open{animation:fadeIn .3s ease}
+.menu-item{background:#ffffff; border:1px solid var(--line); border-radius:10px; color:var(--ink)}
+.menu-item:hover{transform:none; border-color:#b9c8cf}
+.menu-item .mn{color:var(--red)}
+.menu-item.on{border-color:var(--teal); background:#eef5f4}
+.sidebar{background:#ffffff; border:1px solid var(--line); border-radius:12px; backdrop-filter:none; margin:12px 14px 12px 0}
+.side-item{color:#3c4c58; border-radius:8px; font-weight:600}
+.side-item .sn{background:#eef3f4; color:#114c54}
+.side-item:hover{background:#f4f7f8; color:#114c54; transform:none}
+.side-item.on{background:#eef5f4; border-color:#c8dcd9; color:#114c54; box-shadow:none}
+.side-item.on .sn{background:var(--teal); color:#ffffff; transform:none}
+.side-foot{background:#f4f7f8; border:1px solid var(--line); color:#3c4c58; border-radius:9px; font-weight:600}
+.player{background:#ffffff; border:1px solid var(--line); border-radius:12px; backdrop-filter:none; margin:8px 16px 0}
+.play-btn{background:var(--teal); box-shadow:none}
+.play-btn:hover{background:#114c54; transform:none}
+.player-title{color:#114c54; font-weight:700}
+.wave i{background:var(--teal)}
+.caption{color:#3c4c58; font-weight:600}
+.seek-row input[type=range]{accent-color:var(--teal)}
+.tog{background:#ffffff; border:1px solid var(--line); color:var(--muted); font-weight:600; border-radius:99px}
+.tog[aria-pressed="true"]{background:#e8f1f0; border-color:#9fc2bc; color:#114c54}
+.tog:hover{color:#114c54; transform:none}
+.auto-badge{background:#e6f3ec; border:1px solid #a9d4bb; color:#14532d; font-weight:600}
+.auto-badge i{background:var(--good); animation:none}
+body.voice-frozen .auto-badge{background:#fdf6e3; border-color:#e8d9a8; color:#7a5c14}
+.follow-toast{background:#ffffff; border:1px solid #e8d9a8; color:#7a5c14; backdrop-filter:none; box-shadow:0 4px 16px rgba(36,49,58,.14); font-weight:600}
+.show-player{border-color:#9fc2bc !important; color:#114c54 !important; background:#e8f1f0 !important}
+.show-player:hover{background:#dcebe8 !important}
+.reading-now{outline:2px solid #d9b36c; outline-offset:4px; background:#fdf6e3 !important; box-shadow:none !important}
+h1.reading-now,h2.reading-now,p.reading-now{border-radius:8px}
+.start{background:#eef1f3; backdrop-filter:none}
+.start-card{background:#ffffff; border:1px solid var(--line); border-radius:16px; box-shadow:0 6px 24px rgba(36,49,58,.10); animation:fadeIn .4s ease}
+.start-card .ribbon-big{width:58px}
+.start-feats span{background:#f4f7f8; border:1px solid var(--line); color:#3c4c58; font-weight:600; border-radius:99px}
+.years{background:#ffffff}
+.year-big{color:#114c54}
+.status-pill.warn{background:#fdf6e3; border-color:#e8d9a8; color:#7a5c14}
+.status-pill.bad{background:#f9ecec; border-color:#e3b7bd; color:#7c2b36}
+.status-pill.good{background:#e6f3ec; border-color:#a9d4bb; color:#14532d}
+.metric{background:#f7f9fa}
+.immune-dots i{background:#2a7f76; box-shadow:none}
+.immune-dots i.off{background:#d9e1e6}
+.years-controls input[type=range]{accent-color:var(--teal)}
+.sim-btn{background:#ffffff; border:1px solid var(--line); color:#114c54; border-radius:99px; font-weight:700}
+.sim-btn:hover{transform:none; background:#f4f7f8}
+.sim-btn.primary{background:var(--teal); border-color:var(--teal); color:#ffffff; box-shadow:none}
+.sim-btn.primary:hover{background:#114c54}
+.sim-btn.heal{background:#e6f3ec; border:1px solid #a9d4bb; color:#14532d; box-shadow:none}
+.sim-btn.heal:hover{background:#d8ecdf}
+.years-msg{color:#7a5c14; font-weight:600}
+.phase-lbl{color:var(--teal)}
+.sim-progress input[type=range]{accent-color:var(--teal)}
+input[type=range]{accent-color:var(--teal)}
+.treat-visual{background:#f7f9fa}
+.treat-visual .tv-cell{background:#2a7f76; box-shadow:none}
+.confetti{display:none}
+/* ===== الهاتف: كل شيء يتكدس ويُقرأ بسهولة ===== */
+@media (max-width:900px){
+  .sidebar{display:none}
+  .slide{padding:20px 16px 30px}
+  .wrap{justify-content:flex-start; min-height:0}
+  .hero-grid,.sim-grid,.grid2{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
+  .grid4,.journey{grid-template-columns:1fr 1fr}
+  .virus-stage{min-height:230px; order:0}
+  .virus-main{width:min(200px,55vw)}
+  .vs{grid-template-columns:1fr}
+  .years-grid{grid-template-columns:1fr}
+  .player{margin:6px 10px 0}
+  .dots{display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .topbar{gap:8px; padding:9px 12px}
+  .brand span{display:none}
+  .brand .ribbon{width:20px; height:27px}
+  #fsBtn{display:none}
+  .chip-btn{padding:8px 13px; font-size:.88rem; min-height:42px}
+  .counter{font-size:.88rem}
+  h1{font-size:2.15rem}
+  h2{font-size:1.55rem}
+  .lead{font-size:1.05rem}
+  .grid4,.journey{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr; gap:10px}
+  .stat{padding:14px 16px}
+  .stage-pills{grid-template-columns:1fr 1fr}
+  .sim-scene{min-height:310px}
+  .cd4{width:175px; height:175px; right:6%}
+  .q-card{padding:20px 16px}
+  .tf-btn{padding:16px 10px; font-size:1.15rem}
+  .opt{padding:13px 14px; font-size:1rem}
+  .card,.tcard,.jstep{padding:18px 16px}
+  .years{padding:14px 12px 10px}
+  .years-controls{gap:8px}
+  .years-controls input[type=range]{flex:1 1 100%; order:5; min-width:0}
+  .sim-btn{padding:10px 15px; font-size:.92rem; min-height:44px}
+  .step-btn{min-height:44px}
+  .player{padding:9px 11px}
+  .player-row{flex-wrap:wrap; gap:8px}
+  .play-btn{width:48px; height:48px; min-height:48px}
+  .player-main{flex:1 1 calc(100% - 60px); min-width:0}
+  .player-title{font-size:.88rem}
+  .caption{font-size:.9rem; min-height:2.6em}
+  .wave{display:none}
+  .seek-time{display:none}
+  .player-row .tog{flex:1 1 0; min-width:0; padding:9px 2px; font-size:.78rem; min-height:44px}
+  .tog .tog-txt{display:inline}
+  .bottombar{gap:10px; padding:10px 12px calc(12px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
+  .bottombar .nav-btn{flex:1; padding:12px 10px; min-height:50px}
+  .show-player{flex:1.4}
+  .follow-toast{inset-inline:12px; bottom:calc(228px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))); text-align:center}
+  body.player-hidden .follow-toast{bottom:calc(84px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
+  .start{place-items:start center; padding:16px 12px calc(24px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
+  .start-card{padding:26px 20px 22px; border-radius:14px}
+  .start-card h1{font-size:2rem}
+  .start-card p{font-size:1rem}
+  .start-btns{flex-direction:column}
+  .start-btns .btn{width:100%; padding:15px 20px}
+  .menu{padding:20px 14px calc(20px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
+  .menu-grid{grid-template-columns:1fr}
+  .menu-item{min-height:56px}
+  .ribbon-big{width:64px}
+  .treat-visual{padding:10px 8px; gap:4px; overflow:hidden}
+  .treat-visual .tv-side{gap:3px}
+  .treat-visual .tv-virus{width:23px}
+  .treat-visual .tv-cell{width:17px; height:17px}
+  .treat-visual .tv-arrow{font-size:1.1rem}
+  .orbit-tag{font-size:.8rem; padding:6px 11px}
+}
+@media (max-width:380px){
+  .slide{padding:18px 13px 26px}
+  h1{font-size:1.95rem}
+  .tog .tog-txt{display:none}
+  .player-row .tog{font-size:.95rem}
+}
+@media (max-height:500px) and (max-width:950px){
+  .caption{display:none}
+  .player{padding-top:6px; padding-bottom:6px}
+  .virus-stage{min-height:180px}
+  .sim-scene{min-height:260px}
+}
+
 </style>
 </head>
 <body>
-<canvas id="bgCanvas" aria-hidden="true"></canvas>
 
 <!-- shared SVG defs -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <radialGradient id="virusGrad" cx="38%" cy="34%" r="80%">
-      <stop offset="0%" stop-color="#ff8fa3"/><stop offset="45%" stop-color="#ff3355"/><stop offset="100%" stop-color="#a30f33"/>
-    </radialGradient>
-    <radialGradient id="cellGrad" cx="40%" cy="36%" r="80%">
-      <stop offset="0%" stop-color="rgba(120,255,228,.85)"/><stop offset="55%" stop-color="rgba(46,230,200,.45)"/><stop offset="100%" stop-color="rgba(11,140,120,.55)"/>
-    </radialGradient>
-    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ff3355"/><stop offset="55%" stop-color="#ff9a5c"/><stop offset="100%" stop-color="#ffc94d"/>
-    </linearGradient>
+    <radialGradient id="virusGrad" cx="42%" cy="38%" r="75%"><stop offset="0%" stop-color="#c65b6a"/><stop offset="100%" stop-color="#a83242"/></radialGradient>
+    <radialGradient id="cellGrad" cx="42%" cy="38%" r="78%"><stop offset="0%" stop-color="#dcefe9"/><stop offset="100%" stop-color="#a9cdc4"/></radialGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#17616b"/><stop offset="100%" stop-color="#17616b"/></linearGradient>
     <g id="virusShape">
-      <g stroke="#ff6a85" stroke-width="7" stroke-linecap="round">
+      <g stroke="#b23a48" stroke-width="7" stroke-linecap="round">
         <line x1="100" y1="100" x2="100" y2="26"/><line x1="100" y1="100" x2="152" y2="48"/>
         <line x1="100" y1="100" x2="174" y2="100"/><line x1="100" y1="100" x2="152" y2="152"/>
         <line x1="100" y1="100" x2="100" y2="174"/><line x1="100" y1="100" x2="48" y2="152"/>
         <line x1="100" y1="100" x2="26" y2="100"/><line x1="100" y1="100" x2="48" y2="48"/>
       </g>
-      <g fill="#ffc94d">
+      <g fill="#c9a227">
         <circle cx="100" cy="22" r="12"/><circle cx="157" cy="43" r="12"/><circle cx="178" cy="100" r="12"/>
         <circle cx="157" cy="157" r="12"/><circle cx="100" cy="178" r="12"/><circle cx="43" cy="157" r="12"/>
         <circle cx="22" cy="100" r="12"/><circle cx="43" cy="43" r="12"/>
       </g>
       <circle cx="100" cy="100" r="56" fill="url(#virusGrad)"/>
       <circle cx="100" cy="100" r="34" fill="rgba(90,0,25,.55)"/>
-      <path d="M82 84 q18 -14 36 0 q-18 14 -36 0" fill="none" stroke="#ffd3da" stroke-width="6" stroke-linecap="round"/>
-      <path d="M82 116 q18 -14 36 0 q-18 14 -36 0" fill="none" stroke="#ffd3da" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+      <path d="M82 84 q18 -14 36 0 q-18 14 -36 0" fill="none" stroke="#7c2b36" stroke-width="6" stroke-linecap="round"/>
+      <path d="M82 116 q18 -14 36 0 q-18 14 -36 0" fill="none" stroke="#7c2b36" stroke-width="6" stroke-linecap="round" opacity=".7"/>
       <circle cx="80" cy="76" r="9" fill="rgba(255,255,255,.5)"/>
     </g>
     <g id="ribbonShape">
-      <path d="M50 4 C30 26 22 46 30 66 L12 118 L34 104 L50 126 L66 104 L88 118 L70 66 C78 46 70 26 50 4 Z" fill="#e01e3c"/>
-      <path d="M50 4 C40 24 36 44 42 62 L50 74 L58 62 C64 44 60 24 50 4 Z" fill="#ff3355"/>
-      <path d="M42 62 L50 74 L58 62 L70 66 L88 118 L66 104 L50 126 L34 104 L12 118 L30 66 Z" fill="#b30f2e" opacity=".85"/>
+      <path d="M50 4 C30 26 22 46 30 66 L12 118 L34 104 L50 126 L66 104 L88 118 L70 66 C78 46 70 26 50 4 Z" fill="#b23a48"/>
+      <path d="M50 4 C40 24 36 44 42 62 L50 74 L58 62 C64 44 60 24 50 4 Z" fill="#b23a48"/>
+      <path d="M42 62 L50 74 L58 62 L70 66 L88 118 L66 104 L50 126 L34 104 L12 118 L30 66 Z" fill="#8e2a38" opacity=".85"/>
     </g>
   </defs>
 </svg>
@@ -621,11 +841,11 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
       <h3>صفحات العرض</h3>
       <p class="side-sub">واجهة واحدة، واثنتا عشرة صفحة بداخلها. اضغط أي صفحة للانتقال إليها مباشرة.</p>
       <div class="side-list" id="sideList"></div>
-      <div class="side-foot">🔊 الصوت يقرأ وينتقل وحده، والشاشة تقف عند المربع الذي يقرأه ثم تنتقل إلى الموالي.</div>
+      <div class="side-foot"> الصوت يقرأ وينتقل وحده، والشاشة تقف عند المربع الذي يقرأه ثم تنتقل إلى الموالي.</div>
     </aside>
     <main class="stage" id="stage">
 
-    <!-- 1 : cinematic opening -->
+    <!-- 1 : opening -->
     <section class="slide" aria-label="الافتتاحية">
       <div class="wrap">
         <div class="hero-grid">
@@ -674,7 +894,7 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
         </div>
         <div class="years rise d3" id="yearsSim">
           <div class="years-head">
-            <h3>🎬 محاكاة: ماذا يحدث عبر السنين؟</h3>
+            <h3> محاكاة: ماذا يحدث عبر السنين؟</h3>
             <div class="year-big">السنة <span id="yearNum">0.0</span> <small>من 12</small></div>
             <span class="status-pill warn" id="yearStatus">لحظة الإصابة</span>
             <div style="flex:1"></div>
@@ -684,28 +904,24 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
             <div>
               <svg class="years-chart" id="yearsChart" viewBox="0 0 640 250" role="img" aria-label="منحنى تراجع خلايا المناعة وارتفاع الحمل الفيروسي عبر السنين">
                 <g id="chartGrid"></g>
-                <line id="threshLine" stroke="rgba(255,92,115,.65)" stroke-width="1.6" stroke-dasharray="7 6"/>
-                <text id="threshLbl" fill="#ff8095" font-size="13" font-weight="800" font-family="IBM Plex Sans Arabic">عتبة السيدا: CD4 = 200</text>
-                <path id="ghostPath" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2.4" stroke-dasharray="3 7" stroke-linecap="round"/>
-                <path id="vlPath" fill="none" stroke="#ff5c73" stroke-width="3" stroke-dasharray="9 6" stroke-linecap="round" opacity=".9"/>
+                <line id="threshLine" stroke="rgba(178,58,72,.65)" stroke-width="1.6" stroke-dasharray="7 6"/>
+                <text id="threshLbl" fill="#a83242" font-size="13" font-weight="800" font-family="IBM Plex Sans Arabic">عتبة السيدا: CD4 = 200</text>
+                <path id="ghostPath" fill="none" stroke="#9aa7b1" stroke-width="2.4" stroke-dasharray="3 7" stroke-linecap="round"/>
+                <path id="vlPath" fill="none" stroke="#b23a48" stroke-width="3" stroke-dasharray="9 6" stroke-linecap="round" opacity=".9"/>
                 <path id="cd4Area" fill="url(#cd4AreaGrad)" opacity=".55"/>
                 <path id="cd4Path" fill="none" stroke="url(#cd4LineGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-                <line id="yearCursor" stroke="rgba(255,255,255,.75)" stroke-width="1.6"/>
-                <circle id="cd4Dot" r="8" fill="#fff" stroke="#ff3355" stroke-width="4"/>
-                <circle id="vlDot" r="6.5" fill="#ff5c73" stroke="#fff" stroke-width="2.5"/>
+                <line id="yearCursor" stroke="#9aa7b1" stroke-width="1.6"/>
+                <circle id="cd4Dot" r="8" fill="#fff" stroke="#b23a48" stroke-width="4"/>
+                <circle id="vlDot" r="6.5" fill="#b23a48" stroke="#fff" stroke-width="2.5"/>
                 <defs>
-                  <linearGradient id="cd4LineGrad" x1="1" y1="0" x2="0" y2="0">
-                    <stop offset="0%" stop-color="#2ee6c8"/><stop offset="55%" stop-color="#ffc94d"/><stop offset="100%" stop-color="#ff3355"/>
-                  </linearGradient>
-                  <linearGradient id="cd4AreaGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="rgba(46,230,200,.35)"/><stop offset="100%" stop-color="rgba(255,51,85,.04)"/>
-                  </linearGradient>
+                  <linearGradient id="cd4LineGrad" x1="1" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#17616b"/><stop offset="100%" stop-color="#17616b"/></linearGradient>
+                  <linearGradient id="cd4AreaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="rgba(23,97,107,.20)"/><stop offset="100%" stop-color="rgba(23,97,107,.03)"/></linearGradient>
                 </defs>
               </svg>
               <div class="legend">
-                <span><i style="background:linear-gradient(90deg,#ff3355,#ffc94d,#2ee6c8)"></i>خلايا CD4 (المناعة)</span>
-                <span><i style="background:#ff5c73"></i>الحمل الفيروسي</span>
-                <span><i style="background:repeating-linear-gradient(90deg,rgba(255,255,255,.6) 0 4px,transparent 4px 9px)"></i>المسار دون علاج</span>
+                <span><i style="background:#2a7f76"></i>خلايا CD4 (المناعة)</span>
+                <span><i style="background:#b23a48"></i>الحمل الفيروسي</span>
+                <span><i style="background:repeating-linear-gradient(90deg,#9aa7b1 0 4px,transparent 4px 9px)"></i>المسار دون علاج</span>
               </div>
             </div>
             <div class="years-metrics">
@@ -729,7 +945,7 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
             <button class="sim-btn" id="yearsRestart" type="button">↻ من البداية</button>
             <input type="range" id="yearsScrub" min="0" max="12" step="0.01" value="0" aria-label="التنقل عبر سنين المحاكاة">
             <button class="sim-btn" id="yearsSpeed" type="button">السرعة ×1</button>
-            <button class="sim-btn heal" id="yearsHeal" type="button">💊 ابدأ العلاج الآن</button>
+            <button class="sim-btn heal" id="yearsHeal" type="button"> ابدأ العلاج الآن</button>
           </div>
           <div class="years-msg" id="yearsMsg">المحاكاة تتحرك وحدها عاماً بعد عام… راقب منحنى المناعة وهو يتراجع ببطء دون علاج.</div>
         </div>
@@ -772,13 +988,13 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
           <div class="sim-scene rise d2" id="simScene" data-step="0">
             <svg class="cd4" viewBox="0 0 200 200" aria-hidden="true">
               <circle class="cell-body" cx="100" cy="100" r="86"/>
-              <circle cx="100" cy="100" r="42" fill="rgba(4,51,42,.55)" stroke="rgba(185,255,242,.7)" stroke-width="2"/>
-              <g fill="rgba(185,255,242,.85)">
+              <circle cx="100" cy="100" r="42" fill="rgba(23,97,107,.18)" stroke="rgba(23,97,107,.7)" stroke-width="2"/>
+              <g fill="rgba(23,97,107,.85)">
                 <circle cx="100" cy="16" r="7"/><circle cx="160" cy="40" r="7"/><circle cx="184" cy="100" r="7"/>
                 <circle cx="160" cy="160" r="7"/><circle cx="100" cy="184" r="7"/><circle cx="40" cy="160" r="7"/>
                 <circle cx="16" cy="100" r="7"/><circle cx="40" cy="40" r="7"/>
               </g>
-              <text x="100" y="108" text-anchor="middle" font-family="Cairo" font-weight="900" font-size="24" fill="#eafffa">CD4</text>
+              <text x="100" y="108" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-weight="700" font-size="24" fill="#ffffff">CD4</text>
             </svg>
             <svg class="sim-virus" viewBox="0 0 200 200" aria-hidden="true"><use href="#virusShape"/></svg>
             <div class="copies" aria-hidden="true">
@@ -825,28 +1041,28 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
         <h2 class="rise d1">أربع طرق <span class="grad">فقط</span></h2>
         <div class="grid4 rise d2">
           <button class="tcard" type="button">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff8095" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 7-2.2 4.4-9.7 9-9.7 9Z" transform="scale(.92) translate(1,0)"/></svg></div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 7-2.2 4.4-9.7 9-9.7 9Z" transform="scale(.92) translate(1,0)"/></svg></div>
             <h3>العلاقات الجنسية غير المحمية</h3>
             <p>الطريق الأكثر شيوعاً عالمياً.</p>
             <div class="more">ينتقل عبر السوائل الجنسية عند غياب الواقي الذكري أو الأنثوي، ويزداد الخطر مع وجود التهابات جنسية أخرى. الواقي المستعمل بشكل صحيح يقي بفعالية عالية.</div>
             <div class="tap-hint">اضغط للتفاصيل ←</div>
           </button>
           <button class="tcard" type="button">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff8095" stroke-width="2" stroke-linecap="round"><path d="M12 3c3.5 4.2 6 7.6 6 11a6 6 0 1 1-12 0c0-3.4 2.5-6.8 6-11Z"/></svg></div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M12 3c3.5 4.2 6 7.6 6 11a6 6 0 1 1-12 0c0-3.4 2.5-6.8 6-11Z"/></svg></div>
             <h3>الدم الملوث</h3>
             <p>مشاركة الإبر وأدوات الحقن.</p>
             <div class="more">مشاركة الإبر أو المحاقن أو أدوات الوشم والثقب غير المعقمة تنقل الفيروس مباشرة إلى الدم. الدم المنقول في المستشفيات يُفحص منهجياً.</div>
             <div class="tap-hint">اضغط للتفاصيل ←</div>
           </button>
           <button class="tcard" type="button">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff8095" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="7" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17.5" cy="14.5" r="2.4"/><path d="M14.8 20c.3-1.9 1.4-3 2.7-3s2.4 1.1 2.7 3"/></svg></div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="7" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17.5" cy="14.5" r="2.4"/><path d="M14.8 20c.3-1.9 1.4-3 2.7-3s2.4 1.1 2.7 3"/></svg></div>
             <h3>من الأم إلى طفلها</h3>
             <p>أثناء الحمل أو الولادة أو الرضاعة.</p>
             <div class="more">دون علاج قد ينتقل الفيروس إلى الطفل، لكن علاج الأم أثناء الحمل يخفض هذا الخطر إلى أقل من 1% — لهذا كشف الحوامل أساسي.</div>
             <div class="tap-hint">اضغط للتفاصيل ←</div>
           </button>
           <button class="tcard" type="button">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff8095" stroke-width="2" stroke-linecap="round"><path d="M4 20 16.5 7.5"/><path d="m14 5 5 5"/><path d="M17.5 2.5 21.5 6.5l-3 3-4-4Z"/><path d="m6 14-2.5 6.5L10 18"/></svg></div>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M4 20 16.5 7.5"/><path d="m14 5 5 5"/><path d="M17.5 2.5 21.5 6.5l-3 3-4-4Z"/><path d="m6 14-2.5 6.5L10 18"/></svg></div>
             <h3>أدوات حادة ملوثة</h3>
             <p>شفرات وأدوات غير معقمة.</p>
             <div class="more">أي أداة حادة ملوثة بدم مصاب وتخترق الجلد قد تنقل العدوى. التعقيم واستعمال أدوات ذات استعمال واحد يقطعان هذا الطريق.</div>
@@ -871,7 +1087,7 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
         <h2 class="rise d1 center">صح أم خطأ؟ <span class="grad">فكّر… وستظهر النتيجة فوراً</span></h2>
         <div class="game-box rise d2">
           <div class="game-head">
-            <span class="score-pill">⭐ النقاط: <span dir="ltr"><span id="tfScore">0</span> / 6</span></span>
+            <span class="score-pill"> النقاط: <span dir="ltr"><span id="tfScore">0</span> / 6</span></span>
             <span style="color:var(--muted); font-weight:700" id="tfCount">السؤال 1 من 6</span>
             <button class="chip-btn" type="button" id="tfRestart">↻ إعادة اللعب</button>
           </div>
@@ -994,7 +1210,7 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
         <h2 class="rise d1 center">ماذا تذكّرنا؟ <span class="grad">6 أسئلة… والنتيجة في النهاية</span></h2>
         <div class="game-box rise d2" id="quizBox">
           <div class="game-head">
-            <span class="score-pill">⭐ النقاط: <span dir="ltr"><span id="quizScore">0</span> / 6</span></span>
+            <span class="score-pill"> النقاط: <span dir="ltr"><span id="quizScore">0</span> / 6</span></span>
             <span style="color:var(--muted); font-weight:700" id="quizCount">السؤال 1 من 6</span>
             <button class="chip-btn" type="button" id="quizRestart">↻ إعادة الاختبار</button>
           </div>
@@ -1018,9 +1234,9 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
         <h2 class="rise d1" style="font-size:clamp(2.2rem,6vw,3.8rem)">الفيروس ينتقل بالدم والسوائل…<br><span class="grad">أما الوصم فينتقل بالجهل</span></h2>
         <p class="lead rise d2" style="max-width:820px; margin:0 auto 22px">الشخص المتعايش مع <span class="en">HIV</span> والملتزم بعلاجه يعيش حياة طبيعية، يدرس ويعمل ويحب، ولا ينقل الفيروس. عدونا الحقيقي ليس المصاب… بل الخوف والتمييز ونقص المعلومة.</p>
         <div class="grid3 rise d3" style="text-align:right">
-          <div class="card"><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="#2ee6c8" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>اِحمِ نفسك</h3><p>الواقي، أدوات معقمة، وكشف منتظم عند أي شك.</p></div>
-          <div class="card"><div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc94d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>اِعرف حالتك</h3><p>الكشف سريع ومجاني وسري — والمعرفة المبكرة تنقذ الحياة.</p></div>
-          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff8095" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 7-2.2 4.4-9.7 9-9.7 9Z" transform="scale(.92) translate(1,0)"/></svg></div><h3>ادعم، لا تُقصِ</h3><p>المصافحة والصداقة والاحترام لا تنقل شيئاً… إلا الإنسانية.</p></div>
+          <div class="card"><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="#2a7f76" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>اِحمِ نفسك</h3><p>الواقي، أدوات معقمة، وكشف منتظم عند أي شك.</p></div>
+          <div class="card"><div class="icon g"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>اِعرف حالتك</h3><p>الكشف سريع ومجاني وسري — والمعرفة المبكرة تنقذ الحياة.</p></div>
+          <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#a83242" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 7-2.2 4.4-9.7 9-9.7 9Z" transform="scale(.92) translate(1,0)"/></svg></div><h3>ادعم، لا تُقصِ</h3><p>المصافحة والصداقة والاحترام لا تنقل شيئاً… إلا الإنسانية.</p></div>
         </div>
         <div class="rise d4" style="margin-top:26px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap">
           <button class="btn" type="button" data-goto="0">↻ إعادة العرض من البداية</button>
@@ -1043,7 +1259,7 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
       <div class="player-main">
         <div class="player-title">
           <span id="playerTitle">التعليق الصوتي — الصفحة 1: الافتتاحية</span>
-          <span class="auto-badge" id="autoBadge"><i></i>عرض تلقائي كامل</span>
+          <span class="auto-badge" id="autoBadge"><i></i>العرض ينتقل وحده</span>
           <span class="wave" id="wave" aria-hidden="true"></span>
         </div>
         <div class="caption" id="caption"></div>
@@ -1052,18 +1268,18 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
           <span class="seek-time" id="seekTime">0:00 / 0:00</span>
         </div>
       </div>
-      <button class="tog" id="autoTog" type="button" aria-pressed="true" title="الانتقال التلقائي بين الصفحات مع الصوت">⏭ <span class="tog-txt">تلقائي</span></button>
-      <button class="tog" id="followTog" type="button" aria-pressed="true" title="تقف الشاشة عند المربع الذي يقرأه الصوت، ثم تنتقل إلى الموالي">⬇ <span class="tog-txt">التمرير مع الصوت</span></button>
-      <button class="tog" id="musicTog" type="button" aria-pressed="false" title="الموسيقى الخلفية الهادئة">🎵 <span class="tog-txt">موسيقى</span></button>
+      <button class="tog" id="autoTog" type="button" aria-pressed="true" title="الانتقال التلقائي بين الصفحات مع الصوت"><span class="tog-txt">تلقائي</span></button>
+      <button class="tog" id="followTog" type="button" aria-pressed="true" title="تقف الشاشة عند المربع الذي يقرأه الصوت، ثم تنتقل إلى الموالي"><span class="tog-txt">التمرير</span></button>
+      <button class="tog" id="musicTog" type="button" aria-pressed="false" title="الموسيقى الخلفية الهادئة"> <span class="tog-txt">موسيقى</span></button>
       <button class="tog" id="replayBtn" type="button" title="إعادة تعليق هذه الصفحة من البداية">↻ <span class="tog-txt">إعادة</span></button>
-      <button class="tog" id="hidePlayerBtn" type="button" aria-expanded="true" aria-controls="player" title="إخفاء هذا الشريط حتى لا يحجب القراءة">⌄ <span class="tog-txt">إخفاء الشريط</span></button>
+      <button class="tog" id="hidePlayerBtn" type="button" aria-expanded="true" aria-controls="player" title="إخفاء هذا الشريط حتى لا يحجب القراءة">⌄ <span class="tog-txt">إخفاء</span></button>
     </div>
   </div>
 
   <footer class="bottombar">
     <button class="nav-btn" id="prevBtn" type="button">→ السابق</button>
     <nav class="dots" id="dots" aria-label="التنقل بين الصفحات"></nav>
-    <button class="nav-btn show-player" id="showPlayerBtn" type="button" aria-expanded="false" aria-controls="player" title="إظهار شريط الصوت من جديد" hidden>🎧 إظهار شريط الصوت ⌃</button>
+    <button class="nav-btn show-player" id="showPlayerBtn" type="button" aria-expanded="false" aria-controls="player" title="إظهار شريط الصوت من جديد" hidden> إظهار شريط الصوت ⌃</button>
     <button class="nav-btn next" id="nextBtn" type="button">التالي ←</button>
   </footer>
 </div>
@@ -1078,66 +1294,26 @@ body.voice-frozen .auto-badge{background:rgba(255,201,77,.14); border-color:rgba
   <div class="menu-grid" id="menuGrid"></div>
 </div>
 
-<!-- cinematic start : one interface, many pages, with voice -->
+<!-- start screen -->
 <div class="start" id="startOverlay" role="dialog" aria-label="بداية العرض">
   <div class="start-card">
     <svg class="ribbon-big" viewBox="0 0 100 132" aria-hidden="true"><use href="#ribbonShape"/></svg>
     <h1>السيدا<br><span class="grad">الحقيقة أقوى من الخوف</span></h1>
-    <p>عرض تفاعلي واحد في علوم الحياة والأرض: اثنتا عشرة صفحة بداخل واجهة واحدة، بتعليق صوتي يشرح كل صفحة، ومحاكاة متحركة، وألعاب واختبار بنتائج فورية.</p>
-    <div class="start-feats">
-      <span>🖥️ للحاسوب فقط · 12 صفحة</span><span>🔊 تعليق صوتي بالعربية</span><span>⬇ الشاشة تقف عند ما يُقرأ</span>
-      <span>🎬 محاكاة عبر السنين</span><span>🏆 ألعاب ونتائج فورية</span>
-    </div>
+    <p>عرض في مادة علوم الحياة والأرض حول فيروس نقص المناعة البشري والسيدا، مع تعليق صوتي ومحاكاة وأسئلة للمناقشة مع القسم.</p>
+    <div class="start-feats"><span>12 صفحة</span><span>تعليق صوتي بالعربية</span><span>محاكاة وألعاب واختبار</span><span>يعمل على الهاتف والحاسوب</span></div>
     <div class="start-btns">
       <button class="btn" id="startSound" type="button" autofocus>▶ ابدأ العرض كاملاً</button>
       <button class="btn ghost" id="startSilent" type="button">ابدأ بدون صوت</button>
     </div>
-    <div class="start-note">ضغطة واحدة فقط: بعدها يقرأ الصوت كل صفحة، وتقف الشاشة عند المربع الذي يقرأه ثم تنتقل إلى الموالي، ويمكن إخفاء شريط الصوت وإظهاره حتى لا يحجب القراءة، وتتحرك المحاكاة، وتظهر إجابات الألعاب والاختبار مع نتائجها، وينتقل العرض وحده من الصفحة الأولى إلى الأخيرة دون لمس أي زر. ويمكن الإيقاف أو التنقل يدوياً في أي لحظة: إذا أوقفتَ الصوت توقفت الحركات والمحاكاة معه في نفس النقطة حتى تستأنفه فتكمل معه، إلا ما حرّكته بيدك.</div>
+    <div class="start-note">اضغط «ابدأ العرض كاملاً» وسيقرأ الصوت كل صفحة وينتقل إلى الموالية وحده. يمكنك إيقاف الصوت واستئنافه، والتنقل بين الصفحات، في أي وقت.</div>
   </div>
 </div>
 <button class="follow-toast" id="followToast" type="button">⏸ توقف التمرير التلقائي — اضغط لاستئنافه مع الصوت</button>
 <audio id="narrAudio" preload="auto"></audio>
-<div class="confetti" id="confetti" aria-hidden="true"></div>
 
-<!-- PC only gate : shown on phones, tablets and narrow windows -->
-<div class="pc-gate" role="alertdialog" aria-label="هذا العرض للحاسوب فقط">
-  <div class="pc-gate-card">
-    <svg viewBox="0 0 320 240" aria-hidden="true">
-      <rect x="34" y="18" width="252" height="158" rx="18" fill="rgba(10,16,34,.92)" stroke="rgba(255,255,255,.35)" stroke-width="3"/>
-      <rect x="48" y="32" width="224" height="130" rx="11" fill="rgba(255,51,85,.10)"/>
-      <use href="#virusShape" transform="translate(105,28) scale(0.55)"/>
-      <path d="M140 176 h40 l7 26 h-54 Z" fill="rgba(255,255,255,.22)"/>
-      <rect x="104" y="202" width="112" height="9" rx="4.5" fill="rgba(255,255,255,.35)"/>
-      <rect x="76" y="222" width="168" height="12" rx="6" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.30)" stroke-width="2"/>
-      <g fill="rgba(255,255,255,.45)">
-        <rect x="88" y="226" width="16" height="4" rx="2"/><rect x="112" y="226" width="16" height="4" rx="2"/>
-        <rect x="136" y="226" width="16" height="4" rx="2"/><rect x="160" y="226" width="16" height="4" rx="2"/>
-        <rect x="184" y="226" width="16" height="4" rx="2"/><rect x="208" y="226" width="16" height="4" rx="2"/>
-      </g>
-    </svg>
-    <h1>هذا العرض<br><span class="grad">للحاسوب فقط</span></h1>
-    <p>صُمّم هذا العرض التفاعلي ليُفتح على <b>حاسوب</b> بشاشة كبيرة، حيث يقرأ الصوت كل صفحة وتتحرك المحاكاة أمام القسم كاملاً.</p>
-    <div class="pc-gate-pill">🖥️ افتح الرابط على الحاسوب</div>
-    <div class="pc-gate-note">إذا كنت على حاسوب فعلاً، كبّر نافذة المتصفح إلى أقصى حد وسيظهر العرض مباشرة.</div>
-  </div>
-</div>
 <script>
 (function(){
 "use strict";
-/* PC only: on a phone, tablet or narrow window the gate shows instead,
-   nothing starts (no voice, no music) until a real PC screen is used. */
-var pcGateQuery=window.matchMedia("(max-width:1023px), (pointer:coarse) and (hover:none)");
-var pcGateBlockedAtLoad=pcGateQuery.matches;
-function pcGateChanged(e){
-  if(e.matches){
-    var a=document.getElementById("narrAudio"); if(a) a.pause();
-  }else if(pcGateBlockedAtLoad){
-    window.location.reload();
-  }
-}
-if(pcGateQuery.addEventListener) pcGateQuery.addEventListener("change",pcGateChanged);
-else if(pcGateQuery.addListener) pcGateQuery.addListener(pcGateChanged);
-if(pcGateBlockedAtLoad) return;
 var TITLES=["الافتتاحية","HIV أم السيدا؟","المغرب بالأرقام","محاكاة هجوم الفيروس","طرق الانتقال","لعبة صح أو خطأ","مراحل المرض","رحلة الكشف","العلاج يغيّر كل شيء","سيناريوهات الوقاية","اختبار الفهم","الخاتمة"];
 var slides=[].slice.call(document.querySelectorAll(".slide"));
 var cur=0, total=slides.length;
@@ -1205,12 +1381,12 @@ document.addEventListener("keydown",function(e){
   else if(e.key==="Home") go(0);
   else if(e.key==="End") go(total-1);
 });
-var touchX=null;
-document.getElementById("stage").addEventListener("touchstart",function(e){touchX=e.touches[0].clientX;},{passive:true});
+var touchX=null, touchY=null;
+document.getElementById("stage").addEventListener("touchstart",function(e){touchX=e.touches[0].clientX; touchY=e.touches[0].clientY;},{passive:true});
 document.getElementById("stage").addEventListener("touchend",function(e){
   if(touchX===null) return;
-  var dx=e.changedTouches[0].clientX-touchX; touchX=null;
-  if(Math.abs(dx)<70) return;
+  var dx=e.changedTouches[0].clientX-touchX, dy=e.changedTouches[0].clientY-touchY; touchX=null; touchY=null;
+  if(Math.abs(dx)<70 || Math.abs(dy)>70) return;
   if(dx<0) go(cur+1); else go(cur-1);
 },{passive:true});
 
@@ -1324,7 +1500,7 @@ function answerTF(choice,btn){
   tfFeed.innerHTML="<b>"+(ok?"✓ أحسنت! إجابة صحيحة.":"✕ ليست الإجابة الصحيحة.")+"</b> "+item.why;
   tfDots[tfIdx].className=ok?"done-good":"done-bad";
   document.getElementById("tfScore").textContent=tfScore;
-  tfNext.textContent=tfIdx===TF.length-1?"عرض النتيجة النهائية 🏆":"السؤال التالي ←";
+  tfNext.textContent=tfIdx===TF.length-1?"عرض النتيجة النهائية ":"السؤال التالي ←";
   tfNext.style.display="inline-block";
 }
 tfTrue.addEventListener("click",function(){answerTF(true,tfTrue);});
@@ -1417,6 +1593,9 @@ function setTreat(mode){
   document.getElementById("treatCd4Val").textContent=s.cd4v;
   document.getElementById("treatRisk").style.width=s.risk+"%";
   document.getElementById("treatRiskVal").textContent=s.riskv;
+  document.getElementById("treatVlVal").className=mode==="on"?"teal":"red";
+  document.getElementById("treatCd4Val").className=mode==="on"?"teal":"red";
+  document.getElementById("treatRiskVal").className=mode==="on"?"teal":"red";
   document.getElementById("treatTitle").textContent=s.t;
   document.getElementById("treatText").textContent=s.x;
   document.getElementById("treatNote").textContent=s.n;
@@ -1515,7 +1694,7 @@ function showQuiz(){
       quizFeed.innerHTML="<b>"+(ok?"✓ إجابة صحيحة!":"✕ إجابة غير صحيحة.")+"</b> "+item.why;
       quizDots[qIdx].className=ok?"done-good":"done-bad";
       document.getElementById("quizScore").textContent=qScore;
-      quizNext.textContent=qIdx===QUIZ.length-1?"عرض النتيجة النهائية 🏆":"السؤال التالي ←";
+      quizNext.textContent=qIdx===QUIZ.length-1?"عرض النتيجة النهائية ":"السؤال التالي ←";
       quizNext.style.display="inline-block";
     });
     quizOpts.appendChild(b);
@@ -1524,7 +1703,7 @@ function showQuiz(){
 }
 function showQuizResult(){
   var pct=Math.round(qScore/QUIZ.length*100);
-  var msg=qScore===6?"علامة كاملة! أنت سفير توعية حقيقي. 🏆":
+  var msg=qScore===6?"علامة كاملة! أنت سفير توعية حقيقي. ":
           qScore>=4?"أحسنت! فهمك قوي، واصل نشر المعلومة الصحيحة.":
           qScore>=2?"بداية طيبة، أعد تصفح الصفحات ثم حاول مجدداً.":
           "لا بأس، المهم أننا تعلمنا. أعد العرض وحاول مرة أخرى.";
@@ -1566,37 +1745,6 @@ function restartQuiz(){
 }
 document.getElementById("quizRestart").addEventListener("click",restartQuiz);
 showQuiz();
-
-/* animated background particles */
-var canvas=document.getElementById("bgCanvas"), ctx=canvas.getContext("2d");
-var W,H,parts=[];
-var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-function resize(){
-  W=canvas.width=window.innerWidth; H=canvas.height=window.innerHeight;
-}
-resize(); window.addEventListener("resize",resize);
-var COLORS=["255,51,85","46,230,200","255,201,77","155,140,255"];
-for(var i=0;i<46;i++){
-  parts.push({x:Math.random(),y:Math.random(),r:1.2+Math.random()*3.2,
-    vx:(Math.random()-.5)*.00045,vy:(Math.random()-.5)*.00045,
-    c:COLORS[i%4],a:.25+Math.random()*.55,ph:Math.random()*6.28});
-}
-function draw(t){
-  if(voiceFrozen()){ if(!reduced) requestAnimationFrame(draw); return; } /* background freezes with the voice */
-  ctx.clearRect(0,0,W,H);
-  parts.forEach(function(p){
-    p.x+=p.vx; p.y+=p.vy;
-    if(p.x<0)p.x=1; if(p.x>1)p.x=0; if(p.y<0)p.y=1; if(p.y>1)p.y=0;
-    var tw=.65+.35*Math.sin(t/900+p.ph);
-    ctx.beginPath();
-    ctx.arc(p.x*W,p.y*H,p.r*tw,0,6.283);
-    ctx.fillStyle="rgba("+p.c+","+(p.a*tw)+")";
-    ctx.fill();
-  });
-  if(!reduced) requestAnimationFrame(draw);
-}
-requestAnimationFrame(draw);
-
 
 /* ===== single interface: sidebar pages + voice narration + music + sfx ===== */
 var NARR=["أهلاً بكم في هذا العرض التفاعلي حول السيدا. فيروس صغير غيّر حياة ملايين البشر، لكن العلم غيّر القصة. سنتعرف معاً على فيروس نقص المناعة البشري، وكيف يهاجم جهاز المناعة، وكيف نحمي أنفسنا والآخرين. اليوم يتعايش مع الفيروس نحو واحد وأربعين مليون شخص في العالم، ويتلقى أكثر من اثنين وثلاثين مليوناً منهم العلاج. والرسالة الأهم منذ البداية: من يلتزم بعلاجه ويصبح حمله الفيروسي غير قابل للكشف، لا ينقل الفيروس جنسياً. الحقيقة أقوى من الخوف، فلنبدأ الرحلة.", "أولاً، لا نخلط بين الاسمين. إتش آي في هو الفيروس نفسه، يدخل الجسم ويهاجم خلايا المناعة ببطء، وقد يعيش الشخص به سنوات طويلة دون أعراض، خصوصاً مع العلاج. أما السيدا فهي المرحلة المتقدمة، عندما تنهار المناعة وتظهر أمراض خطيرة. انظروا إلى المحاكاة أسفل الشاشة: السنوات تمر، وخلايا المناعة تتراجع تدريجياً دون علاج. وبعد قليل سيبدأ العلاج تلقائياً داخل المحاكاة، لتشاهدوا كيف يتوقف التراجع ويستعيد الجسم قوته. الكشف والعلاج المبكران يغيّران كل شيء.", "أين نحن في المغرب؟ يتعايش مع الفيروس نحو ثلاثة وعشرين ألفاً وخمسمئة شخص، مع نحو تسعمئة وتسعين إصابة جديدة مقدّرة كل سنة. نسبة الانتشار بين عموم السكان منخفضة، لكنها ليست صفراً. الخبر الجيد أن الإصابات الجديدة تراجعت باثنين وعشرين في المئة، والوفيات بخمسة وخمسين في المئة خلال عشر سنوات. وثلاث جهات تستحوذ على أغلب الحالات المبلّغ عنها. ويبقى نحو واحد من كل خمسة مصابين لا يعرف حالته بعد. لهذا يبقى الكشف المبكر وكسر الوصم أولوية، والكشف والعلاج متوفران مجاناً وبسرية.", "الآن نشاهد الهجوم عن قرب. خلايا سي دي أربعة هي قادة الجهاز المناعي، تنسّق الدفاع ضد الميكروبات، ولهذا يستهدفها الفيروس تحديداً. يقترب الفيروس من الخلية، ويلتصق بسطحها كما يرتبط مفتاح بقفله، ثم يدخل ويحوّل مادته الوراثية ويدمجها في جينوم الخلية. عندها تصبح الخلية مصنعاً مجبراً على إنتاج نسخ جديدة، حتى تموت وتتحرر آلاف الفيروسات لمهاجمة خلايا أخرى. ومع تكرار هذه الدورة لسنوات تضعف المناعة. العلاج المضاد للفيروسات يكسر هذه الدورة.", "كيف ينتقل الفيروس؟ عبر أربع طرق فقط: العلاقات الجنسية غير المحمية، والدم الملوث ومشاركة الإبر، ومن الأم إلى طفلها دون علاج، والأدوات الحادة الملوثة غير المعقمة. وستنفتح البطاقات الأربع واحدة تلو الأخرى أمامكم لقراءة التفاصيل. وفي المقابل، لا ينتقل أبداً عبر الحياة اليومية: لا بالمصافحة، ولا بالعناق، ولا بمشاركة الطعام، ولا في الحمّامات والمسابح، ولا بلسعات البعوض، ولا بالدراسة والعمل معاً. معرفة طرق الانتقال الحقيقية تحمينا من العدوى ومن الخوف معاً.", "حان وقت لعبة سريعة مع القسم: صح أم خطأ؟ ستظهر أمامكم ست عبارات عن الحياة اليومية مع الفيروس. فكّروا في كل عبارة، وستظهر الإجابة الصحيحة مع التفسير والنقاط تباعاً أمامكم. تذكّروا ما تعلمناه: الفيروس لا ينتقل بالمصافحة أو العناق، والعلاج يسيطر عليه لكنه لا يشفي منه نهائياً بعد، ومشاركة الإبر خطيرة جداً، والأم الملتزمة بالعلاج يمكن أن تنجب طفلاً سليماً. وفي النهاية تظهر النتيجة الكاملة، ثم ننتقل معاً إلى الصفحة الموالية دون أن تلمسوا أي زر.", "دون علاج، تمر العدوى بأربع مراحل. الأولى هي العدوى الحادة في الأسابيع الأولى، حيث يتكاثر الفيروس بسرعة ويصل إلى ذروته، وقد تظهر أعراض تشبه الإنفلونزا. الثانية هي الكمون السريري، وقد يدوم سنوات دون أي عرض، بينما يدمّر الفيروس المناعة بصمت. الثالثة هي تراجع المناعة، مع فقدان الوزن والالتهابات المتكررة. والرابعة هي مرحلة السيدا، عندما تنهار المناعة وتظهر الأمراض الانتهازية. لاحظوا أن أخطر مرحلة لنقل الفيروس هي الأولى، حين لا يعرف الشخص بعد أنه مصاب.", "تخيّلوا شخصاً يشك أنه تعرّض للفيروس، فماذا يفعل؟ إذا حدث تعرّض عالي الخطورة قبل أقل من اثنتين وسبعين ساعة، عليه التوجه فوراً لطلب العلاج الوقائي بعد التعرّض. ثم يأتي الكشف: اختبار سريع ومجاني وسري، مع الانتباه لفترة النافذة التي قد يحتاج فيها الجسم أسابيع لإنتاج أجسام مضادة قابلة للكشف. النتيجة الإيجابية الأولية يجب تأكيدها مخبرياً. وإذا تأكدت الإصابة يبدأ العلاج فوراً، وإذا كانت سلبية توضع خطة وقاية. الكشف هو الطريقة الوحيدة لمعرفة الإصابة.", "هنا نقطة التحول في القصة كلها: العلاج. شاهدوا أولاً حال الجسم دون علاج، ثم سيتبدّل المشهد تلقائياً إلى حاله مع العلاج المنتظم لتلاحظوا الفرق. الأدوية المضادة للفيروسات، وغالباً قرص واحد يومياً، توقف تكاثر الفيروس، فينخفض الحمل الفيروسي حتى يصبح غير قابل للكشف، وتستعيد خلايا المناعة قوتها، ويعيش الشخص عمراً طبيعياً تقريباً. وهذا هو مبدأ يو يساوي يو: حمل فيروسي غير قابل للكشف يعني عدم نقل الفيروس عبر العلاقات الجنسية. لا يوجد بعد لقاح ولا شفاء نهائي، لكن توجد سيطرة شبه كاملة بالعلاج.", "الوقاية تُبنى في مواقف الحياة الواقعية. أمامكم ثلاثة مواقف: صديق يقترح مشاركة إبرة مستعملة، وعلاقة غير محمية حدثت قبل يوم واحد، وزميل في القسم متعايش مع الفيروس ويتابع علاجه. فكّروا في كل موقف، وسيظهر التصرف الصحيح مع التفسير تباعاً. وتذكّروا أن وسائل الوقاية تجتمع ولا تتنافس: الواقي، والكشف المنتظم، وعدم مشاركة الأدوات الحادة، والعلاج الوقائي قبل التعرّض للفئات الأكثر عرضة، والعلاج بعد التعرّض في الطوارئ. ثم ننتقل تلقائياً إلى الاختبار الختامي.", "وصلنا إلى الاختبار الختامي مع الجمهور. ستة أسئلة تلخص أهم ما تعلمناه: الفرق بين الفيروس والسيدا، وطرق الانتقال، والخلايا المستهدفة، وأهمية الكشف، ومبدأ يو يساوي يو، ومهلة العلاج الوقائي بعد التعرّض. فكّروا في كل سؤال، وستظهر الإجابة الصحيحة مع التفسير تباعاً، وفي النهاية تظهر النتيجة الكاملة. وبالتوفيق للجميع.", "في الختام، تذكّروا هذه الرسالة: الفيروس ينتقل بالدم والسوائل، أما الوصم فينتقل بالجهل. الشخص المتعايش مع الفيروس والملتزم بعلاجه يعيش حياة طبيعية، يدرس ويعمل ويحب، ولا ينقل الفيروس. عدونا الحقيقي ليس المصاب، بل الخوف والتمييز ونقص المعلومة. احموا أنفسكم، واعرفوا حالتكم بالكشف، وادعموا الآخرين بدل إقصائهم. المصافحة والصداقة والاحترام لا تنقل شيئاً، إلا الإنسانية. شكراً لحسن انتباهكم."];
@@ -1722,17 +1870,7 @@ function sfx(name){
   else if(name==="heal"){ tone(523,523,.22,"sine",.08); tone(659,659,.22,"sine",.08,.14); tone(784,1046,.42,"sine",.09,.28); }
   else if(name==="win"){ [523,659,784,1046].forEach(function(f,i){tone(f,f,.34,"sine",.09,i*.15);}); }
 }
-function confettiBurst(){
-  var box=document.getElementById("confetti"), colors=["#ff3355","#ffc94d","#2ee6c8","#9b8cff","#ff7a59"];
-  for(var i=0;i<42;i++){ var p=document.createElement("i");
-    p.style.left=(18+Math.random()*64)+"%"; p.style.top=(8+Math.random()*22)+"%";
-    p.style.background=colors[i%colors.length];
-    p.style.setProperty("--dx",((Math.random()-0.5)*360)+"px");
-    p.style.animationDelay=(Math.random()*0.25)+"s";
-    box.appendChild(p);
-    (function(el){setTimeout(function(){el.remove();},2100);})(p);
-  }
-}
+function confettiBurst(){}
 
 /* ---- voice pause freezes the whole screen ----
    The narration explains what is moving, so pausing the voice freezes
@@ -1839,7 +1977,7 @@ function syncSimsToVoice(){
       }else if(t<healT&&yearsState.treatAt!==null){
         yearsState.treatAt=null;
         yEls.yearsHeal.classList.remove("done");
-        yEls.yearsHeal.textContent="💊 ابدأ العلاج الآن";
+        yEls.yearsHeal.textContent=" ابدأ العلاج الآن";
       }
     }
     updateYears();
@@ -1957,7 +2095,7 @@ audio.addEventListener("ended",function(){
   }
   if(cur<total-1){ scheduleAdvance(800); }
   else {
-    playerTitle.textContent="🏁 انتهى العرض — شكراً لحسن انتباهكم";
+    playerTitle.textContent=" انتهى العرض — شكراً لحسن انتباهكم";
     sfx("win"); confettiBurst();
   }
 });
@@ -2356,12 +2494,12 @@ function chYvl(log){ return CH.pt+(1-(log-1)/6)*(CH.H-CH.pt-CH.pb); }
 (function buildGrid(){
   var g=yEls.chartGrid, ns="http://www.w3.org/2000/svg", html="";
   [0,200,500,800,1100].forEach(function(v){
-    html+='<line x1="'+CH.pl+'" x2="'+(CH.W-CH.pr)+'" y1="'+chY(v)+'" y2="'+chY(v)+'" stroke="rgba(255,255,255,.10)" stroke-width="1"/>';
-    html+='<text x="'+(CH.pl-8)+'" y="'+(chY(v)+4)+'" fill="#aebbd6" font-size="12" font-weight="700" text-anchor="end" font-family="IBM Plex Sans Arabic">'+v+'</text>';
+    html+='<line x1="'+CH.pl+'" x2="'+(CH.W-CH.pr)+'" y1="'+chY(v)+'" y2="'+chY(v)+'" stroke="#dde4e9" stroke-width="1"/>';
+    html+='<text x="'+(CH.pl-8)+'" y="'+(chY(v)+4)+'" fill="#5d6d78" font-size="12" font-weight="700" text-anchor="end" font-family="IBM Plex Sans Arabic">'+v+'</text>';
   });
   [0,3,6,9,12].forEach(function(yr){
-    html+='<line x1="'+chX(yr)+'" x2="'+chX(yr)+'" y1="'+CH.pt+'" y2="'+(CH.H-CH.pb)+'" stroke="rgba(255,255,255,.06)" stroke-width="1"/>';
-    html+='<text x="'+chX(yr)+'" y="'+(CH.H-14)+'" fill="#aebbd6" font-size="12.5" font-weight="800" text-anchor="middle" font-family="IBM Plex Sans Arabic">السنة '+yr+'</text>';
+    html+='<line x1="'+chX(yr)+'" x2="'+chX(yr)+'" y1="'+CH.pt+'" y2="'+(CH.H-CH.pb)+'" stroke="#e6ecef" stroke-width="1"/>';
+    html+='<text x="'+chX(yr)+'" y="'+(CH.H-14)+'" fill="#5d6d78" font-size="12.5" font-weight="800" text-anchor="middle" font-family="IBM Plex Sans Arabic">السنة '+yr+'</text>';
   });
   g.innerHTML=html;
   yEls.threshLine.setAttribute("x1",CH.pl); yEls.threshLine.setAttribute("x2",CH.W-CH.pr);
@@ -2407,20 +2545,20 @@ function updateYears(){
   yEls.yearNum.textContent=y.toFixed(1);
   yEls.yearsScrub.value=y;
   yEls.cd4Count.textContent=Math.round(cd4);
-  yEls.cd4Count.style.color=cd4>=500?"#2ee6c8":(cd4>=200?"#ffc94d":"#ff5c73");
+  yEls.cd4Count.style.color=cd4>=500?"#2a7f76":(cd4>=200?"#c9a227":"#b23a48");
   yEls.vlCount.textContent=fmtCopies(vl);
-  yEls.vlCount.style.color=vl<1.7?"#35e0a1":"#ff8095";
+  yEls.vlCount.style.color=vl<1.7?"#1e7a4c":"#a83242";
   var active=Math.max(0,Math.min(12,Math.round(cd4/1000*12)));
   [].slice.call(yEls.immuneDots.children).forEach(function(d,i){ d.classList.toggle("off",i>=active); });
   var cx=chX(y);
   yEls.yearCursor.setAttribute("x1",cx); yEls.yearCursor.setAttribute("x2",cx);
   yEls.yearCursor.setAttribute("y1",CH.pt); yEls.yearCursor.setAttribute("y2",CH.H-CH.pb);
   yEls.cd4Dot.setAttribute("cx",cx); yEls.cd4Dot.setAttribute("cy",chY(cd4));
-  yEls.cd4Dot.setAttribute("stroke",cd4>=500?"#2ee6c8":(cd4>=200?"#ffc94d":"#ff3355"));
+  yEls.cd4Dot.setAttribute("stroke",cd4>=500?"#2a7f76":(cd4>=200?"#c9a227":"#b23a48"));
   yEls.vlDot.setAttribute("cx",cx); yEls.vlDot.setAttribute("cy",chYvl(vl));
   var status,cls,health;
   if(T!==null&&y>T+0.25){
-    status="💊 العلاج يسيطر على الفيروس"; cls="good";
+    status=" العلاج يسيطر على الفيروس"; cls="good";
     health=vl<1.7?"الحمل الفيروسي غير قابل للكشف: لا ينقل الفيروس جنسياً، والمناعة تتعافى."
                   :"الفيروس يتراجع بسرعة والمناعة تستعيد قوتها تدريجياً.";
   }else if(y<0.4){ status="العدوى الحادة"; cls="warn";
@@ -2469,7 +2607,7 @@ function pauseYearsSim(){
 function resetYears(play){
   yearsState.year=0; yearsState.treatAt=null;
   yEls.yearsHeal.classList.remove("done");
-  yEls.yearsHeal.textContent="💊 ابدأ العلاج الآن";
+  yEls.yearsHeal.textContent=" ابدأ العلاج الآن";
   yEls.yearsMsg.textContent="المحاكاة تتحرك وحدها عاماً بعد عام… راقب منحنى المناعة وهو يتراجع ببطء دون علاج.";
   updateYears();
   if(play) startYearsSim();
@@ -2498,7 +2636,7 @@ yEls.yearsHeal.addEventListener("click",function(){
   else yearsState.treatAt=Math.max(yearsState.year,0.05);
   this.classList.add("done");
   this.textContent="✓ بدأ العلاج في السنة "+yearsState.treatAt.toFixed(1);
-  yEls.yearsMsg.textContent="💊 بدأ العلاج! لاحظ كيف ينحني المنحنى: الحمل الفيروسي ينهار وخلايا CD4 تتعافى، بينما الخط المتقطع يريك ما كان سيحدث دون علاج.";
+  yEls.yearsMsg.textContent=" بدأ العلاج! لاحظ كيف ينحني المنحنى: الحمل الفيروسي ينهار وخلايا CD4 تتعافى، بينما الخط المتقطع يريك ما كان سيحدث دون علاج.";
   sfx("heal"); confettiBurst();
   updateYears();
   if(!autoClicking&&voiceFrozen()){ yearsState.manual=true; yearsState.resumeWithVoice=false; }
