@@ -323,6 +323,8 @@ input[type=range]{width:100%; height:44px; accent-color:var(--red); cursor:point
   padding:9px 15px; font-weight:700; font-size:.88rem; transition:.2s; white-space:nowrap}
 .tog[aria-pressed="true"]{background:rgba(23,97,107,.16); border-color:rgba(23,97,107,.65); color:#17616b}
 .tog:hover{color:#fff; transform:translateY(-1px)}
+.sig-corner{position:absolute;bottom:8px;left:12px;width:88px;opacity:.5;pointer-events:none;z-index:5}
+@media(max-width:700px){.sig-corner{width:62px;bottom:6px;left:8px;opacity:.45}}
 /* start overlay */
 .start{position:fixed; inset:0; z-index:80; display:grid; place-items:center; padding:20px;
   background:radial-gradient(800px 520px at 50% 18%,rgba(178,58,72,.30),transparent 65%),rgba(4,7,16,.78); backdrop-filter:blur(14px);
@@ -1005,6 +1007,7 @@ button .ic{pointer-events:none}
       <div class="side-foot">الصوت يقرأ كل صفحة ثم ينتقل إلى التي بعدها. يمكنك إيقافه في أي وقت.</div>
     </aside>
     <main class="stage" id="stage">
+      <img class="sig-corner" src="assets/signature.png" alt="" aria-hidden="true">
 
     <!-- 1 : opening -->
     <section class="slide" aria-label="الافتتاحية">
@@ -1468,6 +1471,7 @@ button .ic{pointer-events:none}
       <button class="btn ghost" id="startSilent" type="button">ابدأ بدون صوت</button>
     </div>
     <div style="margin-top:22px;text-align:center;opacity:.9;line-height:1.7"><div dir="ltr" style="font-weight:700">by: mohamed aoulkadi</div><div dir="ltr">2BAC 4</div></div>
+    <img src="assets/signature-white.png" alt="توقيع محمد أولقاضي" style="width:150px;display:block;margin:6px auto 0;opacity:.95">
   </div>
 </div>
 <button class="follow-toast" id="followToast" type="button"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg> توقف التمرير التلقائي. اضغط لاستئنافه مع الصوت</button>
